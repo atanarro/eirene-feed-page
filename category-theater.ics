@@ -14,18 +14,6 @@ DESCRIPTION:Carlos Santos dirige una comedia acerca de la amistad\, los se
 LOCATION:Teatro Infanta Isabel - Calle del Barquillo\, 24\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Golpe a golpe\, verso a verso
-DTSTART;TZID=Europe/Madrid:20261106T000000
-DTEND;TZID=Europe/Madrid:20261129T000000
-UID:152b6e19a9bb2baa18659cb58bb4fbe5e2cd48b7396ad3e0a126ab31ac2ef7f9
-CATEGORIES:theater
-DESCRIPTION:Una obra que dialoga con los versos de Machado y las canciones
-  de Joan Manuel Serrat (Teatro Infanta Isabel. Miércoles a domingos. 6 a 
- 29 noviembre).\n\nhttps://www.teatroinfantaisabel.es/obra/golpe-a-golpe-ve
- rso-a-verso/
-LOCATION:Teatro Infanta Isabel - Calle del Barquillo\, 24\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Spin Oz
 DTSTART;TZID=Europe/Madrid:20261108T123000
 DTEND;TZID=Europe/Madrid:20261213T123000
@@ -71,31 +59,65 @@ LOCATION:Teatro Valle-Inclán - Plaza de Lavapies\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La forma humana
-DTSTART;TZID=Europe/Madrid:20261128T000000
+DTSTART;TZID=Europe/Madrid:20261129T000000
 DTEND;TZID=Europe/Madrid:20261220T235900
-UID:50c3d1b4c95dcb500215b2ea4c5740072484a5fac3b55c8dfcbb1cb5f10649bb
+UID:eb5e6aac666e40a1a30daa9aa3e6a93f12d7b0759baf5d93cf85eb15a407a7d6
 CATEGORIES:theater
-DESCRIPTION:Desde 17\,25 €\n\nhttps://tienda.madrid-destino.com/es/nave-
- 10/la-forma-humana/
+DESCRIPTION:https://tienda.madrid-destino.com/es/nave-10/la-forma-humana/
 LOCATION:Nave 10 - Paseo de la Chopera\, 14\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Taller 'El pulso de la Escuela Bolera: del legado a la creación'
-DTSTART;TZID=Europe/Madrid:20261128T110000
-UID:7f1e38ccfc198c4c9acd9c15ce5b8a8c5342cc2db14091fcf68b0994f6d49cd2
+SUMMARY:Piccolino. Un cine concierto
+DTSTART;TZID=Europe/Madrid:20261129T110000
+UID:d541e5589e1a608d05544733a91752bcbf8b7a1e78c07f50ee540595f53247e5
 CATEGORIES:theater
-DESCRIPTION:Un taller práctico para acercarse a la Escuela Bolera desde l
- a técnica y la creación coreográfica. A lo largo de la sesión\, trabaj
- aremos la coordinación entre brazos y castañuelas\, la precisión del mo
- vimiento\, el ritmo y la musicalidad del estilo\, para después explorar c
- ómo transformar ese material en propuestas coreográficas propias. Guiado
- s por Juan Berlanga\, los participantes podrán profundizar en las posibil
- idades expresivas de esta disciplina y experimentar con nuevas formas de l
- levar su vocabulario al escenario. Una oportunidad para aprender\, crear y
-  compartir la danza en un grupo\, con espacio para el trabajo cercano y la
-  exploración personal.\n\nhttps://www.mataderomadrid.org/programacion/tal
- ler-el-pulso-de-la-escuela-bolera-del-legado-la-creacion
-LOCATION:Matadero Madrid - Plaza de Legazpi\, 8\, Madrid
+DESCRIPTION:¡Ya solo quedan 1 plazas!\n\nhttps://teatrodelbarrio.com/infa
+ ntil-piccolino/
+LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gordas\, lisiadas y mamarrachas
+DTSTART;TZID=Europe/Madrid:20261129T130000
+UID:367ce9e2c9880f11f7be5c4a5483a84f2ab6cb8366964faca2d0c17f694785f4
+CATEGORIES:theater
+DESCRIPTION:Disponible\n\nhttps://teatrodelbarrio.com/gordas-lisiadas-y-ma
+ marrachas/
+LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deja el amor de lado
+DTSTART;TZID=Europe/Madrid:20261129T180000
+UID:2c91daed932cd436f94738efb67658eb63a0a90062add4ea458960969f2d1335
+CATEGORIES:theater
+DESCRIPTION:¡Ya solo quedan 13 plazas!\n\nhttps://teatrodelbarrio.com/dej
+ a-el-amor-de-lado/
+LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Malas
+DTSTART;TZID=Europe/Madrid:20261129T203000
+UID:1dcb76877a542b7b328f15fcbed7f287409b8391518c1d1002718428c2473e3d
+CATEGORIES:theater
+DESCRIPTION:Disponible\n\nhttps://teatrodelbarrio.com/malas/
+LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LIBRES!!! Función para estudiantes
+DTSTART;TZID=Europe/Madrid:20261130T120000
+UID:9b49799eb9ef254317f0be3ef82e79eaf2d55982a57017920365af6ddd15122f
+CATEGORIES:theater
+DESCRIPTION:Programación en Teatro del Barrio\n\nhttps://teatrodelbarrio.
+ com/libres-funcion-para-estudiantes/
+LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:¡Ay\, Carmela!
+DTSTART;TZID=Europe/Madrid:20261130T193000
+UID:ff48cb746dbd0a7ac3d2430d105c7f7f811bbcb503345af8b8a255a4d0c5d0c7
+CATEGORIES:theater
+DESCRIPTION:¡Ya solo quedan 1 plazas!\n\nhttps://teatrodelbarrio.com/ay-c
+ armela/
+LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un obús en el corazón
@@ -161,6 +183,191 @@ DESCRIPTION:Centro Danza Matadero presenta el estreno absoluto de El salto
 LOCATION:Matadero Madrid - Plaza de Legazpi\, 8\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:DONDE CRECEN LOS TARAYS
+DTSTART;TZID=Europe/Madrid:20261204T200000
+UID:f0c8a9e0b607887226a90528ce9e649a8daf78ed80c2efdf046038a5268c744a
+CATEGORIES:theater
+DESCRIPTION:DONDE CRECEN LOS TARAYS\n\nUna pieza de teatro urgente.\n\nNaj
+ at\, Amal y Hayat llegan al mar por razones completamente distintas.\n\nNa
+ jat lleva meses preparándose para cruzar a Ceuta. Amal sale de casa para 
+ impedir que su hermano de catorce años\, lo haga. Hayat huye de Casablanc
+ a embarazada y sin que el hombre del que escapa\, sepa que espera una hija
+ .\n\nLas tres acaban entrando en el agua.\n\nPero Donde crecen los tarays 
+ no habla únicamente del cruce. Habla también de lo que sucede después: 
+ de quienes consiguen alcanzar la otra orilla y descubren que llegar no sig
+ nifica necesariamente poder continuar\; de las fronteras que permanecen de
+ spués de haberlas atravesado\; de quienes quedan varados entre el lugar d
+ el que tuvieron que salir y aquel en el que todavía no pueden quedarse.\n
+ \nEl taray es un arbusto que crece en terrenos salinos\, junto al agua y e
+ n zonas costeras. En la obra atraviesa la memoria de Hayat y acaba dando n
+ ombre a una historia sobre la dificultad de encontrar un lugar donde echar
+  raíces.\n\nDonde crecen los tarays es el primer texto original de Sergio
+  Peris-Mencheta\, una pieza de teatro urgente nacida del impulso de reacci
+ onar al presente mientras la realidad que la provoca todavía está ocurri
+ endo.\n\nEn escena\, tres urnas de metacrilato contienen el agua. Cuando u
+ na de las mujeres cuenta su historia\, las otras dos nadan. El braceo\, el
+  esfuerzo y sus respiraciones construyen la banda sonora de la función.\n
+ \nEl relato sucede delante.\n\nEl mar no se detiene.\n\nhttps://lamirador.
+ com/funcion?nombre=donde-crecen-los-tarays-2026
+LOCATION:Sala Mirador - Calle Doctor Fourquet\, 31\, 28012 Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DONDE CRECEN LOS TARAYS
+DTSTART;TZID=Europe/Madrid:20261205T200000
+UID:a5ce50a4ca163617f3fb8e5dc4e351cd92053e864ba278bd5e6da630846b5c65
+CATEGORIES:theater
+DESCRIPTION:DONDE CRECEN LOS TARAYS\n\nUna pieza de teatro urgente.\n\nNaj
+ at\, Amal y Hayat llegan al mar por razones completamente distintas.\n\nNa
+ jat lleva meses preparándose para cruzar a Ceuta. Amal sale de casa para 
+ impedir que su hermano de catorce años\, lo haga. Hayat huye de Casablanc
+ a embarazada y sin que el hombre del que escapa\, sepa que espera una hija
+ .\n\nLas tres acaban entrando en el agua.\n\nPero Donde crecen los tarays 
+ no habla únicamente del cruce. Habla también de lo que sucede después: 
+ de quienes consiguen alcanzar la otra orilla y descubren que llegar no sig
+ nifica necesariamente poder continuar\; de las fronteras que permanecen de
+ spués de haberlas atravesado\; de quienes quedan varados entre el lugar d
+ el que tuvieron que salir y aquel en el que todavía no pueden quedarse.\n
+ \nEl taray es un arbusto que crece en terrenos salinos\, junto al agua y e
+ n zonas costeras. En la obra atraviesa la memoria de Hayat y acaba dando n
+ ombre a una historia sobre la dificultad de encontrar un lugar donde echar
+  raíces.\n\nDonde crecen los tarays es el primer texto original de Sergio
+  Peris-Mencheta\, una pieza de teatro urgente nacida del impulso de reacci
+ onar al presente mientras la realidad que la provoca todavía está ocurri
+ endo.\n\nEn escena\, tres urnas de metacrilato contienen el agua. Cuando u
+ na de las mujeres cuenta su historia\, las otras dos nadan. El braceo\, el
+  esfuerzo y sus respiraciones construyen la banda sonora de la función.\n
+ \nEl relato sucede delante.\n\nEl mar no se detiene.\n\nhttps://lamirador.
+ com/funcion?nombre=donde-crecen-los-tarays-2026
+LOCATION:Sala Mirador - Calle Doctor Fourquet\, 31\, 28012 Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DONDE CRECEN LOS TARAYS
+DTSTART;TZID=Europe/Madrid:20261206T193000
+UID:0ddd5e51dbb5476904e6af933f2b2329db95dc93d806a543629fdbbf6ccb3484
+CATEGORIES:theater
+DESCRIPTION:DONDE CRECEN LOS TARAYS\n\nUna pieza de teatro urgente.\n\nNaj
+ at\, Amal y Hayat llegan al mar por razones completamente distintas.\n\nNa
+ jat lleva meses preparándose para cruzar a Ceuta. Amal sale de casa para 
+ impedir que su hermano de catorce años\, lo haga. Hayat huye de Casablanc
+ a embarazada y sin que el hombre del que escapa\, sepa que espera una hija
+ .\n\nLas tres acaban entrando en el agua.\n\nPero Donde crecen los tarays 
+ no habla únicamente del cruce. Habla también de lo que sucede después: 
+ de quienes consiguen alcanzar la otra orilla y descubren que llegar no sig
+ nifica necesariamente poder continuar\; de las fronteras que permanecen de
+ spués de haberlas atravesado\; de quienes quedan varados entre el lugar d
+ el que tuvieron que salir y aquel en el que todavía no pueden quedarse.\n
+ \nEl taray es un arbusto que crece en terrenos salinos\, junto al agua y e
+ n zonas costeras. En la obra atraviesa la memoria de Hayat y acaba dando n
+ ombre a una historia sobre la dificultad de encontrar un lugar donde echar
+  raíces.\n\nDonde crecen los tarays es el primer texto original de Sergio
+  Peris-Mencheta\, una pieza de teatro urgente nacida del impulso de reacci
+ onar al presente mientras la realidad que la provoca todavía está ocurri
+ endo.\n\nEn escena\, tres urnas de metacrilato contienen el agua. Cuando u
+ na de las mujeres cuenta su historia\, las otras dos nadan. El braceo\, el
+  esfuerzo y sus respiraciones construyen la banda sonora de la función.\n
+ \nEl relato sucede delante.\n\nEl mar no se detiene.\n\nhttps://lamirador.
+ com/funcion?nombre=donde-crecen-los-tarays-2026
+LOCATION:Sala Mirador - Calle Doctor Fourquet\, 31\, 28012 Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Presentación libro
+DTSTART;TZID=Europe/Madrid:20261210T190000
+UID:f29710f56368e96136309bf2d42cada8bbc367f563f45981625904492d7f9dd6
+CATEGORIES:theater
+DESCRIPTION:Presentación libro\n\nLas personas tenemos una predisposició
+ n natural para cultivar la cooperación y el apoyo mutuo\, y la activista 
+ ecofeminista y autora Yayo Herrero\, acompañada de las preciosas ilustrac
+ iones de Luis Demano\, nos lo explica a través de las páginas de este li
+ bro.\n\nEn estos tiempos en los que se pregona el individualismo\, atraves
+ ados por la guerra y el despojo\, hay que recordar que\, desde los mismos 
+ inicios de la vida\, desde los tiempos prehistóricos y hasta hoy\, la vid
+ a se ha sostenido y se sostiene gracias a una enorme red de relaciones sim
+ bióticas que la mantienen en pie.\n\nEs importante saber que existen esta
+ s relaciones simbióticas\, es importante nombrarlas y hablar mucho de ell
+ as\, de forma que cada vez que alguien diga que lo normal es luchar contra
+  otros y que hay vidas que son más relevantes que otras\, le podamos deci
+ r «no te creo».\n\nExistimos gracias a que cooperamos. Somos seres simbi
+ óticos en un planeta simbiótico y nos encontramos en un momento crucial 
+ para hablar de ello.\n\nEl jueves 10 de diciembre a las 19h charlaremos so
+ bre ello con los autores Yayo Herrero y Luis Demano\, el editor de Litera 
+ Juan Romero\, la periodista e investigadora Olga Rodríguez y la escritora
+  Belén Gopegui.\n\nhttps://lamirador.com/funcion?nombre=presentacion-libr
+ o-2026
+LOCATION:Sala Mirador - Calle Doctor Fourquet\, 31\, 28012 Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DONDE CRECEN LOS TARAYS
+DTSTART;TZID=Europe/Madrid:20261211T200000
+UID:dcbeb79f1e6d0c2360be89cec9f3099bce3abe210bb0c43f362c7de48bd966a5
+CATEGORIES:theater
+DESCRIPTION:DONDE CRECEN LOS TARAYS\n\nUna pieza de teatro urgente.\n\nNaj
+ at\, Amal y Hayat llegan al mar por razones completamente distintas.\n\nNa
+ jat lleva meses preparándose para cruzar a Ceuta. Amal sale de casa para 
+ impedir que su hermano de catorce años\, lo haga. Hayat huye de Casablanc
+ a embarazada y sin que el hombre del que escapa\, sepa que espera una hija
+ .\n\nLas tres acaban entrando en el agua.\n\nPero Donde crecen los tarays 
+ no habla únicamente del cruce. Habla también de lo que sucede después: 
+ de quienes consiguen alcanzar la otra orilla y descubren que llegar no sig
+ nifica necesariamente poder continuar\; de las fronteras que permanecen de
+ spués de haberlas atravesado\; de quienes quedan varados entre el lugar d
+ el que tuvieron que salir y aquel en el que todavía no pueden quedarse.\n
+ \nEl taray es un arbusto que crece en terrenos salinos\, junto al agua y e
+ n zonas costeras. En la obra atraviesa la memoria de Hayat y acaba dando n
+ ombre a una historia sobre la dificultad de encontrar un lugar donde echar
+  raíces.\n\nDonde crecen los tarays es el primer texto original de Sergio
+  Peris-Mencheta\, una pieza de teatro urgente nacida del impulso de reacci
+ onar al presente mientras la realidad que la provoca todavía está ocurri
+ endo.\n\nEn escena\, tres urnas de metacrilato contienen el agua. Cuando u
+ na de las mujeres cuenta su historia\, las otras dos nadan. El braceo\, el
+  esfuerzo y sus respiraciones construyen la banda sonora de la función.\n
+ \nEl relato sucede delante.\n\nEl mar no se detiene.\n\nhttps://lamirador.
+ com/funcion?nombre=donde-crecen-los-tarays-2026
+LOCATION:Sala Mirador - Calle Doctor Fourquet\, 31\, 28012 Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ballet Flamenco de Andalucía
+DTSTART;TZID=Europe/Madrid:20261212T120000
+UID:bc530b5c0e28013f20b5c5ea0814782622f49f8662919b6a64e00c298ec71688
+CATEGORIES:theater
+DESCRIPTION:El sábado 12 de diciembre\, tras la representación\, tendrá
+  lugar el encuentro del público con el equipo artístico del Ballet Flame
+ nco de Andalucía. Modera: Julio Bravo. Los encuentros con el público son
+  una ocasión especial para que los espectadores puedan intercambiar impre
+ siones sobre el espectáculo\, en compañía del equipo artístico. Estos 
+ encuentros son de entrada libre hasta completar aforo.\n\nhttps://www.mata
+ deromadrid.org/programacion/ballet-flamenco-de-andalucia-1
+LOCATION:Matadero Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DONDE CRECEN LOS TARAYS
+DTSTART;TZID=Europe/Madrid:20261212T200000
+UID:b075f974a0737d45cfee5298e5525396c8ce4b28b09bc538148229abdd9b3302
+CATEGORIES:theater
+DESCRIPTION:DONDE CRECEN LOS TARAYS\n\nUna pieza de teatro urgente.\n\nNaj
+ at\, Amal y Hayat llegan al mar por razones completamente distintas.\n\nNa
+ jat lleva meses preparándose para cruzar a Ceuta. Amal sale de casa para 
+ impedir que su hermano de catorce años\, lo haga. Hayat huye de Casablanc
+ a embarazada y sin que el hombre del que escapa\, sepa que espera una hija
+ .\n\nLas tres acaban entrando en el agua.\n\nPero Donde crecen los tarays 
+ no habla únicamente del cruce. Habla también de lo que sucede después: 
+ de quienes consiguen alcanzar la otra orilla y descubren que llegar no sig
+ nifica necesariamente poder continuar\; de las fronteras que permanecen de
+ spués de haberlas atravesado\; de quienes quedan varados entre el lugar d
+ el que tuvieron que salir y aquel en el que todavía no pueden quedarse.\n
+ \nEl taray es un arbusto que crece en terrenos salinos\, junto al agua y e
+ n zonas costeras. En la obra atraviesa la memoria de Hayat y acaba dando n
+ ombre a una historia sobre la dificultad de encontrar un lugar donde echar
+  raíces.\n\nDonde crecen los tarays es el primer texto original de Sergio
+  Peris-Mencheta\, una pieza de teatro urgente nacida del impulso de reacci
+ onar al presente mientras la realidad que la provoca todavía está ocurri
+ endo.\n\nEn escena\, tres urnas de metacrilato contienen el agua. Cuando u
+ na de las mujeres cuenta su historia\, las otras dos nadan. El braceo\, el
+  esfuerzo y sus respiraciones construyen la banda sonora de la función.\n
+ \nEl relato sucede delante.\n\nEl mar no se detiene.\n\nhttps://lamirador.
+ com/funcion?nombre=donde-crecen-los-tarays-2026
+LOCATION:Sala Mirador - Calle Doctor Fourquet\, 31\, 28012 Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:El show de Ignatius Farray
 DTSTART;TZID=Europe/Madrid:20261212T223000
 DTEND;TZID=Europe/Madrid:20261212T223000
@@ -171,5 +378,34 @@ DESCRIPTION:Un monólogo de humor absurdo donde el canario narra sus inici
  \, 20 mar\, 10 abr\, 22 may). | 22:30 h\n\nhttps://www.teatroinfantaisabel
  .es/obra/el-show-de-ignatius-farray/
 LOCATION:Teatro Infanta Isabel - Calle del Barquillo\, 24\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DONDE CRECEN LOS TARAYS
+DTSTART;TZID=Europe/Madrid:20261213T193000
+UID:2d760bd102c8ec066266e59b73e5fedae9a8d1ac46b03582459173848060795d
+CATEGORIES:theater
+DESCRIPTION:DONDE CRECEN LOS TARAYS\n\nUna pieza de teatro urgente.\n\nNaj
+ at\, Amal y Hayat llegan al mar por razones completamente distintas.\n\nNa
+ jat lleva meses preparándose para cruzar a Ceuta. Amal sale de casa para 
+ impedir que su hermano de catorce años\, lo haga. Hayat huye de Casablanc
+ a embarazada y sin que el hombre del que escapa\, sepa que espera una hija
+ .\n\nLas tres acaban entrando en el agua.\n\nPero Donde crecen los tarays 
+ no habla únicamente del cruce. Habla también de lo que sucede después: 
+ de quienes consiguen alcanzar la otra orilla y descubren que llegar no sig
+ nifica necesariamente poder continuar\; de las fronteras que permanecen de
+ spués de haberlas atravesado\; de quienes quedan varados entre el lugar d
+ el que tuvieron que salir y aquel en el que todavía no pueden quedarse.\n
+ \nEl taray es un arbusto que crece en terrenos salinos\, junto al agua y e
+ n zonas costeras. En la obra atraviesa la memoria de Hayat y acaba dando n
+ ombre a una historia sobre la dificultad de encontrar un lugar donde echar
+  raíces.\n\nDonde crecen los tarays es el primer texto original de Sergio
+  Peris-Mencheta\, una pieza de teatro urgente nacida del impulso de reacci
+ onar al presente mientras la realidad que la provoca todavía está ocurri
+ endo.\n\nEn escena\, tres urnas de metacrilato contienen el agua. Cuando u
+ na de las mujeres cuenta su historia\, las otras dos nadan. El braceo\, el
+  esfuerzo y sus respiraciones construyen la banda sonora de la función.\n
+ \nEl relato sucede delante.\n\nEl mar no se detiene.\n\nhttps://lamirador.
+ com/funcion?nombre=donde-crecen-los-tarays-2026
+LOCATION:Sala Mirador - Calle Doctor Fourquet\, 31\, 28012 Madrid
 END:VEVENT
 END:VCALENDAR

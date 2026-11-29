@@ -1,5 +1,5 @@
 Eirene feed debug
-Total events: 1
+Total events: 2
 
 [1] Mercado Productores Planetario
   id: f4042036db3dbe1d5c18d3e01fa657152dddda3a5781e43ae40ce6ce09b33494
@@ -11,3 +11,14 @@ Total events: 1
   coordinates: 40.392053, -3.679427
   url: https://mercadoproductores.es/mp-planetario/
   description: Mercado de productores locales y artesanos en Planetario con alimentacion sostenible, productos de cercania y actividades al aire libre.
+
+[2] Mercado Productores Alcobendas
+  id: ec0c8efc9e83350e996e94af6282974aa72d9d03c0e4606192ca73b28f70e694
+  start: 2026-12-13T10:00:00+01:00
+  end: 2026-12-13T16:00:00+01:00
+  category: market
+  source: mercado_productores
+  location: Mercado Productores Alcobendas - Paseo de Valdelasfuentes esquina Calle Jose Hierro, Alcobendas
+  coordinates: 40.554188, -3.648976
+  url: https://mercadoproductores.es/mp-alcobendas/
+  description: Mercado de productores locales y artesanos en Alcobendas con alimentos de proximidad y propuestas gastronomicas.
