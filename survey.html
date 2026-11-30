@@ -375,7 +375,9 @@
       category: DEFAULT_STATE.category,
       period: DEFAULT_STATE.period,
       distance: DEFAULT_STATE.distance,
-      coords: null,
+      // Location lifecycle: idle -> requesting -> granted | denied, or unavailable when the
+      // browser has no geolocation API. Coordinates exist only while granted.
+      geo: { status: "idle", coords: null },
       events: [],
       now: new Date(),
     };
@@ -436,7 +438,7 @@
       const lat = Number.parseFloat(params.get("lat") || "");
       const lon = Number.parseFloat(params.get("lon") || "");
       if (Number.isFinite(lat) && Number.isFinite(lon)) {
-        state.coords = { lat, lon };
+        state.geo = { status: "granted", coords: { lat, lon } };
       }
     }
 
@@ -472,10 +474,30 @@
       return options;
     }
 
-    function setGeoStatus(message) {
+    function geoStatusMessage() {
+      const radius = getDistanceRadius();
+      if (radius === null) {
+        return "Distance: anywhere";
+      }
+      if (state.geo.status === "requesting") {
+        return "Distance: requesting your location...";
+      }
+      if (state.geo.status === "unavailable") {
+        return "Distance: geolocation not available on this device.";
+      }
+      if (state.geo.status === "denied") {
+        return "Distance: location unavailable, showing anywhere.";
+      }
+      if (state.geo.status === "granted") {
+        return `Distance: using your location within ${radius} km.`;
+      }
+      return "Distance: anywhere";
+    }
+
+    function renderGeoStatus() {
       const node = document.getElementById("geo-status");
       if (node) {
-        node.textContent = message;
+        node.textContent = geoStatusMessage();
       }
     }
 
@@ -502,9 +524,9 @@
       if (state.distance !== DEFAULT_STATE.distance) {
         params.set("distance", state.distance);
       }
-      if (state.coords && state.distance !== "any") {
-        params.set("lat", state.coords.lat.toFixed(6));
-        params.set("lon", state.coords.lon.toFixed(6));
+      if (state.geo.coords && state.distance !== "any") {
+        params.set("lat", state.geo.coords.lat.toFixed(6));
+        params.set("lon", state.geo.coords.lon.toFixed(6));
       }
 
       url.search = params.toString();
@@ -543,10 +565,11 @@
         }
         button.addEventListener("click", () => {
           state[stateKey] = value;
-          if (stateKey === "distance") {
-            onDistanceChange();
-          }
           renderAll();
+          if (stateKey === "distance") {
+            // Location may arrive after the click, so results must be rendered again then.
+            onDistanceChange().then(renderAll);
+          }
         });
         container.appendChild(button);
       }
@@ -668,31 +691,34 @@
       return null;
     }
 
+    // The radius that actually filters results: the chosen distance, but only once we know where
+    // the user is. Until then (requesting, denied, unavailable) results are not distance-filtered.
+    function getActiveRadius() {
+      return state.geo.coords ? getDistanceRadius() : null;
+    }
+
     async function requestCoords() {
       if (!navigator.geolocation) {
-        setGeoStatus("Distance: geolocation not available on this device.");
+        state.geo = { status: "unavailable", coords: null };
         return;
       }
 
-      setGeoStatus("Distance: requesting your location...");
+      state.geo = { status: "requesting", coords: null };
+      renderGeoStatus();
       await new Promise((resolve) => {
         navigator.geolocation.getCurrentPosition(
           (position) => {
-            state.coords = {
-              lat: position.coords.latitude,
-              lon: position.coords.longitude,
+            state.geo = {
+              status: "granted",
+              coords: {
+                lat: position.coords.latitude,
+                lon: position.coords.longitude,
+              },
             };
-            const radius = getDistanceRadius();
-            setGeoStatus(
-              radius
-                ? `Distance: using your location within ${radius} km.`
-                : "Distance: using your location."
-            );
             resolve();
           },
           () => {
-            setGeoStatus("Distance: location unavailable, showing anywhere.");
-            state.coords = null;
+            state.geo = { status: "denied", coords: null };
             resolve();
           },
           { timeout: 7000 }
@@ -701,16 +727,12 @@
     }
 
     async function onDistanceChange() {
-      const radius = getDistanceRadius();
-      if (radius === null) {
-        setGeoStatus("Distance: anywhere");
-        return;
-      }
-      if (!state.coords) {
+      const needsLocation =
+        getDistanceRadius() !== null && !state.geo.coords && state.geo.status !== "requesting";
+      if (needsLocation) {
         await requestCoords();
-      } else {
-        setGeoStatus(`Distance: using your location within ${radius} km.`);
       }
+      renderGeoStatus();
     }
 
     function categoryMatches(event) {
@@ -740,14 +762,14 @@
         score += 0.2;
       }
 
-      const radius = getDistanceRadius();
-      if (
-        radius !== null &&
-        state.coords &&
-        typeof event.lat === "number" &&
-        typeof event.lon === "number"
-      ) {
-        const kilometers = distanceKm(state.coords.lat, state.coords.lon, event.lat, event.lon);
+      const radius = getActiveRadius();
+      if (radius !== null && typeof event.lat === "number" && typeof event.lon === "number") {
+        const kilometers = distanceKm(
+          state.geo.coords.lat,
+          state.geo.coords.lon,
+          event.lat,
+          event.lon
+        );
         if (kilometers > radius) {
           return -1;
         }
@@ -768,14 +790,14 @@
       if (state.period !== "any") {
         tags.push(state.period);
       }
-      const radius = getDistanceRadius();
-      if (
-        radius !== null &&
-        state.coords &&
-        typeof event.lat === "number" &&
-        typeof event.lon === "number"
-      ) {
-        const kilometers = distanceKm(state.coords.lat, state.coords.lon, event.lat, event.lon);
+      const radius = getActiveRadius();
+      if (radius !== null && typeof event.lat === "number" && typeof event.lon === "number") {
+        const kilometers = distanceKm(
+          state.geo.coords.lat,
+          state.geo.coords.lon,
+          event.lat,
+          event.lon
+        );
         tags.push(`${kilometers.toFixed(1)} km`);
       }
       return tags;
@@ -916,6 +938,7 @@
       renderChoices("period-options", periodOptions, "period");
       renderChoices("distance-options", distanceOptions, "distance");
       renderEvents();
+      renderGeoStatus();
       setShareStatus("");
     }
 
