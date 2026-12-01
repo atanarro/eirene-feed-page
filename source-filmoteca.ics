@@ -391,4 +391,31 @@ DESCRIPTION:Fecha y Hora: Domingo 13 de diciembre a las 20:30h (Sala 1. GU
 LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
  id
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Función de noche
+DTSTART;TZID=Europe/Madrid:20261215T173000
+UID:1d135ea9312aea2888bc6d7c401d9304b282e4019174e86f0b8a8c5ceae8130e
+CATEGORIES:cinema
+DESCRIPTION:Fecha y Hora: Martes 15 de diciembre a las 17:30h (Sala 1. OTR
+ AS SESIONES) *Aunque las entradas aparezcan como agotadas en web\, pueden 
+ adquirirse en taquilla entradas para las sesiones del día (de 17h a 20h)
+ \n\nRelease year: 1981\n\nOriginal language: ES\n\nhttps://entradasfilmote
+ ca.sacatuentrada.es/es/productos/descripcion/funcion-de-noche-15-dic
+LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:El perro que no calla
+DTSTART;TZID=Europe/Madrid:20261215T190000
+UID:26a2c4213bcc766840ce8f441903ec12fa888dca0e16ff711ba37208cbff54aa
+CATEGORIES:cinema
+DESCRIPTION:Fecha y Hora: Martes 15 de diciembre a las 19:00h (Sala 2. EL 
+ PRESENTE EN ESCENA. CINE ARGENTINO DEL SIGLO XXI) *Aunque las entradas apa
+ rezcan como agotadas en web\, pueden adquirirse en taquilla entradas para 
+ las sesiones del día (de 17h a 20h)\n\nRelease year: 2021\n\nOriginal lan
+ guage: ES\n\nhttps://entradasfilmoteca.sacatuentrada.es/es/productos/descr
+ ipcion/el-perro-que-no-calla-15-dic
+LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
+ id
+END:VEVENT
 END:VCALENDAR

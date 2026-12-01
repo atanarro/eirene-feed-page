@@ -2,6 +2,17 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
+SUMMARY:Los miserables
+DTSTART;TZID=Europe/Madrid:20110911T000000
+DTEND;TZID=Europe/Madrid:20270117T000000
+UID:e63fa80959942ee2ad0aeab5b906a74530e3eec04802ea5a60e2903a996751ab
+CATEGORIES:exhibition
+DESCRIPTION:Uno de los musicales de mayor éxito de todos los tiempos (T. 
+ Apolo. Mar-dom).\n\nhttps://www.madridcitytourism.com/agenda/miserables-te
+ atro-apolo
+LOCATION:Teatro Apolo - Plaza de Tirso de Molina\, 1\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Odisea. El viaje inmersivo
 DTSTART;TZID=Europe/Madrid:20160918T000000
 DTEND;TZID=Europe/Madrid:20261209T000000
@@ -13,6 +24,17 @@ DESCRIPTION:Experiencia inmersiva que transporta a la antigua Grecia del
  .com/agenda/
 LOCATION:MAD (Madrid Artes Digitales) Centro de Experiencias Inmersivas - 
  de Legazpi\, 8\, Madrid\, 28045
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emociones: Espectáculo Flamenco
+DTSTART;TZID=Europe/Madrid:20230929T000000
+DTEND;TZID=Europe/Madrid:20271231T000000
+UID:fdda38794eddc62808376c23fd6f718911c08a3ee055cb5f870faa5c35f406c0
+CATEGORIES:exhibition
+DESCRIPTION:Ideal para descubrir este arte (Teatro Flamenco Madrid. Lun a 
+ dom).\n\nhttps://www.madridcitytourism.com/agenda/emociones-espectaculo-fl
+ amenco-teatro-flamenco-madrid
+LOCATION:Teatro Flamenco Madrid - Calle del Pez\, 10\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Exponencial. De analógicos a digitales
@@ -121,18 +143,6 @@ DESCRIPTION:Una Experiencia Jurásica inolvidable que hará viajar a peque
  ñas\, pequeños y mayores millones de años atrás (ABC Serrano. Hasta 31
   diciembre).\n\nhttps://dinokids-experience.com/#la-expo
 LOCATION:ABC Serrano - de Serrano \, 61\, Madrid\, 28006
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HELNWEIN: mundos invertidos
-DTSTART;TZID=Europe/Madrid:20260325T000000
-DTEND;TZID=Europe/Madrid:20261130T000000
-UID:589bff2b47fe2569cb5e1920515f441c0e2aa7c4a42b54347667e7768faccc2a
-CATEGORIES:exhibition
-DESCRIPTION:El extraordinario universo visual del artista austro irlandés
-  Gottfried Helnwein protagoniza esta exposición que reúne varias de sus 
- más icónicas obras (SOLO Independencia. Hasta 30 noviembre).\n\nhttps://
- solocontemporary.com/projects/helnwein-mundos-invertidos/
-LOCATION:SOLO Independencia - de la Independencia\, 5\, Madrid\, 28001
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Antonio Ballester Moreno. El cielo y la tierra
@@ -367,19 +377,6 @@ DESCRIPTION:Una experiencia sensorial única en la que disfrutar de las ob
  ras del pintor a gran escala y en movimiento (Nomad Museo Inmersivo. Miér
  coles\, viernes y domingos).\n\nhttps://www.nomadmuseo.es/van-gogh/
 LOCATION:Nomad Museo Inmersivo - Gran Vía\, 78\, Madrid\, 28013
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Biblioteca Habsbúrgica. Semblanzas impresas de una dinastía
-DTSTART;TZID=Europe/Madrid:20260901T000000
-DTEND;TZID=Europe/Madrid:20261130T000000
-UID:c3f46f23b2231e4f264f1464a140aa0fd2654337808843593cf1dd56b962c4de
-CATEGORIES:exhibition
-DESCRIPTION:La exposición recorre la imagen impresa de la dinastía Habsb
- urgo a través de más de cien obras históricas (Biblioteca Histórica UC
- M Marqués de Valdecilla. Hasta 30 noviembre).\n\nhttps://biblioteca.ucm.e
- s/historica/biblioteca-habsburgica-semblanzas-impresas
-LOCATION:Biblioteca Histórica UCM Marqués de Valdecilla - del Noviciado
- \, 3\, Madrid\, 28015
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:José Manuel Ballester (PHotoESPAÑA 2026)
@@ -628,6 +625,17 @@ LOCATION:Real Academia de Bellas Artes de San Fernando - de Alcalá\, 13\,
   Madrid\, 28014
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:El Alma al Aire\, el musical
+DTSTART;TZID=Europe/Madrid:20260929T000000
+DTEND;TZID=Europe/Madrid:20270331T000000
+UID:f2b7f8633fce0f5bbc1e8fe71d86559800593e61e53858cb3b1bc6a375d0fcdb
+CATEGORIES:exhibition
+DESCRIPTION:Con las canciones de Alejandro Sanz (Teatro Coliseum. Miér a 
+ dom).\n\nhttps://www.madridcitytourism.com/agenda/alma-aire-musical-teatro
+ -ocaso-coliseum
+LOCATION:Teatro Ocaso Coliseum - Calle Gran Vía\, 78\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Evolución
 DTSTART;TZID=Europe/Madrid:20260930T000000
 DTEND;TZID=Europe/Madrid:20270328T000000
@@ -675,6 +683,16 @@ DESCRIPTION:Exposición sobre la obra y trayectoria del arquitecto Antonio
   Lamela en el centenario de su nacimiento (COAM. Hasta 10 dic).\n\nhttps:/
  /www.lamela.com/noticia-de-prensa/exposicion-conmemorativa/
 LOCATION:COAM - de Hortaleza\, 63\, Madrid\, 28004
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wicked\, el musical
+DTSTART;TZID=Europe/Madrid:20261002T000000
+DTEND;TZID=Europe/Madrid:20270131T000000
+UID:41b40c6aba919303dd7815ec3c889cc30118021ba91d9784fb01fb0bfa0dadb9
+CATEGORIES:exhibition
+DESCRIPTION:Nuevo Teatro Alcalá. Mar-dom. Hasta 31 ene.\n\nhttps://www.m
+ adridcitytourism.com/agenda/wicked-musical-nuevo-teatro-alcala
+LOCATION:Nuevo Teatro Alcalá - Calle de Jorge Juan\, 62\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cristina de Suecia. Pasión por la escultura
@@ -1000,6 +1018,17 @@ DESCRIPTION:Exposición que analiza el papel cotidiano de los niños en la
 LOCATION:Museo Arqueológico Nacional - de Serrano\, 13\, Madrid\, 28001
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:El universo freudiano de Dalí
+DTSTART;TZID=Europe/Madrid:20261020T000000
+DTEND;TZID=Europe/Madrid:20270124T000000
+UID:10287db0a299ed531d4e79b437af329c2548c5da0ea14008845ec11b6f90d569
+CATEGORIES:exhibition
+DESCRIPTION:Museo Nacional Thyssen-Bornemisza. Hasta 24 ene\n\nhttps://www
+ .madridcitytourism.com/agenda/universo-freudiano-dali-museo-nacional-thyss
+ en-bornemisza
+LOCATION:Museo Nacional Thyssen-Bornemisza - Paseo del Prado\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“De Madrid al cielo” VI Concurso de fotografía del Museo de H
  istoria de Madrid
 DTSTART;TZID=Europe/Madrid:20261021T000000
@@ -1038,6 +1067,18 @@ DESCRIPTION:Patrimonio Nacional expone un destacado conjunto de arcas\, ar
  .es/exposicion/el-arte-de-guardar/dd94f408-bf69-a86b-b8a4-9f9abc742a33
 LOCATION:Galería de las Colecciones Reales - de Bailén\, 8\, Madrid\, 28
  013
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aqua Mater. Sebastião Salgado
+DTSTART;TZID=Europe/Madrid:20261025T000000
+DTEND;TZID=Europe/Madrid:20270131T000000
+UID:d17e03caa0aa3c0472a9c7421cb63f8416c87c1725871090acddd392f1fe762f
+CATEGORIES:exhibition
+DESCRIPTION:Fundación Canal. Sala Castellana 214. Hasta 31 ene\n\nhttps:/
+ /www.madridcitytourism.com/agenda/aqua-mater-sebastiao-salgado-fundacion-c
+ anal-sala-castellana-214
+LOCATION:Fundación Canal. Sala Castellana 214 - Paseo de la Castellana\, 
+ 214\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Max Aub. El laberinto del siglo XX
@@ -1121,6 +1162,18 @@ DESCRIPTION:La exposición de Juana González que explora los límites ent
 LOCATION:CentroCentro - de Cibeles\, 1\, Madrid\, 28014
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Flamenco Real 26/27
+DTSTART;TZID=Europe/Madrid:20261028T000000
+DTEND;TZID=Europe/Madrid:20270625T000000
+UID:f41021eca20760c21b02b773bebcec1d8592bd2e35d3aef67e40835964313e6a
+CATEGORIES:exhibition
+DESCRIPTION:Tres días al mes con el mejor flamenco (Teatro Real. Hasta 25
+  jun).\n\nhttps://www.madridcitytourism.com/agenda/flamenco-real-salon-bai
+ le-teatro-real
+LOCATION:Salón de Baile del Teatro Real - Plaza de Isabel II\, s/n\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Anupama Kundoo. Construyendo conocimiento
 DTSTART;TZID=Europe/Madrid:20261029T000000
 DTEND;TZID=Europe/Madrid:20270124T000000
@@ -1171,6 +1224,18 @@ DESCRIPTION:Exposición que reúne creaciones de calzado contemporáneo in
 LOCATION:Museo del Traje - de Juan de Herrera\, 2\, Madrid\, 28040
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:KURIOS - Cirque du Soleil
+DTSTART;TZID=Europe/Madrid:20261029T000000
+DTEND;TZID=Europe/Madrid:20261227T000000
+UID:aa976af458271147633638104747f5426ee4057247d261b4a056d6e57ebbb0f2
+CATEGORIES:exhibition
+DESCRIPTION:Por primera vez en España (Escenario Puerta del Ángel. Hasta
+  27 dic).\n\nhttps://www.madridcitytourism.com/agenda/kurios-gabinete-curi
+ osidades-cirque-du-soleil-escenario-puerta-angel
+LOCATION:Escenario Puerta del Ángel - Paseo del Embarcadero\, Recinto Fer
+ ial de la Casa de Campo\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Roberta Marrero. Yo soy la navaja y la herida
 DTSTART;TZID=Europe/Madrid:20261030T000000
 DTEND;TZID=Europe/Madrid:20270131T000000
@@ -1181,6 +1246,16 @@ DESCRIPTION:Exposición retrospectiva sobre la obra gráfica\, poética y
  /www.cultura.gob.es/mromanticismo/programacion/exposiciones/actuales/rober
  ta-marrero-navaja-herida.html
 LOCATION:Museo del Romanticismo - de San Mateo\, 13\, Madrid\, 28004
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Circlassica: Extraordinarios
+DTSTART;TZID=Europe/Madrid:20261030T000000
+DTEND;TZID=Europe/Madrid:20270117T000000
+UID:95a0a4a5a8fe1395d266a2035779d78572c6053de6affa1ac924b73f663247a1
+CATEGORIES:exhibition
+DESCRIPTION:IFEMA MADRID. Vier a dom.\n\nhttps://www.madridcitytourism.com
+ /agenda/circlassica-ifema-madrid
+LOCATION:IFEMA MADRID - Avenida del Partenón\, 5\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Camões: vida\, obra y pervivencia en la cultura hispánica
@@ -1300,6 +1375,16 @@ DESCRIPTION:Por primera vez en España\, se expone la reconstrucción de e
 LOCATION:Museo Reina Sofía - de Santa Isabel\, 52\, Madrid\, 28012
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Circo Price en Navidad - Circo Raluy Legacy
+DTSTART;TZID=Europe/Madrid:20261118T000000
+DTEND;TZID=Europe/Madrid:20270106T000000
+UID:e9c3273bd8d1938ab54f54c7af2552f5af2871c8dbf2d1293d81620946c3d9d4
+CATEGORIES:exhibition
+DESCRIPTION:Tradición circense española (Hasta 6 ene).\n\nhttps://www.ma
+ dridcitytourism.com/agenda/circo-price-navidad-teatro-circo-price
+LOCATION:Teatro Circo Price - Ronda de Atocha\, 35\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Hans Baldung Grien
 DTSTART;TZID=Europe/Madrid:20261120T000000
 DTEND;TZID=Europe/Madrid:20270307T000000
@@ -1386,6 +1471,28 @@ LOCATION:Espacio Fundación Telefónica - de Fuencarral\, 3\, Madrid\, 280
  04
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:75 Aniversario Camarón
+DTSTART;TZID=Europe/Madrid:20261201T000000
+DTEND;TZID=Europe/Madrid:20261201T000000
+UID:b28e8d3ebf07b551ff0f2633191a64aafee23e6bcb6159230c746814d50918f9
+CATEGORIES:exhibition
+DESCRIPTION:P. Alborán\, M. Poveda\, S.Baras y muchos más (Movistar Are
+ na. 1 dic).\n\nhttps://www.madridcitytourism.com/agenda/75-aniversario-cam
+ aron-movistar-arena
+LOCATION:Movistar Arena - Avenida de Felipe II\, s/n\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Flipar - Jorge Blass
+DTSTART;TZID=Europe/Madrid:20261202T000000
+DTEND;TZID=Europe/Madrid:20270117T000000
+UID:8ea0e88ccb7f5b3cd322b0405c933826c6d1ec2e45f7ec7d7fd086f33c900178
+CATEGORIES:exhibition
+DESCRIPTION:Para el mago madrileño lo imposible no existe (G.T.Pavón. Co
+ nsultar fechas).\n\nhttps://www.madridcitytourism.com/agenda/flipar-jorge-
+ blass-gran-teatro-pavon
+LOCATION:Gran Teatro Pavón - Calle de Embajadores\, 9\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:De duque a rey. El primer viaje de Carlos
 DTSTART;TZID=Europe/Madrid:20261203T000000
 DTEND;TZID=Europe/Madrid:20270328T000000
@@ -1398,5 +1505,39 @@ DESCRIPTION:Exposición centrada en la llegada del príncipe a España en
  prefLang-es/01cienciamuseo--02museo--06prensa-museo-naval--01noticias--202
  6--octubre--DeDuqueaRey-es?_selectedNodeID=6113087&_pageAction=selectItem
 LOCATION:Museo Naval - del Prado\, 3\, Madrid\, 28014
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Coro de estancias x Ana Almagro
+DTSTART;TZID=Europe/Madrid:20261203T000000
+DTEND;TZID=Europe/Madrid:20261204T000000
+UID:7a4b2c36f63de075788e90c24474add1a204fc1d5a75dfc1d6cf5ce13dfaac42
+CATEGORIES:exhibition
+DESCRIPTION:Pieza coreográfica de flamenco contemporáneo (Canal. 3 y 4 d
+ ic).\n\nhttps://www.madridcitytourism.com/agenda/coro-estancias-x-ana-alma
+ gro-teatros-canal
+LOCATION:Teatros del Canal - Calle de Cea Bermúdez\, 1\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A puerta cerrada
+DTSTART;TZID=Europe/Madrid:20261205T000000
+DTEND;TZID=Europe/Madrid:20261230T000000
+UID:ecb35adb0847b655e9cc03449821adec84a7a0d4e3380a52f001daca3b2eea5e
+CATEGORIES:exhibition
+DESCRIPTION:Reparto de lujo para la obra de Sartre (Teatros Canal. Mar a d
+ om. 5 a 30 dic).\n\nhttps://www.madridcitytourism.com/agenda/puerta-cerrad
+ a-teatros-canal
+LOCATION:Teatros del Canal - Calle de Cea Bermúdez\, 1\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atlético de Madrid - Real Betis
+DTSTART;TZID=Europe/Madrid:20261206T000000
+DTEND;TZID=Europe/Madrid:20261206T000000
+UID:cc4e0e2494427c4aa8dd848eb822f1dc30f3d13fc6fab9f17d3ab255c5288c5a
+CATEGORIES:exhibition
+DESCRIPTION:LALIGA EA SPORTS. Estadio Metropolitano. 6 dic.\n\nhttps://www
+ .madridcitytourism.com/agenda/atletico-madrid-real-betis-laliga-ea-sports-
+ estadio-metropolitano
+LOCATION:Estadio Riyadh Air Metropolitano - Avenida de Luis Aragonés\, s/
+ n\, Madrid
 END:VEVENT
 END:VCALENDAR

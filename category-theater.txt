@@ -1,5 +1,5 @@
 Eirene feed debug
-Total events: 19
+Total events: 35
 
 [1] Menú cerrado
   id: c04ffdfa2569e0b272eb7ea6ee0b0cbdce4b2ba2a1340620c0c861df59513838
@@ -56,29 +56,18 @@ Total events: 19
   url: https://dramatico.inaem.gob.es/evento/quiero-imaginar-un-mundo-nuevos-dramaticos/
   description: Encuentro con el equipo artístico: 8 y 10 DIC 2026
 
-[6] LIBRES!!! Función para estudiantes
-  id: 9b49799eb9ef254317f0be3ef82e79eaf2d55982a57017920365af6ddd15122f
-  start: 2026-11-30T12:00:00+01:00
+[6] Federico. No hay olvido, ni sueño: Carne viva
+  id: 4cdb341c9c88783bbfbaabaf7991f8fe70c768d7938511b12a6a886781bdeea4
+  start: 2026-12-02T19:30:00+01:00
   end: N/A
   category: theater
   source: teatro_del_barrio
   location: Teatro del Barrio - Calle de Zurita, 20, Madrid
   coordinates: 40.4096081, -3.699174
-  url: https://teatrodelbarrio.com/libres-funcion-para-estudiantes/
-  description: Programación en Teatro del Barrio
+  url: https://teatrodelbarrio.com/federico-no-hay-olvido-ni-sueno-carne-viva/
+  description: ¡Ya solo quedan 3 plazas!
 
-[7] ¡Ay, Carmela!
-  id: ff48cb746dbd0a7ac3d2430d105c7f7f811bbcb503345af8b8a255a4d0c5d0c7
-  start: 2026-11-30T19:30:00+01:00
-  end: N/A
-  category: theater
-  source: teatro_del_barrio
-  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
-  coordinates: 40.4096081, -3.699174
-  url: https://teatrodelbarrio.com/ay-carmela/
-  description: Localidades agotadas
-
-[8] Un obús en el corazón
+[7] Un obús en el corazón
   id: 1decd55e79ce82fe3589318f50effa59426cec8c2bd9ab97eaf88c65c7770a87
   start: 2026-12-02T20:00:00+01:00
   end: 2026-12-20T20:00:00+01:00
@@ -88,6 +77,17 @@ Total events: 19
   coordinates: 40.4221905, -3.6953856
   url: https://tickets.oneboxtds.com/teatroinfantaisabel/events/56092
   description: Un intenso monólogo interpretado por el actor hispanolibanés Hovik Keuchkerian (Teatro Infanta Isabel. 2 a 20 diciembre). | Viernes: 20:00 h No hay función : lunes 14 diciembre Por petición de la compañía no se permite la entrada una vez comenzada la función
+
+[8] VII ENCUENTROS IBEROAMERICANOS. MACOMAD CANSADAS. AL BORDE DEL ABISMO. DE MARÍA SAN MIGUEL Y GABRIELA WIENER
+  id: 731f9904436ac3b917b83122a18951c885f441b274d4277dbd26f36770f28898
+  start: 2026-12-03T19:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/vii-encuentros-iberoamericanos-macomad-cansadas-al-borde-del-abismo-de-maria-san-miguel-y-gabriela-wiener/
+  description: Programación en Teatro del Barrio
 
 [9] Juan Berlanga
   id: 2c3b15baad1a4e88d796c312f4a57ab036396b37635eb50ef6160a3976680a93
@@ -100,7 +100,18 @@ Total events: 19
   url: https://www.mataderomadrid.org/programacion/juan-berlanga
   description: El próximo viernes, 4 de diciembre de 2026, tras la representación, tendrá lugar el encuentro del público con el equipo artístico de la compañía. Modera: Daniel Galindo Los encuentros con el público son una ocasión especial para que los espectadores puedan intercambiar impresiones sobre el espectáculo, en compañía del equipo artístico. Estos encuentros son de entrada libre hasta completar aforo.
 
-[10] Cía. Juan Berlanga
+[10] Arrancamiento
+  id: 5121ac9e46e5e8cf2f30859f9dd6f24987f6e85910fcc0b34f79a70f18e184a2
+  start: 2026-12-04T19:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/arrancamiento/
+  description: Disponible
+
+[11] Cía. Juan Berlanga
   id: b641a9562e93c4ac75bc10b556e25227a184209630d325fbd81901ab2d8c2e43
   start: 2026-12-04T20:00:00+01:00
   end: N/A
@@ -111,7 +122,7 @@ Total events: 19
   url: https://www.mataderomadrid.org/programacion/cia-juan-berlanga
   description: Centro Danza Matadero presenta el estreno absoluto de El salto de Butes, el nuevo montaje de Juan Berlanga (Premio Max 2026 a Mejor Intérprete masculino de Danza). Desde la raíz de la danza española y el flamenco, El salto de Butes es una creación original de gran formato para seis intérpretes que convierte un mito casi secreto —el de Butes, argonauta del viaje de Jasón— en un gesto contemporáneo: dejar de estar atado cuando el "canto" de lo nuevo hace temblar al mástil. La pieza, que cuenta con colaboradores como Niño de Elche en la composición y dirección musical y Alberto Conejero en la dramaturgia, transita de lo coral a lo íntimo: de la construcción de una alianza —la nave de Argos— a la fisura que provoca el desvío. El cuerpo aparece como materia viva y herramienta plástica; la escena queda escrita por la acción, por la huella y por sus consecuencias. "Butes fue el único de los argonautas que se entregó al canto de las sirenas. Mientras sus compañeros se protegían de aquella llamada irresistible, él decidió escuchar. No se ató al mástil. No apartó el oído. Saltó al mar. Héroe casi secreto de la mitología griega, Butes encarna la eterna lucha entre la razón y el deseo, la civilización y lo salvaje, la norma y la disidencia, la música melodiosa y la animal. Observado siempre como un personaje secundario de la expedición de Orfeo y los argonautas, aquí se hace protagonista para interrogarnos sobre nuestros límites, nuestras renuncias y nuestros deseos oscuros. Sobre el escenario, los cuerpos construyen, sostienen y rompen. La materia deja huellas. El espacio cambia. Y cada decisión transforma aquello que toca. Porque hay saltos que no terminan cuando abandonamos el barco. Empiezan justo ahí. De eso habla esta pieza. De la distancia que existe entre escuchar una llamada y atreverse a responderla. Este no es solo el salto de un personaje mítico. Es el mío". Juan Berlanga Juan Berlanga es artista residente en Centro Danza Matadero para la Temporada 2026.
 
-[11] DONDE CRECEN LOS TARAYS
+[12] DONDE CRECEN LOS TARAYS
   id: f0c8a9e0b607887226a90528ce9e649a8daf78ed80c2efdf046038a5268c744a
   start: 2026-12-04T20:00:00+01:00
   end: N/A
@@ -142,7 +153,18 @@ El relato sucede delante.
 
 El mar no se detiene.
 
-[12] DONDE CRECEN LOS TARAYS
+[13] No solo duelen los golpes.
+  id: 811e4cfa9722ded4696340352a86deffe87550c877c10990e4c30cd085f8aeef
+  start: 2026-12-05T13:00:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/no-solo-duelen-los-golpes/
+  description: Disponible
+
+[14] DONDE CRECEN LOS TARAYS
   id: a5ce50a4ca163617f3fb8e5dc4e351cd92053e864ba278bd5e6da630846b5c65
   start: 2026-12-05T20:00:00+01:00
   end: N/A
@@ -173,7 +195,7 @@ El relato sucede delante.
 
 El mar no se detiene.
 
-[13] DONDE CRECEN LOS TARAYS
+[15] DONDE CRECEN LOS TARAYS
   id: 0ddd5e51dbb5476904e6af933f2b2329db95dc93d806a543629fdbbf6ccb3484
   start: 2026-12-06T19:30:00+01:00
   end: N/A
@@ -204,7 +226,40 @@ El relato sucede delante.
 
 El mar no se detiene.
 
-[14] Presentación libro
+[16] Cantando bajo las balas
+  id: f62ccd6772612e53981046361394f9cb747a5869a1ddf67454e59c09d386767b
+  start: 2026-12-07T19:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/cantando-bajo-las-balas/
+  description: Disponible
+
+[17] Solo quería bailar
+  id: 0d499ec88ba781a1b70aa88f092c04a8f388b373354b618a4d3a78eaa86963b0
+  start: 2026-12-09T19:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/solo-queria-bailar/
+  description: Disponible
+
+[18] Encerrona de Pepe Viyuela
+  id: 5cfae688c420de18f74269c6f2c4e315b8464a064210c2fdcdc81f9f240721e4
+  start: 2026-12-09T21:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/pepe-viyuela-encerrona/
+  description: ¡Ya solo quedan 1 plazas!
+
+[19] Presentación libro
   id: f29710f56368e96136309bf2d42cada8bbc367f563f45981625904492d7f9dd6
   start: 2026-12-10T19:00:00+01:00
   end: N/A
@@ -225,7 +280,40 @@ Existimos gracias a que cooperamos. Somos seres simbióticos en un planeta simbi
 
 El jueves 10 de diciembre a las 19h charlaremos sobre ello con los autores Yayo Herrero y Luis Demano, el editor de Litera Juan Romero, la periodista e investigadora Olga Rodríguez y la escritora Belén Gopegui.
 
-[15] DONDE CRECEN LOS TARAYS
+[20] Haced con mi piel un tambor
+  id: 10c91ee31533c44726a3ff04f15e57dc80fd9814fb1522166035b5f19b250a90
+  start: 2026-12-10T19:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/haced-con-mi-piel-un-tambor/
+  description: Disponible
+
+[21] POLARIZADAS. Un show de dos zorras polares
+  id: cd46d8b3171eacc75ab56372443ba6f0acceb47add2c08bad9590f91576cd29c
+  start: 2026-12-10T22:15:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/polarizadas-un-show-de-dos-zorras-polares/
+  description: Disponible
+
+[22] Haced con mi piel un tambor
+  id: 85e1c2775330be1b9163cc99491fa4bd87d4ef62608eb110abe75cb6d95ba6a2
+  start: 2026-12-11T19:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/haced-con-mi-piel-un-tambor/
+  description: Disponible
+
+[23] DONDE CRECEN LOS TARAYS
   id: dcbeb79f1e6d0c2360be89cec9f3099bce3abe210bb0c43f362c7de48bd966a5
   start: 2026-12-11T20:00:00+01:00
   end: N/A
@@ -256,7 +344,18 @@ El relato sucede delante.
 
 El mar no se detiene.
 
-[16] Ballet Flamenco de Andalucía
+[24] Feishow
+  id: 50f977222db60f71cd63a2d636d42e53acea9140672fd7a8bb6cc5b0c03b7a84
+  start: 2026-12-11T22:15:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/feishow/
+  description: Disponible
+
+[25] Ballet Flamenco de Andalucía
   id: bc530b5c0e28013f20b5c5ea0814782622f49f8662919b6a64e00c298ec71688
   start: 2026-12-12T12:00:00+01:00
   end: N/A
@@ -267,7 +366,29 @@ El mar no se detiene.
   url: https://www.mataderomadrid.org/programacion/ballet-flamenco-de-andalucia-1
   description: El sábado 12 de diciembre, tras la representación, tendrá lugar el encuentro del público con el equipo artístico del Ballet Flamenco de Andalucía. Modera: Julio Bravo. Los encuentros con el público son una ocasión especial para que los espectadores puedan intercambiar impresiones sobre el espectáculo, en compañía del equipo artístico. Estos encuentros son de entrada libre hasta completar aforo.
 
-[17] DONDE CRECEN LOS TARAYS
+[26] Arte Compacto. El vermut
+  id: 4a6b147a12d7444428f9f383a9c83537ef08cfb0de8654dd2ffe5e0f8da05d69
+  start: 2026-12-12T13:00:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/arte-compacto/
+  description: ¡Ya solo quedan 10 plazas!
+
+[27] Haced con mi piel un tambor
+  id: 96aca49fe4656013c5ad348cd58a5389ab817e92d3f4ae7cb9f93877c74e506e
+  start: 2026-12-12T19:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/haced-con-mi-piel-un-tambor/
+  description: Disponible
+
+[28] DONDE CRECEN LOS TARAYS
   id: b075f974a0737d45cfee5298e5525396c8ce4b28b09bc538148229abdd9b3302
   start: 2026-12-12T20:00:00+01:00
   end: N/A
@@ -298,7 +419,18 @@ El relato sucede delante.
 
 El mar no se detiene.
 
-[18] El show de Ignatius Farray
+[29] Feishow
+  id: e36bc6c8a0a495d8045bd09df5890cff211b97714e9c4973af6b7b9b017ab703
+  start: 2026-12-12T22:15:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/feishow/
+  description: Disponible
+
+[30] El show de Ignatius Farray
   id: 5267d8922aa438e284960e0b5d44b8b56b367e164ed47a1e8df08c48c146cb57
   start: 2026-12-12T22:30:00+01:00
   end: 2026-12-12T22:30:00+01:00
@@ -309,7 +441,29 @@ El mar no se detiene.
   url: https://www.teatroinfantaisabel.es/obra/el-show-de-ignatius-farray/
   description: Un monólogo de humor absurdo donde el canario narra sus inicios en la comedia (Teatro Infanta Isabel. 28 nov, 12 dic, 30 ene, 20 feb, 20 mar, 10 abr, 22 may). | 22:30 h
 
-[19] DONDE CRECEN LOS TARAYS
+[31] "Una habitación propia", de VIRGINIA WOOLF
+  id: f6eec71a5d2a857a44c46ade1a5e14508166745786bafe69d6edca3379802720
+  start: 2026-12-13T13:00:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/una-habitacion-propia-de-virginia-woolf/
+  description: ¡Ya solo quedan 1 plazas!
+
+[32] Haced con mi piel un tambor
+  id: 786695ca842f49f7fc7192f3eadc32cbfcc705e8ba737b875b3500a19a22d257
+  start: 2026-12-13T18:00:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/haced-con-mi-piel-un-tambor/
+  description: Disponible
+
+[33] DONDE CRECEN LOS TARAYS
   id: 2d760bd102c8ec066266e59b73e5fedae9a8d1ac46b03582459173848060795d
   start: 2026-12-13T19:30:00+01:00
   end: N/A
@@ -339,3 +493,25 @@ En escena, tres urnas de metacrilato contienen el agua. Cuando una de las mujere
 El relato sucede delante.
 
 El mar no se detiene.
+
+[34] El siglo migrante
+  id: 3df4fd65466700ab4a5ebc60bc62e612c87791bb92a424883fb53a7c3adcc236
+  start: 2026-12-13T20:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/el-siglo-migrante/
+  description: Disponible
+
+[35] DESDE 1976, CONTIGO, SÁHARA
+  id: f140b129ec409f21e4d615324d57a8c6ea6d872feda26a6355febfd6f75581ff
+  start: 2026-12-15T19:00:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/desde-1976-contigo-sahara/
+  description: ¡Ya solo quedan 30 plazas!
