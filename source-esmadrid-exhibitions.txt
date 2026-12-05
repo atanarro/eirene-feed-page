@@ -1,5 +1,5 @@
 Eirene feed debug
-Total events: 123
+Total events: 125
 
 [1] Los miserables
   id: e63fa80959942ee2ad0aeab5b906a74530e3eec04802ea5a60e2903a996751ab
@@ -1024,7 +1024,18 @@ Total events: 123
   url: https://www.madridcitytourism.com/agenda/flamenco-real-salon-baile-teatro-real
   description: Tres días al mes con el mejor flamenco (Teatro Real. Hasta 25 jun).
 
-[94] Anupama Kundoo. Construyendo conocimiento
+[94] Aqua Mater. Sebastião Salgado
+  id: b3e341e2b76326c3d496dbfef8310eb61d3b1f1f2de121454e2a6efa687f7170
+  start: 2026-10-28T00:00:00+01:00
+  end: 2027-01-31T00:00:00+01:00
+  category: exhibition
+  source: esmadrid_exhibitions
+  location: Fundación Canal. Sala Castellana 214 - Paseo de la Castellana, 214, Madrid
+  coordinates: 40.463602, -3.688925
+  url: https://www.madridcitytourism.com/agenda/aqua-mater-sebastiao-salgado-fundacion-canal-sala-castellana-214
+  description: Fundación Canal. Sala Castellana 214. Hasta 31 ene
+
+[95] Anupama Kundoo. Construyendo conocimiento
   id: 7341c7d008aca9340ee93f9820f051cc0e7cbad4b4ceeba2da3d4aaac4346238
   start: 2026-10-29T00:00:00+01:00
   end: 2027-01-24T00:00:00+01:00
@@ -1035,7 +1046,7 @@ Total events: 123
   url: https://www.fundacionico.es/pr%C3%B3xima-exposicion
   description: Exposición monográfica dedicada a una de las voces internacionales más relevantes en la investigación arquitectónica contemporánea (Museo ICO. 29 oct a 24 ene).
 
-[95] Helena Rohner. La forma sostenida
+[96] Helena Rohner. La forma sostenida
   id: 6183a1d0b1d709e357c275c771dd28ae2bee092ecf892edc6b87330fdb030648
   start: 2026-10-29T00:00:00+01:00
   end: 2027-01-31T00:00:00+01:00
@@ -1046,7 +1057,7 @@ Total events: 123
   url: https://www.cultura.gob.es/mnartesdecorativas/exposiciones/proximas-exposiciones.html
   description: Una muestra que repasa tres décadas de trayectoria de una de las diseñadoras de joyas más destacadas del panorama español (Museo de Artes Decorativas. 29 oct a 31 ene).
 
-[96] Imagen y memoria. Argentina 1976-2003. Fotografías de Eduardo Longoni
+[97] Imagen y memoria. Argentina 1976-2003. Fotografías de Eduardo Longoni
   id: 2ad669a958c2207f582b7001401fbbd8bede95d65ae186ac5c3c4f57d7a41242
   start: 2026-10-29T00:00:00+01:00
   end: 2027-03-21T00:00:00+01:00
@@ -1057,7 +1068,7 @@ Total events: 123
   url: https://www.cultura.gob.es/museodeamerica/exposiciones/exposiciones-temporales/2026-fotografia-argentina-longoni.html
   description: La dictadura y la memoria argentina se muestran en la ciudad de la mano de las fotografías de Eduardo Longoni (Museo de América. 29 oct a 21 mar).
 
-[97] La moda a tus pies
+[98] La moda a tus pies
   id: 2feaf5f345d852d29b02c12e09fa7df879dcc167715358981b7d6b90a2fe7c85
   start: 2026-10-29T00:00:00+01:00
   end: 2027-01-31T00:00:00+01:00
@@ -1068,7 +1079,7 @@ Total events: 123
   url: https://www.cultura.gob.es/mtraje/exposicion/permanente/la-moda-a-tus-pies.html
   description: Exposición que reúne creaciones de calzado contemporáneo inspiradas en la historia de la moda española (Museo del Traje. 29 oct a 31 ene).
 
-[98] KURIOS - Cirque du Soleil
+[99] KURIOS - Cirque du Soleil
   id: aa976af458271147633638104747f5426ee4057247d261b4a056d6e57ebbb0f2
   start: 2026-10-29T00:00:00+01:00
   end: 2026-12-27T00:00:00+01:00
@@ -1079,7 +1090,7 @@ Total events: 123
   url: https://www.madridcitytourism.com/agenda/kurios-gabinete-curiosidades-cirque-du-soleil-escenario-puerta-angel
   description: Por primera vez en España (Escenario Puerta del Ángel. Hasta 27 dic).
 
-[99] Roberta Marrero. Yo soy la navaja y la herida
+[100] Roberta Marrero. Yo soy la navaja y la herida
   id: 7f9352f9e0384afa21ea11ec0d40925ef71d1e632a2f0cee4c34c9800641d397
   start: 2026-10-30T00:00:00+01:00
   end: 2027-01-31T00:00:00+01:00
@@ -1090,7 +1101,7 @@ Total events: 123
   url: https://www.cultura.gob.es/mromanticismo/programacion/exposiciones/actuales/roberta-marrero-navaja-herida.html
   description: Exposición retrospectiva sobre la obra gráfica, poética y vital de la creadora (Museo del Romanticismo. 30 oct a 31 ene).
 
-[100] Circlassica: Extraordinarios
+[101] Circlassica: Extraordinarios
   id: 95a0a4a5a8fe1395d266a2035779d78572c6053de6affa1ac924b73f663247a1
   start: 2026-10-30T00:00:00+01:00
   end: 2027-01-17T00:00:00+01:00
@@ -1101,7 +1112,7 @@ Total events: 123
   url: https://www.madridcitytourism.com/agenda/circlassica-ifema-madrid
   description: IFEMA MADRID. Vier a dom.
 
-[101] Camões: vida, obra y pervivencia en la cultura hispánica
+[102] Camões: vida, obra y pervivencia en la cultura hispánica
   id: 4c20404025e7cc6b7fe7f4e5a119e745fdb90a4fecdfa828dada203b564b38da
   start: 2026-11-03T00:00:00+01:00
   end: 2027-02-14T00:00:00+01:00
@@ -1112,7 +1123,7 @@ Total events: 123
   url: https://www.bne.es/es/agenda/camoes-vida-obra-pervivencia-cultura-hispanica
   description: Muestra que rinde homenaje a uno de los mayores escritores de la literatura universal (Biblioteca Nacional. 3 nov a 14 feb).
 
-[102] Bendiciones desde abajo. Dima Srouji
+[103] Bendiciones desde abajo. Dima Srouji
   id: 453eb7924dc93de37d183a291440ece6fa83949c14dd3baa7d7c2256f1d8883a
   start: 2026-11-05T00:00:00+01:00
   end: 2027-01-10T00:00:00+01:00
@@ -1123,7 +1134,7 @@ Total events: 123
   url: https://www.lacasaencendida.es/exposiciones/bendiciones-desde-abajo-dima-srouji
   description: La artista palestina Dima Srouji presenta una exposición en vidrio inspirada en la artesanía tradicional (La Casa Encendida. 5 nov a 10 ene).
 
-[103] Miguel Ángel Rojas. La noche
+[104] Miguel Ángel Rojas. La noche
   id: 1127b852ce467664b8ef5b88289fe0c6e0474a3dc21155ce0d1f6acc46d1d645
   start: 2026-11-11T00:00:00+01:00
   end: 2027-03-15T00:00:00+01:00
@@ -1134,7 +1145,7 @@ Total events: 123
   url: https://www.esmadrid.com/agenda/miguel-angel-rojas-noche-museo-reina-sofia
   description: Una selección de las principales obras de la carrera del considerado como uno de los artistas más importantes de la escena latinoamericana (Museo Reina Sofía. 11 nov a 15 mar).
 
-[104] Debajo de todo
+[105] Debajo de todo
   id: 9c8f7ac8dccdce4cb970e5e7c840426b32b0abe2a61a84c050cf5c577698512a
   start: 2026-11-12T00:00:00+01:00
   end: 2026-12-09T00:00:00+01:00
@@ -1145,7 +1156,7 @@ Total events: 123
   url: https://casalector.fundaciongsr.org/debajo-de-todo/
   description: Raquel Lobo lleva a cabo una presentación de tapices de gran formato sobre la mitología asturgalaica de los mouros (Casa del Lector. Matadero. 12 nov a 9 dic).
 
-[105] Laura Lio. Sobre/salto
+[106] Laura Lio. Sobre/salto
   id: 34aa435c3b1e4d23bf4068ece67efd816ca520a7d37e860b3ba1914c2d79b813
   start: 2026-11-13T00:00:00+01:00
   end: 2027-03-28T00:00:00+01:00
@@ -1156,7 +1167,7 @@ Total events: 123
   url: https://www.centrocentro.org/exposicion/laura-lio
   description: La exposición reúne obras producidas desde 2010 junto a piezas creadas específicamente para este espacio (CentroCentro. 13 nov a 28 mar).
 
-[106] Cinco siglos de Consejo de Estado
+[107] Cinco siglos de Consejo de Estado
   id: 0452119668349eb264d5fd14afc4f9d7166aebcaeb3c05b11e8ea89407b3c5f8
   start: 2026-11-16T00:00:00+01:00
   end: 2027-02-14T00:00:00+01:00
@@ -1167,7 +1178,7 @@ Total events: 123
   url: https://www.bne.es/es/agenda/cinco-siglos-consejo-estado
   description: Exposición que recorre los 500 años de historia del Consejo de Estado y su papel en la formación de España (Biblioteca Nacional. 16 nov a 14 feb).
 
-[107] Rilke y el arte español
+[108] Rilke y el arte español
   id: aeae79a428ad6dab623dd3bd381fa44b0c04926c1f9e374048218ac50c9dc177
   start: 2026-11-17T00:00:00+01:00
   end: 2027-03-07T00:00:00+01:00
@@ -1178,7 +1189,7 @@ Total events: 123
   url: https://www.museodelprado.es/actualidad/exposicion/rilke-y-el-arte-espaol/b639276f-a9d7-7523-6880-b6d049edf03e
   description: Exposición dedicada a la influencia de la pintura española en la obra del autor austríaco cuando se cumple el centenario de su fallecimiento (Museo del Prado. 17 nov a 7 mar).
 
-[108] El asalto de la ilusión
+[109] El asalto de la ilusión
   id: 176e8567275844503ee48fa5871fffbad5bd74a6632b3e36c83764e6192dbd91
   start: 2026-11-18T00:00:00+01:00
   end: 2027-04-25T00:00:00+02:00
@@ -1189,7 +1200,7 @@ Total events: 123
   url: https://www.circulobellasartes.com/exposiciones/el-asalto-de-la-ilusion/
   description: Exposición que explora cómo el arte crea ilusiones y engaños que influyen en nuestra percepción de la realidad (Círculo de Bellas Artes. 18 nov a 25 abr).
 
-[109] Juan López. Las frecuencias altas
+[110] Juan López. Las frecuencias altas
   id: 16701e8e272fa8fa0469cab0872253fc9cbb876583f42e495a78f82c2eceb242
   start: 2026-11-18T00:00:00+01:00
   end: 2027-01-31T00:00:00+01:00
@@ -1200,7 +1211,7 @@ Total events: 123
   url: https://www.condeduquemadrid.es/actividades/juan-lopez
   description: Una instalación artística que dialoga con la arquitectura y la historia de Condeduque (Conde Duque - Sala de Bóvedas. 18 nov a 31 ene 2027).
 
-[110] La Menesunda según Marta Minujín
+[111] La Menesunda según Marta Minujín
   id: 3653d9d954e9f42215ece92a6d7782188553a4eb06cbdc7b0427bcd667a21c31
   start: 2026-11-18T00:00:00+01:00
   end: 2027-03-08T00:00:00+01:00
@@ -1211,7 +1222,7 @@ Total events: 123
   url: https://www.museoreinasofia.es/exposicion/la-menesunda-segun-marta-minujin
   description: Por primera vez en España, se expone la reconstrucción de esta instalación artística de la artista argentina que supuso un hito en la segunda mitad el siglo XX (Museo Reina Sofía.
 
-[111] Circo Price en Navidad - Circo Raluy Legacy
+[112] Circo Price en Navidad - Circo Raluy Legacy
   id: e9c3273bd8d1938ab54f54c7af2552f5af2871c8dbf2d1293d81620946c3d9d4
   start: 2026-11-18T00:00:00+01:00
   end: 2027-01-06T00:00:00+01:00
@@ -1222,7 +1233,7 @@ Total events: 123
   url: https://www.madridcitytourism.com/agenda/circo-price-navidad-teatro-circo-price
   description: Tradición circense española (Hasta 6 ene).
 
-[112] Hans Baldung Grien
+[113] Hans Baldung Grien
   id: d94ea318a346db38ae7ffc1c60d44f7235ac30948b7d43a0e7f59c3215f4e19b
   start: 2026-11-20T00:00:00+01:00
   end: 2027-03-07T00:00:00+01:00
@@ -1233,7 +1244,7 @@ Total events: 123
   url: https://www.museodelprado.es/actualidad/exposicion/hans-baldung-grien/018c21be-a8af-b025-8145-bee1b7a4799c
   description: Breve muestra compuesta por dos obras del destacado pintor renacentista alemán (Museo del Prado. 20 nov a 7 mar).
 
-[113] Miki Leal. La corriente del confort. De lo cotidiano a lo heroico
+[114] Miki Leal. La corriente del confort. De lo cotidiano a lo heroico
   id: 07ce80e2f83fbda06a84136413c45ff170abfd123413159e847c3f0e56c13c82
   start: 2026-11-20T00:00:00+01:00
   end: 2027-01-10T00:00:00+01:00
@@ -1244,7 +1255,7 @@ Total events: 123
   url: https://www.comunidad.madrid/actividades/2026/exposicion-miki-leal
   description: Una amplia exposición dedicada al trabajo del artista sevillano que reúne más de 120 piezas (Sala Alcalá 31. 20 nov a 10 ene 2027).
 
-[114] Interior Berlanga. Cine, vida y humor
+[115] Interior Berlanga. Cine, vida y humor
   id: 9b06b266dc443381fc794204e59942fbad60ef874e9055ad0105365cd884d88e
   start: 2026-11-25T00:00:00+01:00
   end: 2027-05-23T00:00:00+02:00
@@ -1255,7 +1266,7 @@ Total events: 123
   url: https://caixaforum.org/es/madrid/p/interior-berlanga-madrid
   description: Exposición con una mirada inédita e íntima sobre Luis García-Berlanga a través de su archivo personal (CaixaForum Madrid. 25 nov a 23 may).
 
-[115] Instante, tan claro. Ecos del 27 en el arte último
+[116] Instante, tan claro. Ecos del 27 en el arte último
   id: 5279d13fe77a55496d78b57d9b7ab184e4267c725c01c7e25d8b043a8d0bbd50
   start: 2026-11-26T00:00:00+01:00
   end: 2027-03-07T00:00:00+01:00
@@ -1266,7 +1277,7 @@ Total events: 123
   url: https://www.comunidad.madrid/actividades/2026/exposicion-instante-tan-claro
   description: Proyecto enmarcado en el centenario de la Generación del 27 que va más allá de la nómina habitual de poetas (Sala de Arte Joven de la Comunidad de Madrid. 26 nov a 7 mar).
 
-[116] Judíos sefardíes y la formación de la independencia estadounidense
+[117] Judíos sefardíes y la formación de la independencia estadounidense
   id: fb1b8162af4803a2d6dfacaeb0bf4c6432a326e2ae79a304f04dd41b595b8d12
   start: 2026-11-26T00:00:00+01:00
   end: 2027-02-23T00:00:00+01:00
@@ -1277,7 +1288,7 @@ Total events: 123
   url: https://www.sefarad-israel.es/exposiciones/judios-sefardies-y-la-formacion-de-la-independencia-estadounidense/
   description: Exposición histórica sobre el papel y las redes de las comunidades sefardíes en el nacimiento de Estados Unidos (Centro Sefarad-Israel. 26 nov a 23 feb).
 
-[117] Mariana de Austria
+[118] Mariana de Austria
   id: 12ab7e90fe76ab3c6ca902e8e40356e40c7be5381beb2055ad86c4eaa197ee5d
   start: 2026-11-26T00:00:00+01:00
   end: 2027-03-28T00:00:00+01:00
@@ -1288,7 +1299,7 @@ Total events: 123
   url: https://www.museodelprado.es/actualidad/exposicion/mariana-de-austria/038ae4ff-a564-6649-63e8-f6dc61740228
   description: La reina española de la dinastía Habsburgo es la protagonista de esta exposición que incide en su papel como promotora artística (Museo del Prado. 26 nov a 28 mar).
 
-[118] Carne y arena. Alejandro G. Iñárritu
+[119] Carne y arena. Alejandro G. Iñárritu
   id: c80802cc3b94745cb707e4a00873d817a55c7572a516f0d1cb2bef8aa73ae7bb
   start: 2026-11-27T00:00:00+01:00
   end: 2027-02-24T00:00:00+01:00
@@ -1299,7 +1310,7 @@ Total events: 123
   url: https://espacio.fundaciontelefonica.com/evento/carne-y-arena-alejandro-g-inarritu/
   description: Experiencia inmersiva creada por el director mexicano en la se difuminan los límites entre espectador y protagonista (Espacio Fundación Telefónica. 27 nov a 24 feb).
 
-[119] Flipar - Jorge Blass
+[120] Flipar - Jorge Blass
   id: 8ea0e88ccb7f5b3cd322b0405c933826c6d1ec2e45f7ec7d7fd086f33c900178
   start: 2026-12-02T00:00:00+01:00
   end: 2027-01-17T00:00:00+01:00
@@ -1310,7 +1321,7 @@ Total events: 123
   url: https://www.madridcitytourism.com/agenda/flipar-jorge-blass-gran-teatro-pavon
   description: Para el mago madrileño lo imposible no existe (G.T.Pavón. Consultar fechas).
 
-[120] De duque a rey. El primer viaje de Carlos
+[121] De duque a rey. El primer viaje de Carlos
   id: 179e9e7808bdc841be782b396fa6d6aabc1664dfa9ab3ec9b37e836a04fa02fc
   start: 2026-12-03T00:00:00+01:00
   end: 2027-03-28T00:00:00+01:00
@@ -1320,17 +1331,6 @@ Total events: 123
   coordinates: 40.417, -3.692
   url: https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/cienciaorgano/prefLang-es/01cienciamuseo--02museo--06prensa-museo-naval--01noticias--2026--octubre--DeDuqueaRey-es?_selectedNodeID=6113087&_pageAction=selectItem
   description: Exposición centrada en la llegada del príncipe a España en 1517 y su ascenso al trono, con el buque Engelen que le transportó como uno de sus hilos conductores (Museo Naval. 3 dic - 28 mar).
-
-[121] Coro de estancias x Ana Almagro
-  id: 7a4b2c36f63de075788e90c24474add1a204fc1d5a75dfc1d6cf5ce13dfaac42
-  start: 2026-12-03T00:00:00+01:00
-  end: 2026-12-04T00:00:00+01:00
-  category: exhibition
-  source: esmadrid_exhibitions
-  location: Teatros del Canal - Calle de Cea Bermúdez, 1, Madrid
-  coordinates: 40.438572, -3.7050356
-  url: https://www.madridcitytourism.com/agenda/coro-estancias-x-ana-almagro-teatros-canal
-  description: Pieza coreográfica de flamenco contemporáneo (Canal. 3 y 4 dic).
 
 [122] A puerta cerrada
   id: ecb35adb0847b655e9cc03449821adec84a7a0d4e3380a52f001daca3b2eea5e
@@ -1343,7 +1343,18 @@ Total events: 123
   url: https://www.madridcitytourism.com/agenda/puerta-cerrada-teatros-canal
   description: Reparto de lujo para la obra de Sartre (Teatros Canal. Mar a dom. 5 a 30 dic).
 
-[123] Atlético de Madrid - Real Betis
+[123] Medusa Winter Blizzard 2026
+  id: 333b7e31f50ca00a2530e1b6a41d4b4291709d4ccc347e3af2d12bb39dc40180
+  start: 2026-12-05T00:00:00+01:00
+  end: 2026-12-05T00:00:00+01:00
+  category: exhibition
+  source: esmadrid_exhibitions
+  location: IFEMA MADRID - Avenida del Partenón, 5, Madrid
+  coordinates: 40.465157240748, -3.616549993517
+  url: https://www.madridcitytourism.com/agenda/medusa-winter-blizzard-ifema-madrid
+  description: Al estilo Tomorrowland (IFEMA MADRID. 5 dic).
+
+[124] Atlético de Madrid - Real Betis
   id: cc4e0e2494427c4aa8dd848eb822f1dc30f3d13fc6fab9f17d3ab255c5288c5a
   start: 2026-12-06T00:00:00+01:00
   end: 2026-12-06T00:00:00+01:00
@@ -1353,3 +1364,14 @@ Total events: 123
   coordinates: 40.436299422388, -3.599481582642
   url: https://www.madridcitytourism.com/agenda/atletico-madrid-real-betis-laliga-ea-sports-estadio-metropolitano
   description: LALIGA EA SPORTS. Estadio Metropolitano. 6 dic.
+
+[125] The Sheepdogs
+  id: 07d483523ae2525dc65064f2d2c7e2bffdfedb02bf9c2fa96c12a4efde48a1b9
+  start: 2026-12-06T00:00:00+01:00
+  end: 2026-12-06T00:00:00+01:00
+  category: exhibition
+  source: esmadrid_exhibitions
+  location: Sala But - Calle de Barceló, 11, Madrid
+  coordinates: 40.4270765, -3.6997316
+  url: https://www.madridcitytourism.com/agenda/sheepdogs-sala
+  description: Rock-blues desde Canadá (Sala But. 6 dic).

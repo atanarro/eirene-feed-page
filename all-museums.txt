@@ -1,5 +1,5 @@
 Eirene feed debug
-Total events: 131
+Total events: 135
 
 [1] Los miserables
   id: e63fa80959942ee2ad0aeab5b906a74530e3eec04802ea5a60e2903a996751ab
@@ -1024,7 +1024,18 @@ Total events: 131
   url: https://www.madridcitytourism.com/agenda/flamenco-real-salon-baile-teatro-real
   description: Tres días al mes con el mejor flamenco (Teatro Real. Hasta 25 jun).
 
-[94] Anupama Kundoo. Construyendo conocimiento
+[94] Aqua Mater. Sebastião Salgado
+  id: b3e341e2b76326c3d496dbfef8310eb61d3b1f1f2de121454e2a6efa687f7170
+  start: 2026-10-28T00:00:00+01:00
+  end: 2027-01-31T00:00:00+01:00
+  category: exhibition
+  source: esmadrid_exhibitions
+  location: Fundación Canal. Sala Castellana 214 - Paseo de la Castellana, 214, Madrid
+  coordinates: 40.463602, -3.688925
+  url: https://www.madridcitytourism.com/agenda/aqua-mater-sebastiao-salgado-fundacion-canal-sala-castellana-214
+  description: Fundación Canal. Sala Castellana 214. Hasta 31 ene
+
+[95] Anupama Kundoo. Construyendo conocimiento
   id: 7341c7d008aca9340ee93f9820f051cc0e7cbad4b4ceeba2da3d4aaac4346238
   start: 2026-10-29T00:00:00+01:00
   end: 2027-01-24T00:00:00+01:00
@@ -1035,7 +1046,7 @@ Total events: 131
   url: https://www.fundacionico.es/pr%C3%B3xima-exposicion
   description: Exposición monográfica dedicada a una de las voces internacionales más relevantes en la investigación arquitectónica contemporánea (Museo ICO. 29 oct a 24 ene).
 
-[95] Helena Rohner. La forma sostenida
+[96] Helena Rohner. La forma sostenida
   id: 6183a1d0b1d709e357c275c771dd28ae2bee092ecf892edc6b87330fdb030648
   start: 2026-10-29T00:00:00+01:00
   end: 2027-01-31T00:00:00+01:00
@@ -1046,7 +1057,7 @@ Total events: 131
   url: https://www.cultura.gob.es/mnartesdecorativas/exposiciones/proximas-exposiciones.html
   description: Una muestra que repasa tres décadas de trayectoria de una de las diseñadoras de joyas más destacadas del panorama español (Museo de Artes Decorativas. 29 oct a 31 ene).
 
-[96] Imagen y memoria. Argentina 1976-2003. Fotografías de Eduardo Longoni
+[97] Imagen y memoria. Argentina 1976-2003. Fotografías de Eduardo Longoni
   id: 2ad669a958c2207f582b7001401fbbd8bede95d65ae186ac5c3c4f57d7a41242
   start: 2026-10-29T00:00:00+01:00
   end: 2027-03-21T00:00:00+01:00
@@ -1057,7 +1068,7 @@ Total events: 131
   url: https://www.cultura.gob.es/museodeamerica/exposiciones/exposiciones-temporales/2026-fotografia-argentina-longoni.html
   description: La dictadura y la memoria argentina se muestran en la ciudad de la mano de las fotografías de Eduardo Longoni (Museo de América. 29 oct a 21 mar).
 
-[97] La moda a tus pies
+[98] La moda a tus pies
   id: 2feaf5f345d852d29b02c12e09fa7df879dcc167715358981b7d6b90a2fe7c85
   start: 2026-10-29T00:00:00+01:00
   end: 2027-01-31T00:00:00+01:00
@@ -1068,7 +1079,7 @@ Total events: 131
   url: https://www.cultura.gob.es/mtraje/exposicion/permanente/la-moda-a-tus-pies.html
   description: Exposición que reúne creaciones de calzado contemporáneo inspiradas en la historia de la moda española (Museo del Traje. 29 oct a 31 ene).
 
-[98] KURIOS - Cirque du Soleil
+[99] KURIOS - Cirque du Soleil
   id: aa976af458271147633638104747f5426ee4057247d261b4a056d6e57ebbb0f2
   start: 2026-10-29T00:00:00+01:00
   end: 2026-12-27T00:00:00+01:00
@@ -1079,7 +1090,7 @@ Total events: 131
   url: https://www.madridcitytourism.com/agenda/kurios-gabinete-curiosidades-cirque-du-soleil-escenario-puerta-angel
   description: Por primera vez en España (Escenario Puerta del Ángel. Hasta 27 dic).
 
-[99] Roberta Marrero. Yo soy la navaja y la herida
+[100] Roberta Marrero. Yo soy la navaja y la herida
   id: 7f9352f9e0384afa21ea11ec0d40925ef71d1e632a2f0cee4c34c9800641d397
   start: 2026-10-30T00:00:00+01:00
   end: 2027-01-31T00:00:00+01:00
@@ -1090,7 +1101,7 @@ Total events: 131
   url: https://www.cultura.gob.es/mromanticismo/programacion/exposiciones/actuales/roberta-marrero-navaja-herida.html
   description: Exposición retrospectiva sobre la obra gráfica, poética y vital de la creadora (Museo del Romanticismo. 30 oct a 31 ene).
 
-[100] Circlassica: Extraordinarios
+[101] Circlassica: Extraordinarios
   id: 95a0a4a5a8fe1395d266a2035779d78572c6053de6affa1ac924b73f663247a1
   start: 2026-10-30T00:00:00+01:00
   end: 2027-01-17T00:00:00+01:00
@@ -1101,7 +1112,7 @@ Total events: 131
   url: https://www.madridcitytourism.com/agenda/circlassica-ifema-madrid
   description: IFEMA MADRID. Vier a dom.
 
-[101] Camões: vida, obra y pervivencia en la cultura hispánica
+[102] Camões: vida, obra y pervivencia en la cultura hispánica
   id: 4c20404025e7cc6b7fe7f4e5a119e745fdb90a4fecdfa828dada203b564b38da
   start: 2026-11-03T00:00:00+01:00
   end: 2027-02-14T00:00:00+01:00
@@ -1112,7 +1123,7 @@ Total events: 131
   url: https://www.bne.es/es/agenda/camoes-vida-obra-pervivencia-cultura-hispanica
   description: Muestra que rinde homenaje a uno de los mayores escritores de la literatura universal (Biblioteca Nacional. 3 nov a 14 feb).
 
-[102] Bendiciones desde abajo. Dima Srouji
+[103] Bendiciones desde abajo. Dima Srouji
   id: 453eb7924dc93de37d183a291440ece6fa83949c14dd3baa7d7c2256f1d8883a
   start: 2026-11-05T00:00:00+01:00
   end: 2027-01-10T00:00:00+01:00
@@ -1123,7 +1134,7 @@ Total events: 131
   url: https://www.lacasaencendida.es/exposiciones/bendiciones-desde-abajo-dima-srouji
   description: La artista palestina Dima Srouji presenta una exposición en vidrio inspirada en la artesanía tradicional (La Casa Encendida. 5 nov a 10 ene).
 
-[103] Miguel Ángel Rojas. La noche
+[104] Miguel Ángel Rojas. La noche
   id: 1127b852ce467664b8ef5b88289fe0c6e0474a3dc21155ce0d1f6acc46d1d645
   start: 2026-11-11T00:00:00+01:00
   end: 2027-03-15T00:00:00+01:00
@@ -1134,7 +1145,7 @@ Total events: 131
   url: https://www.esmadrid.com/agenda/miguel-angel-rojas-noche-museo-reina-sofia
   description: Una selección de las principales obras de la carrera del considerado como uno de los artistas más importantes de la escena latinoamericana (Museo Reina Sofía. 11 nov a 15 mar).
 
-[104] Debajo de todo
+[105] Debajo de todo
   id: 9c8f7ac8dccdce4cb970e5e7c840426b32b0abe2a61a84c050cf5c577698512a
   start: 2026-11-12T00:00:00+01:00
   end: 2026-12-09T00:00:00+01:00
@@ -1145,7 +1156,7 @@ Total events: 131
   url: https://casalector.fundaciongsr.org/debajo-de-todo/
   description: Raquel Lobo lleva a cabo una presentación de tapices de gran formato sobre la mitología asturgalaica de los mouros (Casa del Lector. Matadero. 12 nov a 9 dic).
 
-[105] Laura Lio. Sobre/salto
+[106] Laura Lio. Sobre/salto
   id: 34aa435c3b1e4d23bf4068ece67efd816ca520a7d37e860b3ba1914c2d79b813
   start: 2026-11-13T00:00:00+01:00
   end: 2027-03-28T00:00:00+01:00
@@ -1156,7 +1167,7 @@ Total events: 131
   url: https://www.centrocentro.org/exposicion/laura-lio
   description: La exposición reúne obras producidas desde 2010 junto a piezas creadas específicamente para este espacio (CentroCentro. 13 nov a 28 mar).
 
-[106] Cinco siglos de Consejo de Estado
+[107] Cinco siglos de Consejo de Estado
   id: 0452119668349eb264d5fd14afc4f9d7166aebcaeb3c05b11e8ea89407b3c5f8
   start: 2026-11-16T00:00:00+01:00
   end: 2027-02-14T00:00:00+01:00
@@ -1167,7 +1178,7 @@ Total events: 131
   url: https://www.bne.es/es/agenda/cinco-siglos-consejo-estado
   description: Exposición que recorre los 500 años de historia del Consejo de Estado y su papel en la formación de España (Biblioteca Nacional. 16 nov a 14 feb).
 
-[107] Rilke y el arte español
+[108] Rilke y el arte español
   id: aeae79a428ad6dab623dd3bd381fa44b0c04926c1f9e374048218ac50c9dc177
   start: 2026-11-17T00:00:00+01:00
   end: 2027-03-07T00:00:00+01:00
@@ -1178,7 +1189,7 @@ Total events: 131
   url: https://www.museodelprado.es/actualidad/exposicion/rilke-y-el-arte-espaol/b639276f-a9d7-7523-6880-b6d049edf03e
   description: Exposición dedicada a la influencia de la pintura española en la obra del autor austríaco cuando se cumple el centenario de su fallecimiento (Museo del Prado. 17 nov a 7 mar).
 
-[108] El asalto de la ilusión
+[109] El asalto de la ilusión
   id: 176e8567275844503ee48fa5871fffbad5bd74a6632b3e36c83764e6192dbd91
   start: 2026-11-18T00:00:00+01:00
   end: 2027-04-25T00:00:00+02:00
@@ -1189,7 +1200,7 @@ Total events: 131
   url: https://www.circulobellasartes.com/exposiciones/el-asalto-de-la-ilusion/
   description: Exposición que explora cómo el arte crea ilusiones y engaños que influyen en nuestra percepción de la realidad (Círculo de Bellas Artes. 18 nov a 25 abr).
 
-[109] Juan López. Las frecuencias altas
+[110] Juan López. Las frecuencias altas
   id: 16701e8e272fa8fa0469cab0872253fc9cbb876583f42e495a78f82c2eceb242
   start: 2026-11-18T00:00:00+01:00
   end: 2027-01-31T00:00:00+01:00
@@ -1200,7 +1211,7 @@ Total events: 131
   url: https://www.condeduquemadrid.es/actividades/juan-lopez
   description: Una instalación artística que dialoga con la arquitectura y la historia de Condeduque (Conde Duque - Sala de Bóvedas. 18 nov a 31 ene 2027).
 
-[110] La Menesunda según Marta Minujín
+[111] La Menesunda según Marta Minujín
   id: 3653d9d954e9f42215ece92a6d7782188553a4eb06cbdc7b0427bcd667a21c31
   start: 2026-11-18T00:00:00+01:00
   end: 2027-03-08T00:00:00+01:00
@@ -1211,7 +1222,7 @@ Total events: 131
   url: https://www.museoreinasofia.es/exposicion/la-menesunda-segun-marta-minujin
   description: Por primera vez en España, se expone la reconstrucción de esta instalación artística de la artista argentina que supuso un hito en la segunda mitad el siglo XX (Museo Reina Sofía.
 
-[111] Circo Price en Navidad - Circo Raluy Legacy
+[112] Circo Price en Navidad - Circo Raluy Legacy
   id: e9c3273bd8d1938ab54f54c7af2552f5af2871c8dbf2d1293d81620946c3d9d4
   start: 2026-11-18T00:00:00+01:00
   end: 2027-01-06T00:00:00+01:00
@@ -1222,7 +1233,7 @@ Total events: 131
   url: https://www.madridcitytourism.com/agenda/circo-price-navidad-teatro-circo-price
   description: Tradición circense española (Hasta 6 ene).
 
-[112] PACO GRACO: No lo vas a ver
+[113] PACO GRACO: No lo vas a ver
   id: 46dcdd9e7bac3160abb2bbf80cc9ef3dbf44737823fc0e0553adbacac5418f48
   start: 2026-11-19T10:00:00+01:00
   end: 2027-01-10T00:00:00+01:00
@@ -1301,7 +1312,7 @@ PACO GRACO
 
 Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
 
-[113] Hans Baldung Grien
+[114] Hans Baldung Grien
   id: d94ea318a346db38ae7ffc1c60d44f7235ac30948b7d43a0e7f59c3215f4e19b
   start: 2026-11-20T00:00:00+01:00
   end: 2027-03-07T00:00:00+01:00
@@ -1312,7 +1323,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.museodelprado.es/actualidad/exposicion/hans-baldung-grien/018c21be-a8af-b025-8145-bee1b7a4799c
   description: Breve muestra compuesta por dos obras del destacado pintor renacentista alemán (Museo del Prado. 20 nov a 7 mar).
 
-[114] Miki Leal. La corriente del confort. De lo cotidiano a lo heroico
+[115] Miki Leal. La corriente del confort. De lo cotidiano a lo heroico
   id: 07ce80e2f83fbda06a84136413c45ff170abfd123413159e847c3f0e56c13c82
   start: 2026-11-20T00:00:00+01:00
   end: 2027-01-10T00:00:00+01:00
@@ -1323,7 +1334,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.comunidad.madrid/actividades/2026/exposicion-miki-leal
   description: Una amplia exposición dedicada al trabajo del artista sevillano que reúne más de 120 piezas (Sala Alcalá 31. 20 nov a 10 ene 2027).
 
-[115] Interior Berlanga. Cine, vida y humor
+[116] Interior Berlanga. Cine, vida y humor
   id: 9b06b266dc443381fc794204e59942fbad60ef874e9055ad0105365cd884d88e
   start: 2026-11-25T00:00:00+01:00
   end: 2027-05-23T00:00:00+02:00
@@ -1334,7 +1345,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://caixaforum.org/es/madrid/p/interior-berlanga-madrid
   description: Exposición con una mirada inédita e íntima sobre Luis García-Berlanga a través de su archivo personal (CaixaForum Madrid. 25 nov a 23 may).
 
-[116] Instante, tan claro. Ecos del 27 en el arte último
+[117] Instante, tan claro. Ecos del 27 en el arte último
   id: 5279d13fe77a55496d78b57d9b7ab184e4267c725c01c7e25d8b043a8d0bbd50
   start: 2026-11-26T00:00:00+01:00
   end: 2027-03-07T00:00:00+01:00
@@ -1345,7 +1356,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.comunidad.madrid/actividades/2026/exposicion-instante-tan-claro
   description: Proyecto enmarcado en el centenario de la Generación del 27 que va más allá de la nómina habitual de poetas (Sala de Arte Joven de la Comunidad de Madrid. 26 nov a 7 mar).
 
-[117] Judíos sefardíes y la formación de la independencia estadounidense
+[118] Judíos sefardíes y la formación de la independencia estadounidense
   id: fb1b8162af4803a2d6dfacaeb0bf4c6432a326e2ae79a304f04dd41b595b8d12
   start: 2026-11-26T00:00:00+01:00
   end: 2027-02-23T00:00:00+01:00
@@ -1356,7 +1367,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.sefarad-israel.es/exposiciones/judios-sefardies-y-la-formacion-de-la-independencia-estadounidense/
   description: Exposición histórica sobre el papel y las redes de las comunidades sefardíes en el nacimiento de Estados Unidos (Centro Sefarad-Israel. 26 nov a 23 feb).
 
-[118] Mariana de Austria
+[119] Mariana de Austria
   id: 12ab7e90fe76ab3c6ca902e8e40356e40c7be5381beb2055ad86c4eaa197ee5d
   start: 2026-11-26T00:00:00+01:00
   end: 2027-03-28T00:00:00+01:00
@@ -1367,7 +1378,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.museodelprado.es/actualidad/exposicion/mariana-de-austria/038ae4ff-a564-6649-63e8-f6dc61740228
   description: La reina española de la dinastía Habsburgo es la protagonista de esta exposición que incide en su papel como promotora artística (Museo del Prado. 26 nov a 28 mar).
 
-[119] Carne y arena. Alejandro G. Iñárritu
+[120] Carne y arena. Alejandro G. Iñárritu
   id: c80802cc3b94745cb707e4a00873d817a55c7572a516f0d1cb2bef8aa73ae7bb
   start: 2026-11-27T00:00:00+01:00
   end: 2027-02-24T00:00:00+01:00
@@ -1378,7 +1389,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://espacio.fundaciontelefonica.com/evento/carne-y-arena-alejandro-g-inarritu/
   description: Experiencia inmersiva creada por el director mexicano en la se difuminan los límites entre espectador y protagonista (Espacio Fundación Telefónica. 27 nov a 24 feb).
 
-[120] Flipar - Jorge Blass
+[121] Flipar - Jorge Blass
   id: 8ea0e88ccb7f5b3cd322b0405c933826c6d1ec2e45f7ec7d7fd086f33c900178
   start: 2026-12-02T00:00:00+01:00
   end: 2027-01-17T00:00:00+01:00
@@ -1389,7 +1400,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.madridcitytourism.com/agenda/flipar-jorge-blass-gran-teatro-pavon
   description: Para el mago madrileño lo imposible no existe (G.T.Pavón. Consultar fechas).
 
-[121] De duque a rey. El primer viaje de Carlos
+[122] De duque a rey. El primer viaje de Carlos
   id: 179e9e7808bdc841be782b396fa6d6aabc1664dfa9ab3ec9b37e836a04fa02fc
   start: 2026-12-03T00:00:00+01:00
   end: 2027-03-28T00:00:00+01:00
@@ -1399,17 +1410,6 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   coordinates: 40.417, -3.692
   url: https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/cienciaorgano/prefLang-es/01cienciamuseo--02museo--06prensa-museo-naval--01noticias--2026--octubre--DeDuqueaRey-es?_selectedNodeID=6113087&_pageAction=selectItem
   description: Exposición centrada en la llegada del príncipe a España en 1517 y su ascenso al trono, con el buque Engelen que le transportó como uno de sus hilos conductores (Museo Naval. 3 dic - 28 mar).
-
-[122] Coro de estancias x Ana Almagro
-  id: 7a4b2c36f63de075788e90c24474add1a204fc1d5a75dfc1d6cf5ce13dfaac42
-  start: 2026-12-03T00:00:00+01:00
-  end: 2026-12-04T00:00:00+01:00
-  category: exhibition
-  source: esmadrid_exhibitions
-  location: Teatros del Canal - Calle de Cea Bermúdez, 1, Madrid
-  coordinates: 40.438572, -3.7050356
-  url: https://www.madridcitytourism.com/agenda/coro-estancias-x-ana-almagro-teatros-canal
-  description: Pieza coreográfica de flamenco contemporáneo (Canal. 3 y 4 dic).
 
 [123] A puerta cerrada
   id: ecb35adb0847b655e9cc03449821adec84a7a0d4e3380a52f001daca3b2eea5e
@@ -1422,7 +1422,18 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.madridcitytourism.com/agenda/puerta-cerrada-teatros-canal
   description: Reparto de lujo para la obra de Sartre (Teatros Canal. Mar a dom. 5 a 30 dic).
 
-[124] Atlético de Madrid - Real Betis
+[124] Medusa Winter Blizzard 2026
+  id: 333b7e31f50ca00a2530e1b6a41d4b4291709d4ccc347e3af2d12bb39dc40180
+  start: 2026-12-05T00:00:00+01:00
+  end: 2026-12-05T00:00:00+01:00
+  category: exhibition
+  source: esmadrid_exhibitions
+  location: IFEMA MADRID - Avenida del Partenón, 5, Madrid
+  coordinates: 40.465157240748, -3.616549993517
+  url: https://www.madridcitytourism.com/agenda/medusa-winter-blizzard-ifema-madrid
+  description: Al estilo Tomorrowland (IFEMA MADRID. 5 dic).
+
+[125] Atlético de Madrid - Real Betis
   id: cc4e0e2494427c4aa8dd848eb822f1dc30f3d13fc6fab9f17d3ab255c5288c5a
   start: 2026-12-06T00:00:00+01:00
   end: 2026-12-06T00:00:00+01:00
@@ -1433,7 +1444,18 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.madridcitytourism.com/agenda/atletico-madrid-real-betis-laliga-ea-sports-estadio-metropolitano
   description: LALIGA EA SPORTS. Estadio Metropolitano. 6 dic.
 
-[125] Carteles Sin palabras
+[126] The Sheepdogs
+  id: 07d483523ae2525dc65064f2d2c7e2bffdfedb02bf9c2fa96c12a4efde48a1b9
+  start: 2026-12-06T00:00:00+01:00
+  end: 2026-12-06T00:00:00+01:00
+  category: exhibition
+  source: esmadrid_exhibitions
+  location: Sala But - Calle de Barceló, 11, Madrid
+  coordinates: 40.4270765, -3.6997316
+  url: https://www.madridcitytourism.com/agenda/sheepdogs-sala
+  description: Rock-blues desde Canadá (Sala But. 6 dic).
+
+[127] Carteles Sin palabras
   id: be53d4b31bedd2712051531235ebce6203164f1b280012e3f8edc6c1460f6de5
   start: 2026-12-07T16:00:00+01:00
   end: N/A
@@ -1444,7 +1466,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.mataderomadrid.org/programacion/carteles-sin-palabras
   description: La asociación Iberoamérica Diseña, dentro de la décima edición de Madrid Gráfica, ha convocado a 65 diseñadores, ilustradores, fotógrafos y artistas gráficos que han sido invitados a crear un cartel a partir de una palabra. El reto fue interpretar una palabra a través de una imagen, un icono, un dibujo, una fotografía o una combinación de estos recursos. En todos los casos, el cartel es SIN PALABRAS. La muestra forma parte de Madrid Gráfica Abierta 2026 y está coorganizada por el Ayuntamiento de Madrid y el Foro de Empresas. Inauguración 7 de octubre a las 19.00 h. en la Casa del Lector (Matadero Madrid) y permanecerá abierta hasta el 15 de noviembre, coincidiendo con el 4.º Foro Iberoamericano de Investigación y Diseño, organizado por Iberoamérica Diseña. Se exhibirán 64 carteles de 64 diseñadores iberoamericanos. Organiza: Iberoamérica Diseña.
 
-[126] Exposición de tapices 'Debajo de todo', de Raquel Lobo
+[128] Exposición de tapices 'Debajo de todo', de Raquel Lobo
   id: d661fbb566a9732894b8099293367e31619dade57bdeec14888e57d5abc02587
   start: 2026-12-09T16:00:00+01:00
   end: N/A
@@ -1455,7 +1477,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.mataderomadrid.org/programacion/exposicion-de-tapices-debajo-de-todo-de-raquel-lobo
   description: Con su serie de tapices de gran formato, Raquel Lobo (Llanes, 1992) construye un relato visual y simbólico que entrelaza la tradición oral asturgalaica con la experiencia personal: un descenso a las profundidades de los mouros, criaturas míticas que, en el universo de la artista, ofrecen oro a cambio de carne humana. Esta interpretación de la leyenda nació en el marco de Sui Generis en 2022 y sigue creciendo desde entonces. Ahora, este cuento en continua transformación regresa a su punto de partida. Raquel Lobo es una artista visual afincada en Madrid. Graduada en Bellas Artes por la Universidad Complutense, ha presentado su trabajo en diversas exposiciones individuales y colectivas, con especial presencia en Madrid y Asturias, donde ha sido reconocida recientemente con el Premio Joven de Artes Plásticas. En su obra, marcada por la precisión y la minuciosidad, el color articula formas contenidas y composiciones equilibradas. Sus imágenes se sitúan en un tiempo ambiguo, entre pasado y futuro. Su formación en diseño y animación, junto con su actual estudio de la iconografía bizantina, alimenta una práctica centrada en la construcción simbólica y secuencial de la imagen. Organiza: Asociación Cultural Besarilia.
 
-[127] Se abre el telón: En boca de artista 4
+[129] Se abre el telón: En boca de artista 4
   id: 96b6b0f05d0e09491b178d3d594ccb29be6ec86de7496c21a4d1a5b9a0ca2417
   start: 2026-12-10T18:30:00+01:00
   end: N/A
@@ -1466,7 +1488,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
   url: https://www.mataderomadrid.org/programacion/se-abre-el-telon-en-boca-de-artista-4
   description: En esta segunda sesión en la que participan los residentes de medioambiente, las conversaciones girarán en torno a las aproximaciones diversas a la intervención humana que configura el paisaje o los ecosistemas del agua. Sofía Tudela y Miguel Alejos acompañados por Claudia Rodríguez Ponga conversarán sobre la conformación y naturalización de un paisaje: ¿cómo se hace y deshace un paisaje? Ambos artistas trabajan actualmente de forma situada a partir de territorios que conocen bien: una zona de olivares en la Sierra de las Villas, en Jaén y el paraje actualmente protegido de la Devesa del Saler, en la Albufera, Valencia. En el caso de Sofía Tudela, esta se pregunta por el origen del olivar, relacionando la geometría de ese paisaje con su industrialización y zambulléndose en las actuales dinámicas de explotación del paisaje. Por otra parte, Miguel Alejos investiga una zona marcada por un proyecto franquista que quedó suspendido cuando se logró, a finales de los setenta, detener su ejecución, dejando, no obstante, una laguna artificial hoy repoblada por los flamencos, varias torres de apartamentos habitados y un hotel abandonado. Ambos paisajes son umbrales entre lo natural y lo cultural: ¿cuál es su nueva naturaleza social o política? Juan Pablo Pacheco y Carlos Monleón conversarán junto a la artista, docente e investigadora Bárbara Fluxá. Ambos artistas exploran las relaciones entre los cuerpos de agua y las huellas de su explotación humana, dando voz a ríos, embalses y acuíferos para hacer emerger las memorias, conflictos y transformaciones que atraviesan sus territorios. A través de instalaciones y narrativas audiovisuales, los artistas proponen formas de escucha y subjetivación que desbordan la comprensión moderna del agua como recurso para hacer emerger sus dimensiones ecológicas, políticas, históricas y fenomenológicas. Sus trabajos articulan así una hidropoética que entrelaza contaminación, intervención técnica, transformación territorial, especies invasoras, luchas vecinales y resistencia ecosistémica para imaginar otras formas de relación futura con los mundos acuáticos y los ecosistemas que los sostienen.
 
-[128] "El Arte de Juntarnos"
+[130] "El Arte de Juntarnos"
   id: 118698617ce040c5bf02b0065c445d12904418e7da15b2b9698e5a7001e90a86
   start: 2026-12-11T19:00:00+01:00
   end: 2026-12-11T19:00:00+01:00
@@ -1487,7 +1509,7 @@ Abierta martes a sábado de 10 a 00h + Domingos y lunes de 10 a 16h
 
 Una exposición con manteles hechos un cuadro. Academia Iberoamericana de Gastronomía (AIBG) Sala Anselma.19:00 a 21.00.
 
-[129] "Persona": Javier Alonso (fotografía) y Juanjo Martínez (escultura)
+[131] "Persona": Javier Alonso (fotografía) y Juanjo Martínez (escultura)
   id: 46290b3d2954fb5af76a713e7cac309067b7b7c8423ce78bb47ce0e8e02f4013
   start: 2026-12-12T18:00:00+01:00
   end: 2027-01-09T18:00:00+01:00
@@ -1508,7 +1530,7 @@ Una exposición con manteles hechos un cuadro. Academia Iberoamericana de Gastro
 
 Inauguración: 12.12.2026 | 12:30. Horario de visita: Martes a viernes 18:00 a 22:00 y sábados y domingos 10:00 a 20:00. Cerrado: 24-25.12.2026 | 31.12.2026 01.01.2027 | 06.01.2027. Sala Laffón.
 
-[130] Visitas guiadas Exposición 'La Mecánica de la Verdad'
+[132] Visitas guiadas Exposición 'La Mecánica de la Verdad'
   id: 6bdfaf6d1aef5cac7bb165c2e9e5dbddbdb9b3a8657ff7dafa83878b721ddf86
   start: 2026-12-13T12:30:00+01:00
   end: N/A
@@ -1519,7 +1541,18 @@ Inauguración: 12.12.2026 | 12:30. Horario de visita: Martes a viernes 18:00 a 2
   url: https://www.mataderomadrid.org/programacion/visitas-guiadas-exposicion-la-mecanica-de-la-verdad
   description: Exposición La mecánica de la verdad ¿Por qué se ha vuelto tan fácil y, al mismo tiempo, tan difícil creer lo que vemos? Medialab os invita a una exposición con obras site-specific que aborda la investigación de una nueva generación de artistas en torno a los mecanismos tecnoculturales que redefinen lo que solíamos llamar "lo real". ¿Por qué se ha vuelto tan fácil y, al mismo tiempo, tan difícil creer lo que vemos? La percepción de la realidad siempre ha sido un territorio en disputa: todo hecho es el resultado de instrumentos concretos y de decisiones sobre qué consideramos probado. Pero, claramente, algo está cambiando. Estamos asistiendo a una transformación profunda de las condiciones en las que lo que definimos colectivamente como “lo real” se produce, se comparte y genera confianza. Las herramientas digitales han ampliado nuestra capacidad de verificar los hechos, pero también de simularlos o desmentirlos de forma convincente. Esta mutación está ocurriendo deprisa y se está rápidamente cristalizando. La mecánica de la verdad aborda la investigación que una nueva generación de artistas muy familiarizados con tecnologías digitales está llevando a cabo no solo sobre la "verdad", sino también sobre su "mecánica". A través de una combinación de obras inéditas e instalaciones site-specific , la exposición nos enfrenta a los mecanismos tecnoculturales que redefinen lo que solíamos llamar "lo real". Los artistas conjuran relatos y artefactos digitales – algunos encontrados, otros creados expresamente – que nos recuerdan que ningún sistema técnico es inocente y que acercarse a la verdad siempre es y deberá ser un esfuerzo colectivo e híbrido. AI Hyperrealism , de Martyna Marciniak , se sumerge en nuevos e inestables regímenes de atención y confianza visual. A medida que la generación de imágenes por IA se incorpora a la vida cotidiana, nuestra manera de percibir la realidad es transformada por nuevos "modos de ver". Las imágenes sintéticas se propagan como el fuego, y llegan a millones de personas casi en tiempo real. Pero son mucho más que simples imágenes " fake ". Son objetos culturales que socavan la antigua fe racionalista en la objetividad visual (una fe que, de hecho, ya necesitaba una profunda revisión). Y el reto que dejan atrás es real: ¿cómo se renegocia constantemente la confianza en las imágenes? ¿Qué ocurre en esta negociación ante imágenes sintéticas, resultado de actos colectivos de co-creación con la IA? AI Hyperrealism y la investigación que la rodea nos invitan a abrazar la ironía y el absurdo de estas imágenes, a la vez que a construir claves de lectura que todavía no existen. La percepción de lo real no solo está cambiando, sino que se está convirtiendo en un campo de batalla tangible, no metafórico. Terror Element aborda un caso concreto en el que los medios contribuyeron activamente al auge del imperialismo ruso contemporáneo, poniendo de relieve el vínculo fundamental entre la ciencia forense y el poder del Estado colonial. Engelhardt y Cinkevich son expertas en técnicas de investigación de fuente abierta, pero también son conscientes de que la estética de laboratorio es un poderoso dispositivo cultural que puede ser utilizado para fabricar propaganda. De forma aún más insidiosa, puede ser tergiversada para socavar la posibilidad misma de confiar en cualquier conocimiento, dejando espacio para la desesperación y la sumisión, la materia prima de la que siempre se ha alimentado el autoritarismo. Unpredictable Atmosphere , de Rebolino y Petrini , desplaza el foco hacia un terreno en apariencia distinto – el clima y su predicción –, pero en realidad se adentra de lleno en una cuestión común y crucial: si queremos luchar por la justicia, tanto humana como planetaria, necesitamos apoyarnos en hechos. Pero ¿qué es lo que cuenta como tal? Porque el cambio climático no es un acontecimiento puntual, sino el resultado de la agregación de datos en patrones, y patrones en modelos. Un “superhecho”, un “hiperacontecimiento". Y los modelos meteorológicos aplicados al cambio climático son un ejemplo claro de cómo las simulaciones matemáticas pueden simplificar en exceso, pasar por alto fenómenos considerados irrelevantes y, en ocasiones, incluso manipular. Pero las simulaciones también pueden acudir al rescate en forma de lo que Lucia Rebolino llama "contramodelos": simulaciones alternativas capaces de dar sentido a aparentes anomalías, capturando realidades que quedan fuera del umbral de lo que los modelos convencionales están diseñados para detectar. Al final de este viaje, entramos en el territorio inestable de lo que Siré y Köhn ( Latency.club ), autores de Oracle Index , llaman "etnografía imaginaria". Una antropóloga – tan ficticia como arraigada en el trabajo etnográfico real de sus creadores – documenta el uso de una insólita mezcla de Santería, antiguas loterías de números (La Bolita), IA y blockchain en una Cuba (semi)especulativa en la que el Partido Comunista adopta los mercados de predicción para atraer capitales y sobrevivir a un embargo cada vez más asfixiante. ¿Y si la gobernanza algorítmica y las apuestas electrónicas no fueran solo una mesa en el casino capitalista y una fantasía de desregulación crypto-bro, sino una táctica de supervivencia frente a ellas? A medida que los hechos emergen de los sueños, se intercambian y se computan, la adivinación digital se convierte en un intento de extraer conocimiento de un estado de crisis permanente. Sobre las artistas participantes Martyna Marciniak es una artista, investigadora y diseñadora 3D polaca afincada en Berlín. Su trabajo es una exploración de la narración visual e incluye animación, cine, escritura y creación de maquetas digitales. Su práctica artística se basa en ficciones especulativas y alegorías para exponer los sesgos tecnológicos y visuales, al tiempo que tiende puentes entre los ámbitos de la estética, el derecho, la política y la teoría de las tecnologías de comunicación. Martyna ha trabajado con Forensic Architecture, Amnistía Internacional y Human Rights Watch, entre otras ONG. El grupo de investigación Border Emergency Collective, del que es cofundadora, investigó y documentó historias de personas migrantes en la frontera entre Polonia y Bielorrusia. Su trabajo se ha expuesto en el festival Ars Electronica, la Fundación Onassis (Atenas), la Bienal de Varsovia, Kinema ICON en Bucarest, Haus Gropius en Dessau y el festival deTour en Hong Kong, entre otros. Anna Engelhardt es una videoartista y escritora afincada en Londres que trabaja con instalaciones de video, animación generada por computadora e investigación de archivo. Sus películas siguen a personajes semificticios atrapados en entornos de conflicto político. Los temas surgen de sus investigaciones sobre historias en disputa sobre tecnología, extracción, ocupación y desposesión. Dado que la documentación oficial de la violencia política suele estar censurada o escenificada, sus obras utilizan la ficción como instrumento de narración. Su investigación parte de su máster en Forensic Architecture en Goldsmiths, Londres, y emplea métodos que van desde el análisis de imágenes satelitales hasta entrevistas realizadas en el lugar de los hechos. Este enfoque se ha desarrollado a través de una serie de encargos, entre ellos Cues for Film y Video Umbrella (2026), así como una nueva obra para su próxima exposición individual en Gasworks, Londres (2027). Su trabajo se ha mostrado en el ICA, Londres; HKW, Berlín; la Bienal de Kiev; y la Trienal de Arquitectura de Lisboa, entre otros. Ha publicado ensayos en e-flux, The Funambulist, Spector Books y Duke University Press. Mark Cinkevich es un investigador y artista cuyo trabajo explora cómo las infraestructuras y las tecnologías visuales organizan el poder. Centrado en paisajes sociales e infraestructurales, examina cómo la vigilancia, la logística y la extracción configuran entornos de control. En su práctica artística, se centra en los aspectos críticos y especulativos del arte que operan en la intersección entre el hecho y la ficción. Sus obras se han presentado internacionalmente, incluyendo transmediale (Berlín), steirischer herbst (Graz), el BFI London Film Festival, Ars Electronica (Linz), la Galería Nacional de Arte de Lituania (Vilna) y el Instituto de Arte Contemporáneo Aksioma (Liubliana), entre otros. Lucia Rebolino es artista, arquitecta y diseñadora computacional orientada hacia la investigación. Actualmente es investigadora en Forensic Architecture, en Londres. Lucia concibe su práctica como un espacio donde distintas ramas de la ciencia y el diseño pueden conceptualizar, criticar, visualizar y provocar nuevas estéticas vibrantes, para llamar la atención sobre sistemas complejos e invisibles. Su pensamiento espacial y conceptual se fundamenta en una práctica basada en la investigación desarrollada durante su tiempo como Teaching Associate en Columbia GSAPP y como investigadora en el Center for Spatial Research en Nueva York, donde puso a prueba nuevas herramientas en proyectos de investigación, exploró la visualización de datos y nuevas estéticas de contracartografía. Desde 2023, Lucia es investigadora en Forensic Architecture, donde conjuga cartografía, teledetección y plataformas web en apoyo a investigaciones sobre justicia ambiental y derechos humanos. latency.club es una plataforma colaborativa en evolución, iniciada por Nestor Siré y Steffen Köhn , que opera entre La Habana, Berlín y otros contextos. Desde la intersección entre el arte, el cine y la etnografía, exploran cómo las infraestructuras de finanzas, datos y gobernanza se infiltran en la vida cotidiana, y cómo las personas construyen, modifican y reaproprian estos sistemas en condiciones de escasez, exclusión y control. Sus obras se han presentado en museos e instituciones de todo el mundo, como el Museo de Arte de Seúl, el Instituto de Arte Contemporáneo Aksioma, la Bienal de Varsovia, el Museo Hong Gah de Taipéi, The Photographers’ Gallery en Londres y la Trienal de Arte Latinoamericano de Nueva York, entre otros.
 
-[131] Exposición 'La mecánica de la verdad'
+[133] Carteles Sin palabras
+  id: 2a459ecb74913e36f5956d6f67b4e74b20fe9e396160124e0a82164ebdd5063f
+  start: 2026-12-13T16:00:00+01:00
+  end: N/A
+  category: exhibition
+  source: matadero
+  location: Matadero Madrid - Plaza de Legazpi, 8, Madrid
+  coordinates: 40.392398, -3.697762
+  url: https://www.mataderomadrid.org/programacion/carteles-sin-palabras
+  description: La asociación Iberoamérica Diseña, dentro de la décima edición de Madrid Gráfica, ha convocado a 65 diseñadores, ilustradores, fotógrafos y artistas gráficos que han sido invitados a crear un cartel a partir de una palabra. El reto fue interpretar una palabra a través de una imagen, un icono, un dibujo, una fotografía o una combinación de estos recursos. En todos los casos, el cartel es SIN PALABRAS. La muestra forma parte de Madrid Gráfica Abierta 2026 y está coorganizada por el Ayuntamiento de Madrid y el Foro de Empresas. Inauguración 7 de octubre a las 19.00 h. en la Casa del Lector (Matadero Madrid) y permanecerá abierta hasta el 15 de noviembre, coincidiendo con el 4.º Foro Iberoamericano de Investigación y Diseño, organizado por Iberoamérica Diseña. Se exhibirán 64 carteles de 64 diseñadores iberoamericanos. Organiza: Iberoamérica Diseña.
+
+[134] Exposición 'La mecánica de la verdad'
   id: cdee77c619a9eef34eb4a047be0457f3a345dc2638d8229dcbb025bdd03727e3
   start: 2026-12-13T17:00:00+01:00
   end: N/A
@@ -1529,3 +1562,14 @@ Inauguración: 12.12.2026 | 12:30. Horario de visita: Martes a viernes 18:00 a 2
   coordinates: 40.392398, -3.697762
   url: https://www.mataderomadrid.org/programacion/exposicion-la-mecanica-de-la-verdad
   description: TRÍPTICO DE LA EXPOSICIÓN VISITAS GUIADAS A LA EXPOSICIÓN ¿Por qué se ha vuelto tan fácil y, al mismo tiempo, tan difícil creer lo que vemos? Medialab os invita a una exposición con obras site-specific que aborda la investigación de una nueva generación de artistas en torno a los mecanismos tecnoculturales que redefinen lo que solíamos llamar "lo real". Para unirte a la visita, apúntate 15 minutos antes de comenzar en el Punto de Información de Matadero (Paseo de la Chopera, 14). ¿Por qué se ha vuelto tan fácil y, al mismo tiempo, tan difícil creer lo que vemos? La percepción de la realidad siempre ha sido un territorio en disputa: todo hecho es el resultado de instrumentos concretos y de decisiones sobre qué consideramos probado. Pero, claramente, algo está cambiando. Estamos asistiendo a una transformación profunda de las condiciones en las que lo que definimos colectivamente como “lo real” se produce, se comparte y genera confianza. Las herramientas digitales han ampliado nuestra capacidad de verificar los hechos, pero también de simularlos o desmentirlos de forma convincente. Esta mutación está ocurriendo deprisa y se está rápidamente cristalizando. La mecánica de la verdad aborda la investigación que una nueva generación de artistas muy familiarizados con tecnologías digitales está llevando a cabo no solo sobre la "verdad", sino también sobre su "mecánica". A través de una combinación de obras inéditas e instalaciones site-specific , la exposición nos enfrenta a los mecanismos tecnoculturales que redefinen lo que solíamos llamar "lo real". Los artistas conjuran relatos y artefactos digitales – algunos encontrados, otros creados expresamente – que nos recuerdan que ningún sistema técnico es inocente y que acercarse a la verdad siempre es y deberá ser un esfuerzo colectivo e híbrido. AI Hyperrealism , de Martyna Marciniak , se sumerge en nuevos e inestables regímenes de atención y confianza visual. A medida que la generación de imágenes por IA se incorpora a la vida cotidiana, nuestra manera de percibir la realidad es transformada por nuevos "modos de ver". Las imágenes sintéticas se propagan como el fuego, y llegan a millones de personas casi en tiempo real. Pero son mucho más que simples imágenes " fake ". Son objetos culturales que socavan la antigua fe racionalista en la objetividad visual (una fe que, de hecho, ya necesitaba una profunda revisión). Y el reto que dejan atrás es real: ¿cómo se renegocia constantemente la confianza en las imágenes? ¿Qué ocurre en esta negociación ante imágenes sintéticas, resultado de actos colectivos de co-creación con la IA? AI Hyperrealism y la investigación que la rodea nos invitan a abrazar la ironía y el absurdo de estas imágenes, a la vez que a construir claves de lectura que todavía no existen. Más sobre AI Hyperrealism La percepción de lo real no solo está cambiando, sino que se está convirtiendo en un campo de batalla tangible, no metafórico. Terror Element aborda un caso concreto en el que los medios contribuyeron activamente al auge del imperialismo ruso contemporáneo, poniendo de relieve el vínculo fundamental entre la ciencia forense y el poder del Estado colonial. Engelhardt y Cinkevich son expertas en técnicas de investigación de fuente abierta, pero también son conscientes de que la estética de laboratorio es un poderoso dispositivo cultural que puede ser utilizado para fabricar propaganda. De forma aún más insidiosa, puede ser tergiversada para socavar la posibilidad misma de confiar en cualquier conocimiento, dejando espacio para la desesperación y la sumisión, la materia prima de la que siempre se ha alimentado el autoritarismo. Más sobre Terror Element Unpredictable Atmosphere , de Lucia Rebolino en colaboración con Riccardo Petrini , desplaza el foco hacia un terreno en apariencia distinto – el clima y su predicción –, pero en realidad se adentra de lleno en una cuestión común y crucial: si queremos luchar por la justicia, tanto humana como planetaria, necesitamos apoyarnos en hechos. Pero ¿qué es lo que cuenta como tal? Porque el cambio climático no es un acontecimiento puntual, sino el resultado de la agregación de datos en patrones, y patrones en modelos. Un “superhecho”, un “hiperacontecimiento". Y los modelos meteorológicos aplicados al cambio climático son un ejemplo claro de cómo las simulaciones matemáticas pueden simplificar en exceso, pasar por alto fenómenos considerados irrelevantes y, en ocasiones, incluso manipular. Pero las simulaciones también pueden acudir al rescate en forma de lo que Lucia Rebolino llama "contramodelos": simulaciones alternativas capaces de dar sentido a aparentes anomalías, capturando realidades que quedan fuera del umbral de lo que los modelos convencionales están diseñados para detectar. Más sobre Unpredictable Atmosphere Al final de este viaje, entramos en el territorio inestable de lo que Siré y Köhn (latency.club) , autores de Oracle Index , llaman "etnografía imaginaria". Un antropólogo – tan ficticio como arraigado en el trabajo etnográfico real de sus creadores – documenta el uso de una insólita mezcla de Santería, antiguas loterías de números (La Bolita), IA y blockchain en una Cuba (semi)especulativa en la que el Partido Comunista adopta los mercados de predicción para atraer capitales y sobrevivir a un embargo cada vez más asfixiante. ¿Y si la gobernanza algorítmica y las apuestas electrónicas no fueran solo una mesa en el casino capitalista y una fantasía de desregulación crypto-bro, sino una táctica de supervivencia frente a ellas? A medida que los hechos emergen de los sueños, se intercambian y se computan, la adivinación digital se convierte en un intento de extraer conocimiento de un estado de crisis permanente. Más sobre Oracle Index Sobre las artistas participantes Martyna Marciniak es una artista, investigadora y diseñadora 3D polaca afincada en Berlín. Su trabajo es una exploración de la narración visual e incluye animación, cine, escritura y creación de maquetas digitales. Su práctica artística se basa en ficciones especulativas y alegorías para exponer los sesgos tecnológicos y visuales, al tiempo que tiende puentes entre los ámbitos de la estética, el derecho, la política y la teoría de las tecnologías de comunicación. Martyna ha trabajado con Forensic Architecture, Amnistía Internacional y Human Rights Watch, entre otras ONG. El grupo de investigación Border Emergency Collective, del que es cofundadora, investigó y documentó historias de personas migrantes en la frontera entre Polonia y Bielorrusia. Su trabajo se ha expuesto en el festival Ars Electronica, la Fundación Onassis (Atenas), la Bienal de Varsovia, Kinema ICON en Bucarest, Haus Gropius en Dessau y el festival deTour en Hong Kong, entre otros. martyna.digital Anna Engelhardt es una videoartista y escritora afincada en Londres que trabaja con instalaciones de video, animación generada por computadora e investigación de archivo. Sus películas siguen a personajes semificticios atrapados en entornos de conflicto político. Los temas surgen de sus investigaciones sobre historias en disputa sobre tecnología, extracción, ocupación y desposesión. Dado que la documentación oficial de la violencia política suele estar censurada o escenificada, sus obras utilizan la ficción como instrumento de narración. Su investigación parte de su máster en Forensic Architecture en Goldsmiths, Londres, y emplea métodos que van desde el análisis de imágenes satelitales hasta entrevistas realizadas en el lugar de los hechos. Este enfoque se ha desarrollado a través de una serie de encargos, entre ellos Cues for Film y Video Umbrella (2026), así como una nueva obra para su próxima exposición individual en Gasworks, Londres (2027). Su trabajo se ha mostrado en el ICA, Londres; HKW, Berlín; la Bienal de Kiev; y la Trienal de Arquitectura de Lisboa, entre otros. Ha publicado ensayos en e-flux, The Funambulist, Spector Books y Duke University Press. machinic.info Mark Cinkevich es un investigador y artista cuyo trabajo explora cómo las infraestructuras y las tecnologías visuales organizan el poder. Centrado en paisajes sociales e infraestructurales, examina cómo la vigilancia, la logística y la extracción configuran entornos de control. En su práctica artística, se centra en los aspectos críticos y especulativos del arte que operan en la intersección entre el hecho y la ficción. Sus obras se han presentado internacionalmente, incluyendo transmediale (Berlín), steirischer herbst (Graz), el BFI London Film Festival, Ars Electronica (Linz), la Galería Nacional de Arte de Lituania (Vilna) y el Instituto de Arte Contemporáneo Aksioma (Liubliana), entre otros. @m_cinkevich Lucia Rebolino es artista, arquitecta y diseñadora computacional orientada hacia la investigación. Actualmente es investigadora en Forensic Architecture, en Londres. Lucia concibe su práctica como un espacio donde distintas ramas de la ciencia y el diseño pueden conceptualizar, criticar, visualizar y provocar nuevas estéticas vibrantes, para llamar la atención sobre sistemas complejos e invisibles. Su pensamiento espacial y conceptual se fundamenta en una práctica basada en la investigación desarrollada durante su tiempo como Teaching Associate en Columbia GSAPP y como investigadora en el Center for Spatial Research en Nueva York, donde puso a prueba nuevas herramientas en proyectos de investigación, exploró la visualización de datos y nuevas estéticas de contracartografía. Desde 2023, Lucia es investigadora en Forensic Architecture, donde conjuga cartografía, teledetección y plataformas web en apoyo a investigaciones sobre justicia ambiental y derechos humanos. luciarebolino.com latency.club es una plataforma colaborativa en evolución, iniciada por Nestor Siré y Steffen Köhn , que opera entre La Habana, Berlín y otros contextos. Desde la intersección entre el arte, el cine y la etnografía, exploran cómo las infraestructuras de finanzas, datos y gobernanza se infiltran en la vida cotidiana, y cómo las personas construyen, modifican y reaproprian estos sistemas en condiciones de escasez, exclusión y control. Sus obras se han presentado en museos e instituciones de todo el mundo, como el Museo de Arte de Seúl, el Instituto de Arte Contemporáneo Aksioma, la Bienal de Varsovia, el Museo Hong Gah de Taipéi, The Photographers’ Gallery en Londres y la Trienal de Arte Latinoamericano de Nueva York, entre otros. latency.club / nestorsire.com / steffenkoehn.com
+
+[135] Errores Fundamentales (performance)
+  id: cd0455e86dd7f8f0a8766925281cdde1204e214be3c981b29454b8cf6dee4a8f
+  start: 2026-12-15T18:30:00+01:00
+  end: N/A
+  category: exhibition
+  source: matadero
+  location: Matadero Madrid - Plaza de Legazpi, 8, Madrid
+  coordinates: 40.392398, -3.697762
+  url: https://www.mataderomadrid.org/programacion/errores-fundamentales-performance
+  description: A partir del ensamblaje y puesta en escena en vivo de textos y documentos escritos alrededor de la búsqueda de un árbol andino-amazónico, el artista explora en esta performance cómo ficciones operativas, omisiones y distorsiones continúan configurando las formas dominantes de producir y organizar el conocimiento. Concebida a partir de un grupo de lectura, Errores Fundamentales combina lectura, proyección monocanal y sonido en vivo, recorriendo cinco siglos de historia colonial hasta el presente.  Los relatos de una condesa española en Lima, un traficante inglés en Bolivia y un botánico estadounidense en Ecuador se cruzan con la investigación del artista y con testimonios contemporáneos de Cañaris, en Perú, donde una comunidad quechua que habita en los últimos bosques de quina resiste frente a la amenaza de un megaproyecto minero. Bio Saló es DJ y trabaja en la producción musical con un enfoque en la exploración sonora y la música electrónica experimental. Su selección musical transita entre diferentes géneros y texturas, creando sesiones eclécticas que conectan sonidos, ritmos y atmósferas. Laura Pacas ( El Salvador- España.) Actriz, directora y creadora escénica, trabajando entre lo teatral, lo performativo y lo comunitario. Ha colaborado con espacios como el Museo Reina Sofía, Teatro del Barrio y la compañía Lagartijas Tiradas al Sol, y ha sido cofundadora de Teatro del Dónde y co-directora de Las Caminantas Teatro y la compañía VidasCuir. Su práctica se centra en el cuerpo como territorio de memoria, creando procesos con comunidades donde lo íntimo se vuelve acción escénica y herramienta de transformación.
