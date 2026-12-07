@@ -2,38 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:Pérdida de equilibrio
-DTSTART;TZID=Europe/Madrid:20261206T193000
-UID:bebf22849b78eb2d689471b0246a81fc0b1aeb986d22c59586c19fafdf69eea0
-CATEGORIES:cinema
-DESCRIPTION:Ambientada en una prestigiosa escuela de interpretación\, la 
- película examina las tensiones entre vocación\, ambición y poder. A med
- ida que sus protagonistas se enfrentan a los límites de la creación art
- ística\, plantea preguntas sobre la ética\, la autoridad y el coste emoc
- ional de la búsqueda de la excelencia. Con un pulso narrativo intenso y u
- n notable trabajo interpretativo\, construye un retrato incisivo de las di
- námicas que pueden surgir en los procesos de formación artística e invi
- ta a reflexionar sobre la delgada línea que separa la exigencia del abuso
-  y el precio de perseguir el reconocimiento. La historia aborda el tema un
- iversal del acoso laboral de una manera ambigua e intrigante\, creando una
-  fuerte tensión.\n\nAudio: VOSE\n\nhttps://www.cinetecamadrid.com/program
- acion/perdida-de-equilibrio
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Carn
-DTSTART;TZID=Europe/Madrid:20261206T200000
-UID:1eda98a1c421e5ffb69d7be2b6ff66a860c9adba5e9e455f3feb91afb2624bae
-CATEGORIES:cinema
-DESCRIPTION:La Carn retrata\, sin filtros\, el cuerpo humano como un lugar
-  de búsqueda y confrontación\, y el espacio digital como un territorio d
- onde el alma se desdibuja y la obsesión toma forma. Lluís\, expuesto\, s
- e mueve entre el mundo real y el virtual hasta que el límite se rompe.\n
- \nRelease year: 2025\n\nOriginal language: CA\n\nhttps://www.cinetecamadri
- d.com/programacion/la-carn
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:El niño Miguel
 DTSTART;TZID=Europe/Madrid:20261207T190000
 UID:9d071bdcd1563966f23e1dfbd542c35e0e29319c9a31e8ebd0d79dd170d0e718
@@ -726,6 +694,16 @@ CATEGORIES:cinema
 DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
  91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
  /programacion/programa-no-6-12-cortometrajes
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:George Harrison: Living in the Material World
+DTSTART;TZID=Europe/Madrid:20261221T190000
+UID:f59d4b25b012b1815b955f80e64246fb9bcde44dca4be2d5442ec44d0abe2e4f
+CATEGORIES:cinema
+DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
+ 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
+ /programacion/george-harrison-living-material-world
 LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
 END:VEVENT
 END:VCALENDAR
