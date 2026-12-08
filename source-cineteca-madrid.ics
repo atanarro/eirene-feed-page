@@ -2,37 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:El niño Miguel
-DTSTART;TZID=Europe/Madrid:20261207T190000
-UID:9d071bdcd1563966f23e1dfbd542c35e0e29319c9a31e8ebd0d79dd170d0e718
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nRelease year: 2011\n\nOriginal
-  language: EN\n\nhttps://www.cinetecamadrid.com/programacion/el-nino-migue
- l
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papagordo
-DTSTART;TZID=Europe/Madrid:20261207T190000
-UID:80622d75a66b6ea9a68b5086d47c2487ce04af3ec170717793648516ede790f4
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
- /programacion/papagordo
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The blues: feel like going home
-DTSTART;TZID=Europe/Madrid:20261207T210000
-UID:93057f7a16ad23520c3a003fdfa8e5c4ca09fea7a08ab02f699bf624cda4b819
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
- /programacion/blues-feel-going-home
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Viaje al duende
 DTSTART;TZID=Europe/Madrid:20261208T190000
 UID:985177c74ffdd6870925dbff5cd54f97e13f883f8e86b8a7f33ab02944725bc3
@@ -700,6 +669,16 @@ BEGIN:VEVENT
 SUMMARY:George Harrison: Living in the Material World
 DTSTART;TZID=Europe/Madrid:20261221T190000
 UID:f59d4b25b012b1815b955f80e64246fb9bcde44dca4be2d5442ec44d0abe2e4f
+CATEGORIES:cinema
+DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
+ 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
+ /programacion/george-harrison-living-material-world
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:George Harrison: Living in the Material World
+DTSTART;TZID=Europe/Madrid:20261222T190000
+UID:4806c8d12bb73607e0458c2bbc7bc6b1da4ccf3e29a6147cb519c9bbfb4e97a9
 CATEGORIES:cinema
 DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
  91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
