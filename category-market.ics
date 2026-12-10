@@ -2,6 +2,16 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
+SUMMARY:Feria de Artesanía de Recoletos
+DTSTART;TZID=Europe/Madrid:20261201T110000
+DTEND;TZID=Europe/Madrid:20261230T210000
+UID:4a0f666ad8a5a0b28ec1b910f8ddffb518eec9caccaa9d60ac968d8604c8929d
+CATEGORIES:market
+DESCRIPTION:Feria de artesanía organizada por AMOA en el Paseo de Recolet
+ os con puestos de oficios artesanos y diseño.\n\nhttps://amoa.es/
+LOCATION:Paseo de Recoletos - Paseo de Recoletos\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mercado Productores Alcobendas
 DTSTART;TZID=Europe/Madrid:20261213T100000
 DTEND;TZID=Europe/Madrid:20261213T160000

@@ -1,7 +1,18 @@
 Eirene feed debug
-Total events: 3
+Total events: 4
 
-[1] Mercado Productores Alcobendas
+[1] Feria de Artesanía de Recoletos
+  id: 4a0f666ad8a5a0b28ec1b910f8ddffb518eec9caccaa9d60ac968d8604c8929d
+  start: 2026-12-01T11:00:00+01:00
+  end: 2026-12-30T21:00:00+01:00
+  category: market
+  source: feria_artesania_recoletos
+  location: Paseo de Recoletos - Paseo de Recoletos, Madrid
+  coordinates: 40.423809, -3.691525
+  url: https://amoa.es/
+  description: Feria de artesanía organizada por AMOA en el Paseo de Recoletos con puestos de oficios artesanos y diseño.
+
+[2] Mercado Productores Alcobendas
   id: ec0c8efc9e83350e996e94af6282974aa72d9d03c0e4606192ca73b28f70e694
   start: 2026-12-13T10:00:00+01:00
   end: 2026-12-13T16:00:00+01:00
@@ -12,7 +23,7 @@ Total events: 3
   url: https://mercadoproductores.es/mp-alcobendas/
   description: Mercado de productores locales y artesanos en Alcobendas con alimentos de proximidad y propuestas gastronomicas.
 
-[2] Mercado de las Ranas
+[3] Mercado de las Ranas
   id: 5584b59437e39bf316eb529fa58ff705fc25d4eb964c771e059bf43a5db60604
   start: 2026-12-19T12:00:00+01:00
   end: 2026-12-19T20:00:00+01:00
@@ -23,7 +34,7 @@ Total events: 3
   url: https://barrioletras.com/mercado-de-las-ranas/
   description: Mercado del Barrio de las Letras con puestos de artesanía, diseño, moda y gastronomía en la calle Huertas.
 
-[3] Mercado Productores Planetario
+[4] Mercado Productores Planetario
   id: 884605f8c4a8c8dbf3f7a0ab0930efe6cc7a29dcb8157d2b81f5796da44f7f30
   start: 2026-12-20T10:00:00+01:00
   end: 2026-12-20T16:00:00+01:00

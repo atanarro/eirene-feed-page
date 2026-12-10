@@ -1382,17 +1382,6 @@ DESCRIPTION:La Biblioteca del Real Jardín Botánico-CSIC presenta en el P
 LOCATION:Real Jardín Botánico - Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exposición conmemorativa: Antonio Lamela\, arquitecto 1926-2017
-DTSTART;TZID=Europe/Madrid:20261002T000000
-DTEND;TZID=Europe/Madrid:20261210T000000
-UID:ab4ae9a3945dfe6b6822f482b3f69e5d5a4b59168c1e393817a56a92e94dd10c
-CATEGORIES:exhibition
-DESCRIPTION:Exposición sobre la obra y trayectoria del arquitecto Antonio
-  Lamela en el centenario de su nacimiento (COAM. Hasta 10 dic).\n\nhttps:/
- /www.lamela.com/noticia-de-prensa/exposicion-conmemorativa/
-LOCATION:COAM - de Hortaleza\, 63\, Madrid\, 28004
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Wicked\, el musical
 DTSTART;TZID=Europe/Madrid:20261002T000000
 DTEND;TZID=Europe/Madrid:20270131T000000
@@ -3128,37 +3117,6 @@ DESCRIPTION:El Edificio Sabatini (Planta 0) del Museo Reina Sofía acoge
 LOCATION:Museo Reina Sofía - Calle de Santa Isabel\, 52\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Debajo de todo
-DTSTART;TZID=Europe/Madrid:20261112T000000
-DTEND;TZID=Europe/Madrid:20261209T000000
-UID:e6997b19d6b9682409fc8a77697a32e9bb5e56cffa6e7e67897328b68b0c90df
-CATEGORIES:exhibition
-DESCRIPTION:Como parte del XVIII Festival Sui Generis Madrid\, la Casa del
-  Lector (Matadero Madrid)\, acoge del 12 de noviembre al 9 de diciembre un
- a muestra organizada por la Asociación Cultural Besarilia que reúne una 
- serie de tapices de gran formato creados por la artista visual Raquel Lobo
- . La propuesta construye un relato visual y simbólico centrado en la trad
- ición asturgalaica y en la figura de los mouros\, seres míticos de las p
- rofundidades que\, en el universo de la autora\, entregan oro a cambio de 
- carne humana. Esta reflexión de la leyenda popular dio sus primeros pasos
-  en 2022 dentro del marco de Sui Generis y ha continuado evolucionando des
- de entonces. Con esta presentación\, concebida como un relato plástico e
- n permanente transformación\, el proyecto regresa a su punto de partida o
- riginal. Raquel Lobo\, nacida en Llanes en 1992 y afincada actualmente en 
- Madrid\, es graduada en Bellas Artes por la Universidad Complutense y ha d
- esarrollado su trayectoria entre Madrid y Asturias\, donde ha obtenido el 
- Premio Joven de Artes Plásticas. En sus piezas destacan el detalle\, el c
- uidado en la composición y una paleta de color que sitúa cada escena en 
- un tiempo impreciso\, a medio camino entre el pasado y el futuro. Además
- \, su paso por el diseño y la animación\, junto con su interés por la i
- conografía bizantina\, marcan el ritmo narrativo y visual de sus obras. U
- na oportunidad única para aproximarse a una obra textil que conecta el mu
- ndo imaginario mitológico tradicional con las inquietudes y vivencias de 
- la creación actual.\n\nhttps://casalector.fundaciongsr.org/debajo-de-todo
- /
-LOCATION:Casa del Lector (Matadero) - Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Manuel de Falla. Una mirada actual
 DTSTART;TZID=Europe/Madrid:20261112T000000
 DTEND;TZID=Europe/Madrid:20261214T000000
@@ -3692,8 +3650,13 @@ DESCRIPTION:Una de las tradiciones españolas más populares al llegar la
  teresantes belenes: Parking exterior. El Corte Inglés Paseo de la Castell
  ana. Plaza de Callao. El Corte Inglés Callao Plaza de Felipe II. El Corte
   Inglés Goya Plaza de Serrano. El Corte Inglés Serrano Espacio Infantil 
- Navidad. El Corte Inglés Sanchinarro\n\nhttps://www.navidadmadrid.com/es/
- categoria/belenes-en-la-ciudad
+ Navidad. El Corte Inglés Sanchinarro Al pie de la cuna. Museo del Belén 
+ Si aún tienes ganas de más\, te recomedamos este original museo cercano 
+ a Cuatro caminos. La coleccionista María Jesús Bartolomé exhibe en él 
+ más de 500 piezas de las más de 1000 que componen su colección de belen
+ es de todo el mundo. Para conocerlo\, organizan visitas guiadas gratuitas 
+ en grupos pequeños previa reserva.\n\nhttps://www.navidadmadrid.com/es/ca
+ tegoria/belenes-en-la-ciudad
 LOCATION:Madrid - Madrid
 END:VEVENT
 BEGIN:VEVENT
@@ -4210,6 +4173,16 @@ DESCRIPTION:La Galería de las Colecciones Reales acoge del 1 de diciembre
 LOCATION:Galería de las Colecciones Reales - Madrid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Feria de Artesanía de Recoletos
+DTSTART;TZID=Europe/Madrid:20261201T110000
+DTEND;TZID=Europe/Madrid:20261230T210000
+UID:4a0f666ad8a5a0b28ec1b910f8ddffb518eec9caccaa9d60ac968d8604c8929d
+CATEGORIES:market
+DESCRIPTION:Feria de artesanía organizada por AMOA en el Paseo de Recolet
+ os con puestos de oficios artesanos y diseño.\n\nhttps://amoa.es/
+LOCATION:Paseo de Recoletos - Paseo de Recoletos\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Flipar - Jorge Blass
 DTSTART;TZID=Europe/Madrid:20261202T000000
 DTEND;TZID=Europe/Madrid:20270117T000000
@@ -4419,1011 +4392,6 @@ DESCRIPTION:La premiada instalación de realidad virtual creada por el dir
 LOCATION:Espacio Fundación Telefónica - Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Coro Paisanaje
-DTSTART;TZID=Europe/Madrid:20261209T100000
-DTEND;TZID=Europe/Madrid:20261209T120000
-UID:a0b5b289b3d1f13d51125c56bbed387ec39655f7e499ecee1a670a3b653f60c1
-CATEGORIES:music
-DESCRIPTION:Espacio: El Estudio\n\nPara la nueva temporada de\n\nMano Vuel
- ta en Infinito Delicias\n\n\, queremos incorporar uno de los procesos que 
- surgieron de manera tan inesperada durante el curso pasado:\n\nel coro\n\n
- .\n\nA partir de las canciones de labor compuestas por Leo Can para acompa
- ñar las distintas faenas agrícolas de las salidas\, el canto se ha conve
- rtido en una forma de encuentro y unión entre quienes han ido formando pa
- rte de Mano Vuelta.\n\nEsta nueva temporada abrimos\n\nsesiones de coro qu
- incenales\n\n\, un espacio para seguir aprendiendo y cantando juntxs\, rec
- uperar la dimensión colectiva de las canciones de trabajo y explorar nuev
- as composiciones vinculadas al campo.\n\nEste es un coro amateur\, no hace
-  falta saber cantar ni cantar bien\; solo ganas de juntarse y dejarse llev
- ar.\n\nPaisanaje\n\nes un colectivo de exploración y acción que investig
- a formas de imaginar futuros más esperanzadores a través de prácticas v
- inculadas a la soberanía alimentaria\, las transiciones urbanas\, la recu
- peración de saberes tradicionales y la celebración de lo común. Su trab
- ajo se materializa en acciones cotidianas como paseos colectivos\, comidas
-  compartidas\, talleres o publicaciones entre otros\, entendiendo la cultu
- ra como una herramienta para transformar nuestra relación con el territor
- io y la comunidad.\n\nhttps://www.infinitodelicias.com/es/agenda/coro-pais
- anaje-diciembre
-LOCATION:Infinito Delicias - C. de Juana Dona\, 5\, Arganzuela\, 28045 Mad
- rid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Corren Las Liebres (2026 )
-DTSTART;TZID=Europe/Madrid:20261209T120000
-DTEND;TZID=Europe/Madrid:20261209T131100
-UID:6f3ad82b88eb861def4cfe3d300c5336625a48cc41533170e07083d3eec6dcbf
-CATEGORIES:cinema
-DESCRIPTION:Tras diez años de condena\, Noa\, mujer gitana trans de 48 a
- ños\, intenta empezar de nuevo y recuperar la custodia de sus hijos\, tut
- elados por el Estado. Para lograrlo necesita una casa… y está a punto d
- e ser desahuciada. Entre la precariedad y la resistencia\, la solidaridad
- \, la amistad\, el arte y el humor la ayudan a no rendirse. | Dirección: 
- Lorena Ros | Duración 71 minutos | Cine español\, CINE DOCUMENTAL | Sala
-  1 | Entradas: https://www.giglon.com/todos?idEvent=corren-las-liebres--20
- 26\n\nRelease year: 2025\n\nOriginal language: ES\n\nhttps://artisticmetro
- pol.es/sesion/sala-1-corren-las-liebres-2026-3/
-LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hechizo: Bienvenidos a Hexe
-DTSTART;TZID=Europe/Madrid:20261209T154500
-DTEND;TZID=Europe/Madrid:20261209T172800
-UID:2631bb8146fbe13bc1854cdf15a4f520e27460c897e8f5a284e28adbf74cfdb8
-CATEGORIES:cinema
-DESCRIPTION:Hadas madrinas\, magos como Merlín y una larga lista de bruja
- s malvadas: en más de sesenta películas\, Walt Disney Animation casi nun
- ca había puesto a una bruja en el papel de heroína. 'Hechizo: Bienvenido
- s a Hexe'\, el largometraje número 65 del estudio\, cambia eso con una ad
- olescente que descubre que la magia le corre por las venas.\n\nBillie Doe 
- tiene 16 años\, mucho carácter y la mala costumbre de meterse en líos\,
-  hasta el punto de que acaban expulsándola del instituto. Su madre\, Alic
- e\, lleva toda la vida intentando que su hija sea una chica normal y la pr
- otege con una pulsera que mantiene dormidos unos poderes que Billie ni siq
- uiera sabe que tiene. Hasta que la pulsera se rompe.\n\nLo que sigue es un
-  viaje desde las afueras hasta Hexe\, el mundo de las brujas\, gobernado p
- or la reina Celeste. Allí Billie conoce a criaturas como Beef Roger Crumm
- chuk\, un gato de tres ojos que vive en una caravana\, o Nigel\, un nictib
- io asustadizo que lo sabe todo\, y empieza a sentir que quizá ese es su s
- itio. Alice tendrá que acompañarla\, y con ella salen a la luz secretos 
- de familia.\n\nDirigen Fawn Veerasunthorn\, que codirigió 'Wish: El poder
-  de los deseos'\, y Jason Hand\, uno de los directores de 'Vaiana 2'\, con
-  Josie Trinidad como codirectora. El guion es de Jared Bush y Dana Ledoux 
- Miller. En la versión original\, Hailee Steinfeld pone voz a Billie y Ras
- hida Jones a Alice\, con Jodie Foster\, Walton Goggins\, Henry Winkler\, D
- an Stevens\, Tracey Ullman y Stephen Fry. Aunque está hecha por ordenador
- \, el prólogo se animó a mano\, y el estilo apuesta por un aire más car
- icaturesco de lo habitual en el estudio.\n\nLa música es de Kris Bowers\,
-  y Steinfeld grabó para la banda sonora una versión de 'Magic'\, de The 
- Cars. Tuvo su premiere mundial en el teatro El Capitan de Los Ángeles el 
- 12 de noviembre de 2026 y llega a los cines españoles el 27 de noviembre.
- \n\nOriginal title: Hexed\n\nRelease year: 2026\n\nOriginal language: EN\n
- \nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/hechizo-bienvenidos-
- a-hexe/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T155000
-DTEND;TZID=Europe/Madrid:20261209T171200
-UID:fb91d03ec3ad7953be43252389dd812d250b92e131cd8e36cb9eb3feb07c4210
-CATEGORIES:cinema
-DESCRIPTION:La relación entre el escritor ganador del Premio Nobel Thomas
-  Mann y su hija Erika\, actriz\, escritora y piloto de carreras. En el apo
- geo de la Guerra Fría\, y tras regresar a casa tras dieciséis años de e
- xilio en Estados Unidos\, Mann y su hija emprenden un desafiante y emotivo
-  viaje por carretera atravesando una patria tan dividida como su propia fa
- milia.\n\nRelease year: 2026\n\nOriginal language: PL\n\nAudio: VOSE\n\nht
- tps://cinesembajadores.es/pelicula/fatherland-vose/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El Mal Padre
-DTSTART;TZID=Europe/Madrid:20261209T155000
-UID:7e31f96fc5f8ae6d587eb2c00ff1b4c55fea46459fc7c72ae445d48abea6e558
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 120 minutos | No reco
- mendada para menores de 16 años\n\nRelease year: 2026\n\nOriginal languag
- e: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir-plaza-
- espana/el-mal-padre/1099443/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ruega Por Nosotras
-DTSTART;TZID=Europe/Madrid:20261209T155000
-UID:7726f5f9816978a43d1761d789665d7c23b0da453462a5da25e4de258825e2cd
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 136 minutos | No reco
- mendada para menores de 16 años y distintivo especialmente recomendada pa
- ra el fomento de la igualdad de género\n\nRelease year: 2026\n\nOriginal 
- language: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir
- -plaza-espana/ruega-por-nosotras/1099318/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T155500
-DTEND;TZID=Europe/Madrid:20261209T171700
-UID:bb3e2d8e3c12e4623e7e4c0047decf5ba913907f72a733eb4d685ea0bfb51266
-CATEGORIES:cinema
-DESCRIPTION:En el verano de 1949\, Thomas Mann vuelve por primera vez a Al
- emania después de dieciséis años de exilio. El Nobel viaja con su hija 
- Erika\, actriz\, escritora y piloto de rallies\, y la pareja cruza un paí
- s en ruinas que ya empieza a partirse en dos. Con 'Fatherland'\, Pawel Paw
- likowski regresa ocho años después de 'Cold War' y cierra\, otra vez en 
- blanco y negro\, la trilogía sobre la Europa de posguerra que había abie
- rto con 'Ida'.\n\nTodo empieza con una llamada. Desde un apartamento en Ca
- nnes\, Klaus Mann le cuenta a su hermana lo harto que está de su escritur
- a y del arte de su tiempo\, y ella le propone sumarse al viaje. El primer 
- destino es Fráncfort\, en la zona estadounidense\, donde a Thomas le espe
- ra el Premio Goethe. Allí Erika hace de traductora y de jefa de gira\, e 
- intercepta las cartas anónimas que le llaman traidor a la patria.\n\nLa s
- orpresa llega en una rueda de prensa: habrá un segundo Premio Goethe\, en
-  la Weimar de la zona soviética\, y los periodistas le advierten de que e
- so puede costarle caro a su regreso a Estados Unidos. Él responde que Goe
- the y la literatura alemana son anteriores a la división del país. Entre
-  recepciones y discursos\, Erika se cruza con su exmarido\, el actor Gusta
- f Gründgens\, que hizo carrera bajo el nazismo\, y en el Este les espera 
- un programa de banquetes y homenajes preparado al detalle.\n\nSandra Hüll
- er es Erika y Hanns Zischler es Thomas Mann\, con August Diehl como Klaus
- \, Devid Striesow y un breve número musical de Joanna Kulig. El guion\, e
- scrito con Hendrik Handloegten\, se toma una licencia: el Mann real hizo a
- quel viaje con su mujer\, Katia\, y no con Erika. La fotografía es otra v
- ez de Lukasz Zal y el rodaje se hizo sobre todo en Polonia (Legnica\, Biel
- sko-Biała\, Wałbrzych)\, con algunas escenas en la propia Weimar. Edward
-  Berger figura entre los productores.\n\n'Fatherland' se estrenó en la co
- mpetición de Cannes en mayo de 2026 y dio a Pawlikowski su segundo premio
-  a la mejor dirección en el festival\, compartido con Javier Ambrossi y J
- avier Calvo por 'La bola negra'. La crítica la recibió con entusiasmo y 
- Polonia la ha elegido para competir por el Óscar internacional. Se estren
- ó en México en octubre y llega a los cines españoles el 4 de diciembre.
- \n\nRelease year: 2026\n\nOriginal language: PL\n\nAudio: VOSE\n\nhttps://
- www.ecartelera.com/peliculas/fatherland/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T155500
-UID:c50b88e158bf0bc11c4e2870fb95478d0fbe2be50f2bbcadc3378aa1aa0df794
-CATEGORIES:cinema
-DESCRIPTION:Versión Original subtitulada a Castellano | Duración 82 minu
- tos | No recomendada para menores de 12 años\n\nRelease year: 2026\n\nOri
- ginal language: PL\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/
- renoir-plaza-espana/fatherland/1099367/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hechizo: Bienvenidos a Hexe
-DTSTART;TZID=Europe/Madrid:20261209T160000
-DTEND;TZID=Europe/Madrid:20261209T173000
-UID:8b8aa1e0e7be7f913846ecac8a54e7564545858687305df9af91b2c4f3820d77
-CATEGORIES:cinema
-DESCRIPTION:Billie\, una adolescente impulsiva y poco convencional\, desat
- a accidentalmente unos poderes mágicos secretos y sale disparada de los s
- uburbios hacia un reino mágico llamado Hexe\, donde la reciben Ms. Quill 
- y Elias Quire. A medida que se desarrolla el viaje de Billie\, descubre mi
- sterios familiares que podrían cambiar para siempre el mundo mágico de l
- as brujas.\n\nOriginal title: Hexed\n\nRelease year: 2026\n\nOriginal lang
- uage: EN\n\nAudio: Doblada ES\n\nhttps://cinesembajadores.es/pelicula/hech
- izo-bienvenidos-a-hexe-doblada-al-espanol/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El mal padre
-DTSTART;TZID=Europe/Madrid:20261209T160000
-DTEND;TZID=Europe/Madrid:20261209T180000
-UID:925e4a4722281675306baba8a0f7d9feda006e66a187f92a76fdbe2492e77831
-CATEGORIES:cinema
-DESCRIPTION:Santiago Balmes\, célebre escritor y académico\, reúne a su
- s tres hijos antes de Navidad para hacerles una petición: pasar unos día
- s juntos en la casa costera donde veraneaban en su niñez. Para los herman
- os\, distanciados de su padre desde que años atrás abandonase a su famil
- ia por otra mujer\, la invitación se convierte en una oportunidad para co
- nfrontar viejas heridas y tratar de entender quién es su padre. Especialm
- ente para Alberto\, el hijo menor\, a punto de convertirse en padre por pr
- imera vez.\n\nRelease year: 2026\n\nOriginal language: ES\n\nhttps://cines
- embajadores.es/pelicula/el-mal-padre/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ahora los suegros son ellos
-DTSTART;TZID=Europe/Madrid:20261209T160000
-DTEND;TZID=Europe/Madrid:20261209T174500
-UID:78e87725c3f740b97f9db853e0552a3df442830bbbc65147b934c02e1c0cdfa6
-CATEGORIES:cinema
-DESCRIPTION:Veintiséis años después de que Jack Byrnes sentara a su fut
- uro yerno en un polígrafo en 'Los padres de ella'\, le toca pasar el exam
- en a la siguiente generación. 'Ahora los suegros son ellos' es la cuarta 
- entrega de la saga y llega dieciséis años después de 'Ahora los padres 
- son ellos'\, con casi toda la familia de vuelta.\n\nHenry\, el hijo de Gre
- g y Pam\, ya es un adulto y quiere pedirle matrimonio a su novia\, Olivia 
- Jones\, una coach de vida que antes fue negociadora de rehenes del FBI. Gr
- eg\, que en el doblaje español sigue apellidándose Follen\, está conven
- cido de que no pegan ni con cola. Y ahora le toca a él estar en el lado d
- e los suegros.\n\nPor supuesto\, Jack no piensa quedarse al margen. El exa
- gente de la CIA vuelve a sacar el detector de mentiras\, esta vez para Oli
- via\, y la familia entera se pone a prueba para decidir si la chica entra 
- o no en el famoso círculo de confianza.\n\nRobert De Niro y Ben Stiller v
- uelven como Jack y Greg\, junto a Teri Polo\, Blythe Danner y Owen Wilson
- \, de nuevo como Kevin\, el ex de Pam. Ariana Grande es Olivia\, y Skyler 
- Gisondo y Beanie Feldstein interpretan a los mellizos Henry y Samantha\, q
- ue en la tercera película eran niños y tenían otros actores. Completa e
- l reparto Eduardo Franco. Dirige John Hamburg\, que coescribió las tres a
- nteriores\, a partir de una historia suya con Ilana Glazer y Austen Earl.
- \n\nSe rodó en Nueva York entre agosto y noviembre de 2025 y tuvo su prem
- iere en el Beacon Theatre de la ciudad el 11 de noviembre de 2026. Univers
- al la estrena en Estados Unidos por Acción de Gracias y Paramount la dist
- ribuye en el resto del mundo\; a los cines españoles llega el 27 de novie
- mbre de 2026.\n\nOriginal title: Focker In-Law\n\nRelease year: 2026\n\nOr
- iginal language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas
- /focker-in-law/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rose
-DTSTART;TZID=Europe/Madrid:20261209T160000
-DTEND;TZID=Europe/Madrid:20261209T173300
-UID:6f1e64938bc7594059f1a655ad6b6328ce47cf9636ff9ddfd1a92b3af8364e25
-CATEGORIES:cinema
-DESCRIPTION:A principios del siglo XVII\, un misterioso soldado llega a un
-  aislado pueblo protestante de Alemania afirmando ser el heredero de una g
- ranja abandonada. Aunque demuestra ser un buen hombre y se integra en la c
- omunidad\, las sospechas de los aldeanos sobre su identidad aumentan y obl
- igan a un ajuste de cuentas. | Dirección: Markus Schleinzer | Duración 9
- 3 minutos | Drama | Año 2026 | Doblada al español | Sala 2 | Entradas: h
- ttps://www.giglon.com/todos?idEvent=rose-2026-doblada-al-espanol20261127\n
- \nRelease year: 2026\n\nOriginal language: DE\n\nAudio: Doblada ES\n\nhttp
- s://artisticmetropol.es/sesion/sala-2-rose-2026-doblada-al-espanol-5/
-LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exposición de tapices 'Debajo de todo'\, de Raquel Lobo
-DTSTART;TZID=Europe/Madrid:20261209T160000
-UID:d661fbb566a9732894b8099293367e31619dade57bdeec14888e57d5abc02587
-CATEGORIES:exhibition
-DESCRIPTION:Con su serie de tapices de gran formato\, Raquel Lobo (Llanes
- \, 1992) construye un relato visual y simbólico que entrelaza la tradici
- ón oral asturgalaica con la experiencia personal: un descenso a las profu
- ndidades de los mouros\, criaturas míticas que\, en el universo de la art
- ista\, ofrecen oro a cambio de carne humana. Esta interpretación de la le
- yenda nació en el marco de Sui Generis en 2022 y sigue creciendo desde en
- tonces. Ahora\, este cuento en continua transformación regresa a su punto
-  de partida. Raquel Lobo es una artista visual afincada en Madrid. Graduad
- a en Bellas Artes por la Universidad Complutense\, ha presentado su trabaj
- o en diversas exposiciones individuales y colectivas\, con especial presen
- cia en Madrid y Asturias\, donde ha sido reconocida recientemente con el P
- remio Joven de Artes Plásticas. En su obra\, marcada por la precisión y
-  la minuciosidad\, el color articula formas contenidas y composiciones equ
- ilibradas. Sus imágenes se sitúan en un tiempo ambiguo\, entre pasado y 
- futuro. Su formación en diseño y animación\, junto con su actual estudi
- o de la iconografía bizantina\, alimenta una práctica centrada en la con
- strucción simbólica y secuencial de la imagen. Organiza: Asociación Cul
- tural Besarilia.\n\nhttps://www.mataderomadrid.org/programacion/exposicion
- -de-tapices-debajo-de-todo-de-raquel-lobo
-LOCATION:Matadero Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hermanas
-DTSTART;TZID=Europe/Madrid:20261209T160000
-UID:14205f84647c76e94a9ea93dc2f9ad88ed373c333162dfc8dbb850d95eb41af5
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 100 minutos | No reco
- mendada para menores de 16 años y distintivo especialmente recomendada pa
- ra el fomento de la igualdad de género\n\nAudio: VOSE\n\nhttps://www.pill
- alas.com/pase/madrid/renoir-plaza-espana/hermanas/1099368/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Naza
-DTSTART;TZID=Europe/Madrid:20261209T161500
-UID:25de4a218bac7947171e12601710ed56cc8c01eaaaa9b2c706d43a9c762a8aa2
-CATEGORIES:cinema
-DESCRIPTION:Versión Original subtitulada a Castellano | Duración 77 minu
- tos | No recomendada para menores de 16 años\n\nRelease year: 2026\n\nOri
- ginal language: EN\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/
- renoir-plaza-espana/naza/1099444/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=Europe/Madrid:20261209T163000
-DTEND;TZID=Europe/Madrid:20261209T183200
-UID:348a9c4d065155c4b7337780a558ba7cfb557c2e34fcef9a0c95c26ef12ee475
-CATEGORIES:cinema
-DESCRIPTION:Una noche de 2016 en un club de Brooklyn y\, diez años despu
- és\, la misma vida de fiesta. Así arranca 'Club Kid'\, el primer largome
- traje como director de Jordan Firstman\, el cómico que se hizo popular co
- n sus imitaciones virales en Instagram durante la pandemia. Firstman escri
- be el guion\, dirige y se reserva el papel protagonista en una comedia dra
- mática sobre la paternidad metida de lleno en la noche gay de Nueva York.
- \n\nPeter organiza fiestas junto a su socia Sophie (Cara Delevingne) y viv
- e como si las mañanas no existieran. Todo cambia el día que Edison (Kirb
- y Howell-Baptiste) aparece desde Londres con Arlo\, un niño de diez años
-  que resulta ser su hijo. La madre del pequeño ha muerto y Peter\, que ni
-  siquiera sabía que existía\, tiene que hacerse cargo de él.\n\nDesde e
- se momento\, Peter tiene que repartirse entre las fiestas\, las drogas y l
- os amigos de siempre y una rutina nueva de horarios infantiles y visitas d
- e Oscar\, el trabajador social al que da vida el mexicano Diego Calva ('Ba
- bylon'). El peso de la historia lo lleva la relación entre padre e hijo\,
-  con el debutante Reggie Absolom como Arlo.\n\nLa película se estrenó en
-  la sección Un Certain Regard del Festival de Cannes en mayo de 2026 y de
- sató una puja que ganó A24\, con unos 17 millones de dólares por los de
- rechos mundiales. Después se llevó el Gran Premio y el Premio del Públi
- co en Deauville. La crítica la ha recibido muy bien y destaca sobre todo 
- la química entre Firstman y Absolom\, aunque a algunos medios el tramo fi
- nal les pareció previsible.\n\nRodada en 35 mm por Adam Newport-Berra\, t
- iene música de Cristobal Tapia de Veer\, el compositor de 'The White Lotu
- s'\, y a Colleen Camp en el reparto. Llega a los cines españoles el 4 de 
- diciembre de la mano de BTeam Pictures.\n\nRelease year: 2026\n\nOriginal 
- language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/club-k
- id/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El Mal Padre
-DTSTART;TZID=Europe/Madrid:20261209T163000
-DTEND;TZID=Europe/Madrid:20261209T183000
-UID:1d9703d32c574e50095b433ef392bb85d30017bb833441daab7cc7a8eefee821
-CATEGORIES:cinema
-DESCRIPTION:Santiago Balmes\, célebre escritor y académico\, reúne a su
- s tres hijos antes de Navidad para hacerles una petición: pasar unos día
- s juntos en la casa costera donde veraneaban en su niñez. Para los herman
- os\, distanciados de su padre desde que años atrás abandonase a su famil
- ia por otra mujer\, la invitación se convierte en una oportunidad para co
- nfrontar viejas heridas y tratar de entender quién es su padre. Especialm
- ente para Alberto\, el hijo menor\, a punto de convertirse en padre por pr
- imera vez. | Dirección: Roberto Bueso | Duración 120 minutos | Drama\, C
- ine español | Año 2026 | Sala 1 | Entradas: https://www.giglon.com/todos
- ?idEvent=el-mal-padre-2026\n\nRelease year: 2026\n\nOriginal language: ES
- \n\nhttps://artisticmetropol.es/sesion/sala-1-el-mal-padre-2026-4/
-LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ruega por nosotras
-DTSTART;TZID=Europe/Madrid:20261209T164500
-DTEND;TZID=Europe/Madrid:20261209T190300
-UID:737e545a9b815c582ff01203144ca2ede786159d4984ad556a054c2f4eaf9f3b
-CATEGORIES:cinema
-DESCRIPTION:España · Drama · 138 min. Dirección: Daniel Monzón. Repar
- to: Xávi Saez\, Bea Segura\, Nathan Radley Ramos.\n\nRelease year: 2026\n
- \nOriginal language: ES\n\nAudio: Doblada ES\n\nhttps://www.ecartelera.com
- /peliculas/ruega-por-nosotras/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Scrooge y los fantasmas de la Navidad
-DTSTART;TZID=Europe/Madrid:20261209T170000
-DTEND;TZID=Europe/Madrid:20261209T185600
-UID:2b23f1ef32f782775730ce558f16c59a8a6adb0a3082e8b9babd1a6e22799eb5
-CATEGORIES:cinema
-DESCRIPTION:Charles Dickens publicó 'Cuento de Navidad' en 1843 y desde e
- ntonces el relato ha pasado por el cine en casi todas las formas imaginabl
- es\, del musical a los teleñecos. Ti West\, el director de 'X' y 'MaXXXin
- e'\, lo lleva ahora al terreno del gótico y la comedia negra con Johnny D
- epp metido a Ebenezer Scrooge. El reclamo de Paramount no disimula las int
- enciones: el nombre que conoces\, la historia que no.\n\nScrooge es un hom
- bre de negocios del Londres victoriano al que le sobran el dinero y las ga
- nas de discutir. No soporta la Navidad\, paga lo justo a su empleado Bob C
- ratchit y ha ido apartando a todo el que se le acercaba\, incluido su sobr
- ino Fred\, el único que sigue intentándolo. La víspera de Navidad recib
- e una visita que no esperaba: el fantasma de Jacob Marley\, su antiguo soc
- io\, cargado de cadenas y con una advertencia.\n\nLo que viene después lo
-  sabe medio mundo: tres espíritus\, tres recorridos por el pasado\, el pr
- esente y lo que está por venir. La diferencia está en el tono. 'Scrooge 
- y los fantasmas de la Navidad' se mueve en el terreno de la fantasía oscu
- ra\, con imágenes que vienen del cine de terror y un humor bastante negro
- \, y ensancha el cuento original por donde Dickens pasó de largo. El Scro
- oge joven que interpreta Arthur Conti y la Belle de Ellie Bamber tienen ba
- stante que ver en eso.\n\nEl rodaje arrancó en enero de 2026 en Londres y
-  se trasladó también al astillero histórico de Chatham\, en Kent\, oche
- nta acres de calles y muelles que llevan décadas haciendo de época en ci
- ne y televisión. Firma la fotografía Checco Varese y produce Emma Watts.
-  Ian McKellen\, que es Marley\, contó que su trabajo en la película le o
- cupó seis días.\n\nCompletan el reparto Rupert Grint como Cratchit\, And
- rea Riseborough como el espíritu de las navidades pasadas\, Tramell Tillm
- an\, el jefe de 'Separación'\, como el de las presentes\, Sam Claflin y D
- aisy Ridley. La película se presentó en Nueva York el 1 de noviembre y l
- lega a los cines españoles el 13 de noviembre\, un día después que a lo
- s mexicanos. Antes\, Depp ya se había dejado ver disfrazado de Scrooge po
- r el Comic-Con de San Diego.\n\nOriginal title: Ebenezer\n\nRelease year: 
- 2026\n\nOriginal language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com
- /peliculas/scrooge-y-los-fantasmas-de-la-navidad/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Forqué. El oficio de hacer cine
-DTSTART;TZID=Europe/Madrid:20261209T170000
-DTEND;TZID=Europe/Madrid:20261209T184300
-UID:a995ae9d1fb319202b65c27a8cfa6b9ac1c5b3878c59ffa4f2f495abf807ab99
-CATEGORIES:cinema
-DESCRIPTION:Los premios que llevan su nombre son símbolo de prestigio en 
- el cine español\, pero José Ma-ría Forqué sigue siendo una figura poco
-  reconocida. Este documental recupera su legado a través de su propia voz
-  y la de quienes trabajaron con él. Un recorrido por el cine popular es-p
- añol —desde los éxitos de los años 50 y el Oso de Plata en Berlín ha
- sta su consolidación en la comedia y la televisión— y el retrato ínti
- mo de un cineasta que solía decir que era conocido solo como ‘el padre 
- de Verónica Forqué’. | Dirección: Gaizka Urresti\, Rafael Maluenda | 
- España\, 2025 | Duración 103 minutos | Versión VE | Estreno\n\nRelease 
- year: 2026\n\nOriginal language: ES\n\nhttps://www.circulobellasartes.com/
- ciclos-cine/peliculas/forque-el-oficio-de-hacer-cine/
-LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
- \, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La bola negra
-DTSTART;TZID=Europe/Madrid:20261209T170500
-DTEND;TZID=Europe/Madrid:20261209T194000
-UID:2767f64455e6c4f0884051aa15b119d0b434387825c1807cdcf8b9214fb77cd0
-CATEGORIES:cinema
-DESCRIPTION:'La bola negra' es un drama español dirigido por Javier Ambro
- ssi y Javier Calvo. Está ligeramente basado en una obra homónima inacaba
- da del poeta Federico García Lorca y cuenta con guion de Los Javis y Albe
- rto Conejero. La película se estrena el 25 de septiembre de 2026 en Espa
- ña tras un exitoso recorrido por festivales internacionales\, que lleva a
-  los Javis a conseguir el premio a la mejor dirección en el Festival de C
- annes.\n\nLa película narra de manera entrelazada tres historias protagon
- izadas por tres hombres gays en tres épocas históricas distintas: 1932\,
-  1937 y 2017. En 1932\, el joven Carlos no consigue ingresar en el casino 
- que frecuenta su padre por su supuesta homosexualidad. En 1937\, en plena 
- Guerra Civil española\, Sebastián es el encargado de vigilar a un prisio
- nero de guerra\, Rafael Rodríguez Rapún. Y en 2017\, Alberto recibe la n
- otica de la muerte de su abuelo\, con quien no mantenía relación\, que l
- e deja una inesperada herencia.\n\nAunque la película incluye a personaje
- s reales como Rafael Rodríguez Rapún y al propio García Lorca\, se trat
- a de una historia\, en su mayor parte\, ficcionada\, y no guarda similitud
- es completas con la realidad.\n\n'La bola negra' está protagonizada por G
- uitarricadelafuente en su debut actoral\, Miguel Bernardeau\, Carlos Gonz
- ález y Milo Quifes en los papeles principales. Completan el elenco Lola D
- ueñas\, Penélope Cruz y Glenn Close\, que realiza buena parte de su pape
- l en español. Guitarricadelafuente también compone e interpreta "La Niev
- e"\, tema original de la película. El filme se rueda en diversas localiza
- ciones de Burgos\, Cantabria y Granada\, además de en Grecia.\n\nRelease 
- year: 2026\n\nOriginal language: ES\n\nAudio: Doblada ES\n\nhttps://www.ec
- artelera.com/peliculas/bola-negra/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Los Juegos del Hambre: Amanecer en la cosecha
-DTSTART;TZID=Europe/Madrid:20261209T171000
-DTEND;TZID=Europe/Madrid:20261209T194800
-UID:53bbef634ce60cc533c18dc8107fe16dedbfc69539a6a13911a02b70981d955f
-CATEGORIES:cinema
-DESCRIPTION:En la mañana de los 50º Juegos del Hambre\, el Capitolio dec
- ide doblar el número de tributos en honor al Segundo Vasallaje de los Vei
- nticinco en Panem. El protagonista de esta historia será un joven Haymitc
- h de 16 años del Distrito 12\, quien\, una vez se consolide como el ganad
- or de sus primeros juegos\, se convertirá en el mentor de Katniss y Peeta
- .\n\nLa historia se desarrolla 24 años antes de los acontecimientos de 'L
- os juegos del hambre'. Francis Lawrence vuelve a tomar los mandos para dir
- igir 'Los juegos del hambre: amanecer en la cosecha' después de haber dir
- igido todas las películas de la saga (menos la primera)\, escrito por Bil
- ly Ray basándose en la trilogía de Los Juegos del Hambre de la escritora
-  Suzanne Collins.\n\nEl elenco de 'Los Juegos del Hambre: Amanecer en la c
- osecha' lo encabezan Joseph Zada como Haymitch y Whitney Peak como Lenore 
- Dove Baird. Ambos estarán acompañados de un reparto estelar formado\, en
- tre otros\, por Elle Fanning (Effie)\, Ralph Fiennes (Presidente Snow) o K
- ieran Culkin (Caesar Flickerman). La fecha de estreno fijada para la pelí
- cula es el 20 de noviembre de 2026.\n\nOriginal title: The Hunger Games: S
- unrise on the Reaping\n\nRelease year: 2026\n\nOriginal language: EN\n\nAu
- dio: VOSE\n\nhttps://www.ecartelera.com/peliculas/los-juegos-del-hambre-am
- anecer-en-la-cosecha/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Primavera
-DTSTART;TZID=Europe/Madrid:20261209T172500
-DTEND;TZID=Europe/Madrid:20261209T191500
-UID:edb699b2af1dd075314dd9582d90625e4b2f037d2f32501729a9c64a5f283617
-CATEGORIES:cinema
-DESCRIPTION:Venecia\, siglo XVIII. Cecilia es una virtuosa del violín de
-  20 años que permanece confinada en el orfanato Pietà. Su única esca
- patoria parece ser el matrimonio. Sin embargo\, su vida cambia cuando Anto
- nio Vivaldi\, un compositor brillante y ambicioso\, llega como nuevo profe
- sor de violín. Bajo su tutela y a través de su música\, Cecilia encu
- entra la fuerza para desafiar el destino que antes parecía inevitable.\n
- \nRelease year: 2025\n\nOriginal language: IT\n\nAudio: VOSE\n\nhttps://ci
- nesembajadores.es/pelicula/primavera-vose/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El hombre robado
-DTSTART;TZID=Europe/Madrid:20261209T173000
-UID:7a5865fad25f7d85a92ff09177e6d985608dd16838ee825481747bf916b9efb3
-CATEGORIES:cinema
-DESCRIPTION:Fecha y Hora: Miércoles 9 de diciembre a las 17:30h (Sala 1. 
- EL PRESENTE EN ESCENA. CINE ARGENTINO DEL SIGLO XXI) *Aunque las entradas 
- aparezcan como agotadas en web\, pueden adquirirse en taquilla entradas pa
- ra las sesiones del día (de 17h a 20h)\n\nRelease year: 2007\n\nOriginal 
- language: ES\n\nhttps://entradasfilmoteca.sacatuentrada.es/es/productos/de
- scripcion/el-hombre-robado-09-dic
-LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
- id
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ruega Por Nosotras
-DTSTART;TZID=Europe/Madrid:20261209T173500
-UID:0d98974aaf7973a1a96d55036b848e87030eeefdf1d383da9bf1b21f53b6c73f
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 136 minutos | No reco
- mendada para menores de 16 años y distintivo especialmente recomendada pa
- ra el fomento de la igualdad de género\n\nRelease year: 2026\n\nOriginal 
- language: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir
- -plaza-espana/ruega-por-nosotras/1099369/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Desposados
-DTSTART;TZID=Europe/Madrid:20261209T174500
-UID:1fc57c8d07ce1a4a6f492c70c4bdd3aa2619010945b37782d966eba02348459a
-CATEGORIES:cinema
-DESCRIPTION:Tras 'Toc Toc' y 'Sevillanas de Brooklyn'\, Vicente Villanueva
-  vuelve a la comedia coral con 'Desposados'\, versión española de 'Per t
- utta la vita'. La original\, de 2021\, la dirigió Paolo Costella y la coe
- scribió Paolo Genovese\, autor de 'Perfetti sconosciuti'\, la comedia que
-  en España rehízo Álex de la Iglesia como 'Perfectos desconocidos'.\n\n
- Tres parejas se casaron hace años en la misma parroquia. Un día la Igles
- ia descubre que el cura que ofició sus bodas era un impostor\, así que t
- odos esos enlaces quedan anulados. Para arreglarlo\, les propone una cerem
- onia conjunta en la que volver a darse el sí quiero. La pregunta es si qu
- ieren casarse otra vez con la misma persona.\n\nVíctor y Sara están en p
- leno divorcio: él atraviesa la crisis de los 50 y sale con una chica much
- o más joven\, y ella sigue enamorada de él. Otro de los maridos se ha ac
- omodado tanto a la rutina que no ve que es justo eso lo que está rompiend
- o su pareja. Y la tercera mujer\, que al principio se toma la noticia a br
- oma\, acaba aprovechando su soltería repentina para irse a Ibiza con sus 
- amigas.\n\nPablo Chiapella\, el Amador de 'La que se avecina'\, y Patricia
-  Conde\, que ya coincidieron en 'Machos alfa'\, dan vida a Víctor y Sara.
-  Las otras dos parejas las forman Silvia Alonso\, Adrián Lastra\, Cristin
- a Castaño y Salva Reina\, que ganó el Goya al mejor actor de reparto por
-  'El 47'. La produce AF Films\, de Frank Ariza\, junto a Emedia Canary\, y
-  el rodaje arrancó en Canarias en marzo de 2026.\n\nSony la estrena en ci
- nes el 4 de diciembre de 2026 y después llegará a Prime Video\, que part
- icipa en la producción junto a RTVE. La primera crítica\, publicada día
- s antes del estreno\, fue muy dura con la química de las parejas y con el
-  humor.\n\nRelease year: 2026\n\nOriginal language: ES\n\nAudio: Doblada E
- S\n\nhttps://www.ecartelera.com/peliculas/desposados/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Invitación
-DTSTART;TZID=Europe/Madrid:20261209T175000
-UID:64e3199353ea46f9574d2622f4506ab368908273eb5cc4a01bb245f0c4f54c32
-CATEGORIES:cinema
-DESCRIPTION:Versión Original subtitulada a Castellano | Duración 106 min
- utos | No recomendada para menores de 16 años\n\nOriginal title: The Invi
- te\n\nRelease year: 2026\n\nOriginal language: EN\n\nAudio: VOSE\n\nhttps:
- //www.pillalas.com/pase/madrid/renoir-plaza-espana/la-invitacion/1099575/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Víctor Monge Serranito: Por Amor
-DTSTART;TZID=Europe/Madrid:20261209T180000
-DTEND;TZID=Europe/Madrid:20261209T180000
-UID:599c9f5a5f3c8a45b720c8f1c202f1d0aa317e1ec59138d747e04dd961b8b198
-CATEGORIES:music
-DESCRIPTION:Agrupación Ateneos al Flamenco. Intervienen: Blanca del Rey 
- Óscar Herrero\, José Manuel Gamboa\, José Antonio Rodríguez\, Amalia R
- amírez\, Mariko Ogura. Presenta: Juan Luis Cano. Ameniza José Luis Mont
- ón – guitarra. Cátedra Mayor. 18.00.\n\nhttps://ateneodemadrid.com/eve
- nto/victor-monge-serranito-por-amor/
-LOCATION:Ateneo de Madrid - C. del Prado\, 21\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:documental y debate: «Forever Peace Now»
-DTSTART;TZID=Europe/Madrid:20261209T180000
-DTEND;TZID=Europe/Madrid:20261209T203000
-UID:c43637dddbc9b0fd05fc13f53c5cfdcce8d33233c488bf54badd1e82170fbf67
-CATEGORIES:other
-DESCRIPTION:Vahid Razavi es un documentalista\, autor y defensor de los de
- rechos humanos de origen iraní-estadounidense. Pasó tres décadas en la 
- industria tecnológica antes de orientar su labor hacia la rendición de c
- uentas. Durante dieciséis años\, ha estado desarrollando «Forever Peace
-  Now»\, un largometraje documental y un archivo en constante crecimiento
- \, compuesto por entrevistas a líderes de Silicon Valley\, defensores de 
- los derechos humanos y familias afectadas por la guerra y los daños causa
- dos por corporaciones. «Forever Peace Now» se basa en la creencia de que
-  la paz no es solo una esperanza para la vida después de la muerte\, sino
-  una necesidad en el presente. El documental expone la complicidad de las 
- grandes empresas tecnológicas de Silicon Valley con la industria armament
- ista y de ciberseguridad. Gira en torno a una tesis central: la tecnologí
- a diseñada para conectarnos se está utilizando como arma para lucrar con
-  la guerra. A través de una mirada en primera persona de su director\, el
-  documental detalla cómo el llamado “capitalismo de vigilancia” alime
- nta los conflictos globales.\n\nhttps://ateneomaliciosa.net/event/document
- al-forever-peace-now/
-LOCATION:Ateneo La Maliciosa - Calle de las Peñuelas\, 12\, 28005 Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wild Horse Nine
-DTSTART;TZID=Europe/Madrid:20261209T180000
-DTEND;TZID=Europe/Madrid:20261209T195800
-UID:551da9a521b9f4a1b849614ff498ac73252afac4a71bdbcc60e25aab76d15bcf
-CATEGORIES:cinema
-DESCRIPTION:Poco antes del golpe de Estado chileno de 1973\, los agentes d
- e la CIA Chris (John Malkovich) y Lee (Sam Rockwell) son enviados desde Sa
- ntiago a la Isla de Pascua por su jefe de oficina\, MJ (Steve Buscemi). En
- tre las emblemáticas estatuas de la isla\, y mientras los veteranos compa
- ñeros se enfrentan a sus oscuros pasados y a las conspiraciones del prese
- nte\, el nuevo vínculo de Chris con dos estudiantes rebeldes (Mariana di 
- Girolamo y Ailín Salas) amenaza con dar un giro inesperado al viaje de to
- dos a este remoto paraíso.\n\nRelease year: 2026\n\nOriginal language: EN
- \n\nAudio: VOSE\n\nhttps://cinesembajadores.es/pelicula/wild-horse-nine-vo
- se/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Víctor Monge "Serranito". Por amor
-DTSTART;TZID=Europe/Madrid:20261209T180000
-DTEND;TZID=Europe/Madrid:20261209T180000
-UID:a1ecc89a30f133e2267938a2e20dd66cd15b5262bab8c12c18ec02e2e890e219
-CATEGORIES:music
-DESCRIPTION:Agrupación Ateneos al Flamenco. Intervienen: Blanca del Rey 
- Óscar Herrero\, José Manuel Gamboa\, José Antonio Rodríguez\, Amalia R
- amírez\, Mariko Ogura. Presenta: Juan Luis Cano. Ameniza José Luis Mont
- ón – guitarra. Cátedra Mayor. 18.00.\n\nhttps://ateneodemadrid.com/eve
- nto/victor-monge-serranito-por-amor/
-LOCATION:Ateneo de Madrid - C. del Prado\, 21\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hermanas
-DTSTART;TZID=Europe/Madrid:20261209T180000
-UID:ea7fb8381da58c98bf37cdd7331d4172161aed8bae8d58a700580e3137428b92
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 100 minutos | No reco
- mendada para menores de 16 años y distintivo especialmente recomendada pa
- ra el fomento de la igualdad de género\n\nAudio: VOSE\n\nhttps://www.pill
- alas.com/pase/madrid/renoir-plaza-espana/hermanas/1099370/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El Mal Padre
-DTSTART;TZID=Europe/Madrid:20261209T180500
-UID:345c5e9fcbfb2f5f1958cb1a359d2539aec56ca85c2c72a18712e458ff288369
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 120 minutos | No reco
- mendada para menores de 16 años\n\nRelease year: 2026\n\nOriginal languag
- e: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir-plaza-
- espana/el-mal-padre/1099445/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hechizo: Bienvenidos a Hexe
-DTSTART;TZID=Europe/Madrid:20261209T180500
-DTEND;TZID=Europe/Madrid:20261209T194800
-UID:e03c450c12ab91d454d57f495a7ca0c79098f693d45e36e34034325d38f08980
-CATEGORIES:cinema
-DESCRIPTION:Hadas madrinas\, magos como Merlín y una larga lista de bruja
- s malvadas: en más de sesenta películas\, Walt Disney Animation casi nun
- ca había puesto a una bruja en el papel de heroína. 'Hechizo: Bienvenido
- s a Hexe'\, el largometraje número 65 del estudio\, cambia eso con una ad
- olescente que descubre que la magia le corre por las venas.\n\nBillie Doe 
- tiene 16 años\, mucho carácter y la mala costumbre de meterse en líos\,
-  hasta el punto de que acaban expulsándola del instituto. Su madre\, Alic
- e\, lleva toda la vida intentando que su hija sea una chica normal y la pr
- otege con una pulsera que mantiene dormidos unos poderes que Billie ni siq
- uiera sabe que tiene. Hasta que la pulsera se rompe.\n\nLo que sigue es un
-  viaje desde las afueras hasta Hexe\, el mundo de las brujas\, gobernado p
- or la reina Celeste. Allí Billie conoce a criaturas como Beef Roger Crumm
- chuk\, un gato de tres ojos que vive en una caravana\, o Nigel\, un nictib
- io asustadizo que lo sabe todo\, y empieza a sentir que quizá ese es su s
- itio. Alice tendrá que acompañarla\, y con ella salen a la luz secretos 
- de familia.\n\nDirigen Fawn Veerasunthorn\, que codirigió 'Wish: El poder
-  de los deseos'\, y Jason Hand\, uno de los directores de 'Vaiana 2'\, con
-  Josie Trinidad como codirectora. El guion es de Jared Bush y Dana Ledoux 
- Miller. En la versión original\, Hailee Steinfeld pone voz a Billie y Ras
- hida Jones a Alice\, con Jodie Foster\, Walton Goggins\, Henry Winkler\, D
- an Stevens\, Tracey Ullman y Stephen Fry. Aunque está hecha por ordenador
- \, el prólogo se animó a mano\, y el estilo apuesta por un aire más car
- icaturesco de lo habitual en el estudio.\n\nLa música es de Kris Bowers\,
-  y Steinfeld grabó para la banda sonora una versión de 'Magic'\, de The 
- Cars. Tuvo su premiere mundial en el teatro El Capitan de Los Ángeles el 
- 12 de noviembre de 2026 y llega a los cines españoles el 27 de noviembre.
- \n\nOriginal title: Hexed\n\nRelease year: 2026\n\nOriginal language: EN\n
- \nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/hechizo-bienvenidos-
- a-hexe/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T181500
-DTEND;TZID=Europe/Madrid:20261209T193700
-UID:cb2a98550216e88d1d513e44d8681674bd091ce9f7a710ba117d682ed179f38e
-CATEGORIES:cinema
-DESCRIPTION:La relación entre el escritor ganador del Premio Nobel Thomas
-  Mann y su hija Erika\, actriz\, escritora y piloto de carreras. En el apo
- geo de la Guerra Fría\, y tras regresar a casa tras dieciséis años de e
- xilio en Estados Unidos\, Mann y su hija emprenden un desafiante y emotivo
-  viaje por carretera atravesando una patria tan dividida como su propia fa
- milia.\n\nRelease year: 2026\n\nOriginal language: PL\n\nAudio: VOSE\n\nht
- tps://cinesembajadores.es/pelicula/fatherland-vose/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ahora los suegros son ellos
-DTSTART;TZID=Europe/Madrid:20261209T181500
-DTEND;TZID=Europe/Madrid:20261209T200000
-UID:5a5747aaf0461283d7aae072e765d2f48b0a1f950ac4910c34f784a5aeb23032
-CATEGORIES:cinema
-DESCRIPTION:Veintiséis años después de que Jack Byrnes sentara a su fut
- uro yerno en un polígrafo en 'Los padres de ella'\, le toca pasar el exam
- en a la siguiente generación. 'Ahora los suegros son ellos' es la cuarta 
- entrega de la saga y llega dieciséis años después de 'Ahora los padres 
- son ellos'\, con casi toda la familia de vuelta.\n\nHenry\, el hijo de Gre
- g y Pam\, ya es un adulto y quiere pedirle matrimonio a su novia\, Olivia 
- Jones\, una coach de vida que antes fue negociadora de rehenes del FBI. Gr
- eg\, que en el doblaje español sigue apellidándose Follen\, está conven
- cido de que no pegan ni con cola. Y ahora le toca a él estar en el lado d
- e los suegros.\n\nPor supuesto\, Jack no piensa quedarse al margen. El exa
- gente de la CIA vuelve a sacar el detector de mentiras\, esta vez para Oli
- via\, y la familia entera se pone a prueba para decidir si la chica entra 
- o no en el famoso círculo de confianza.\n\nRobert De Niro y Ben Stiller v
- uelven como Jack y Greg\, junto a Teri Polo\, Blythe Danner y Owen Wilson
- \, de nuevo como Kevin\, el ex de Pam. Ariana Grande es Olivia\, y Skyler 
- Gisondo y Beanie Feldstein interpretan a los mellizos Henry y Samantha\, q
- ue en la tercera película eran niños y tenían otros actores. Completa e
- l reparto Eduardo Franco. Dirige John Hamburg\, que coescribió las tres a
- nteriores\, a partir de una historia suya con Ilana Glazer y Austen Earl.
- \n\nSe rodó en Nueva York entre agosto y noviembre de 2025 y tuvo su prem
- iere en el Beacon Theatre de la ciudad el 11 de noviembre de 2026. Univers
- al la estrena en Estados Unidos por Acción de Gracias y Paramount la dist
- ribuye en el resto del mundo\; a los cines españoles llega el 27 de novie
- mbre de 2026.\n\nOriginal title: Focker In-Law\n\nRelease year: 2026\n\nOr
- iginal language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas
- /focker-in-law/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T182500
-UID:601bdee8c2f56742650ef2251eb28ee0663b482453b27c1fba6f19925ed56ce7
-CATEGORIES:cinema
-DESCRIPTION:Versión Original subtitulada a Castellano | Duración 82 minu
- tos | No recomendada para menores de 12 años\n\nRelease year: 2026\n\nOri
- ginal language: PL\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/
- renoir-plaza-espana/fatherland/1099371/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Los Juegos del Hambre: Amanecer en la cosecha
-DTSTART;TZID=Europe/Madrid:20261209T183000
-DTEND;TZID=Europe/Madrid:20261209T210800
-UID:f290fc3248bb8c82a4602b08c0fc28de1802f59bddba9b135a6b4c3170367324
-CATEGORIES:cinema
-DESCRIPTION:En la mañana de los 50º Juegos del Hambre\, el Capitolio dec
- ide doblar el número de tributos en honor al Segundo Vasallaje de los Vei
- nticinco en Panem. El protagonista de esta historia será un joven Haymitc
- h de 16 años del Distrito 12\, quien\, una vez se consolide como el ganad
- or de sus primeros juegos\, se convertirá en el mentor de Katniss y Peeta
- .\n\nLa historia se desarrolla 24 años antes de los acontecimientos de 'L
- os juegos del hambre'. Francis Lawrence vuelve a tomar los mandos para dir
- igir 'Los juegos del hambre: amanecer en la cosecha' después de haber dir
- igido todas las películas de la saga (menos la primera)\, escrito por Bil
- ly Ray basándose en la trilogía de Los Juegos del Hambre de la escritora
-  Suzanne Collins.\n\nEl elenco de 'Los Juegos del Hambre: Amanecer en la c
- osecha' lo encabezan Joseph Zada como Haymitch y Whitney Peak como Lenore 
- Dove Baird. Ambos estarán acompañados de un reparto estelar formado\, en
- tre otros\, por Elle Fanning (Effie)\, Ralph Fiennes (Presidente Snow) o K
- ieran Culkin (Caesar Flickerman). La fecha de estreno fijada para la pelí
- cula es el 20 de noviembre de 2026.\n\nOriginal title: The Hunger Games: S
- unrise on the Reaping\n\nRelease year: 2026\n\nOriginal language: EN\n\nAu
- dio: VOSE\n\nhttps://www.ecartelera.com/peliculas/los-juegos-del-hambre-am
- anecer-en-la-cosecha/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Colores primarios
-DTSTART;TZID=Europe/Madrid:20261209T190000
-UID:910da9b6884c38b2e11b8a5be7719a00447dbc57c36fbcf02d41afc180ed338f
-CATEGORIES:cinema
-DESCRIPTION:Color y animación rotoscópica. Colores y trucos ópticos. Ma
- nifestaciones primitivas del color. Alteraciones cromáticas en búsqueda 
- de un punto de vista no humano. Si toda película a color es\, indefectibl
- emente\, un tratado sobre el color\, los experimentos artesanales desplega
- dos por las cuatro películas de esta sesión ubican esa búsqueda en prim
- er plano. No se trata aquí de admirar la corrección de color (etalonaje)
- \, sino más bien de proponer un color que corrija el mundo\, que lo alter
- e a su antojo. Como decía Brakhage: " ¿Cuántos arcoíris puede crear la
-  luz para el ojo no instruido? ".\n\nRelease year: 2020\n\nOriginal langua
- ge: ES\n\nhttps://www.cinetecamadrid.com/programacion/colores-primarios
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A cara o cruz
-DTSTART;TZID=Europe/Madrid:20261209T190000
-UID:b2ff90e70cb8ee3ec6ccc60ba865e304e6add2cb4d074b82d7ef8f06b54ac18d
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nOriginal title: Tails You Live
- \, Heads You're Dead\n\nRelease year: 1995\n\nOriginal language: EN\n\nhtt
- ps://www.cinetecamadrid.com/programacion/cara-o-cruz
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Spanish Room
-DTSTART;TZID=Europe/Madrid:20261209T190000
-UID:2454a1dfdb76c1e95406f056b55e900e959ba5258f02ba501b399e6d759696ab
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
- /programacion/spanish-room
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El amor solfeando
-DTSTART;TZID=Europe/Madrid:20261209T190000
-UID:00f008d4e4761f006aa86b5e54d823c7b37e98f9425adff179ba64257edc22d2
-CATEGORIES:cinema
-DESCRIPTION:Fecha y Hora: Miércoles 9 de diciembre a las 19:00h (Sala 2. 
- ¡AL HOLLYWOOD PARISINO! MULTIVERSIONES EN LA II REPÚBLICA) *Aunque las e
- ntradas aparezcan como agotadas en web\, pueden adquirirse en taquilla ent
- radas para las sesiones del día (de 17h a 20h)\n\nRelease year: 1930\n\nO
- riginal language: ES\n\nhttps://entradasfilmoteca.sacatuentrada.es/es/prod
- uctos/descripcion/el-amor-solfeando-09-nov
-LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
- id
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=Europe/Madrid:20261209T190000
-DTEND;TZID=Europe/Madrid:20261209T210200
-UID:3f0632621a93424b97e678b003b9e27acc94c8c94f23ea418fd8c512522a3a91
-CATEGORIES:cinema
-DESCRIPTION:Una noche de 2016 en un club de Brooklyn y\, diez años despu
- és\, la misma vida de fiesta. Así arranca 'Club Kid'\, el primer largome
- traje como director de Jordan Firstman\, el cómico que se hizo popular co
- n sus imitaciones virales en Instagram durante la pandemia. Firstman escri
- be el guion\, dirige y se reserva el papel protagonista en una comedia dra
- mática sobre la paternidad metida de lleno en la noche gay de Nueva York.
- \n\nPeter organiza fiestas junto a su socia Sophie (Cara Delevingne) y viv
- e como si las mañanas no existieran. Todo cambia el día que Edison (Kirb
- y Howell-Baptiste) aparece desde Londres con Arlo\, un niño de diez años
-  que resulta ser su hijo. La madre del pequeño ha muerto y Peter\, que ni
-  siquiera sabía que existía\, tiene que hacerse cargo de él.\n\nDesde e
- se momento\, Peter tiene que repartirse entre las fiestas\, las drogas y l
- os amigos de siempre y una rutina nueva de horarios infantiles y visitas d
- e Oscar\, el trabajador social al que da vida el mexicano Diego Calva ('Ba
- bylon'). El peso de la historia lo lleva la relación entre padre e hijo\,
-  con el debutante Reggie Absolom como Arlo.\n\nLa película se estrenó en
-  la sección Un Certain Regard del Festival de Cannes en mayo de 2026 y de
- sató una puja que ganó A24\, con unos 17 millones de dólares por los de
- rechos mundiales. Después se llevó el Gran Premio y el Premio del Públi
- co en Deauville. La crítica la ha recibido muy bien y destaca sobre todo 
- la química entre Firstman y Absolom\, aunque a algunos medios el tramo fi
- nal les pareció previsible.\n\nRodada en 35 mm por Adam Newport-Berra\, t
- iene música de Cristobal Tapia de Veer\, el compositor de 'The White Lotu
- s'\, y a Colleen Camp en el reparto. Llega a los cines españoles el 4 de 
- diciembre de la mano de BTeam Pictures.\n\nRelease year: 2026\n\nOriginal 
- language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/club-k
- id/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T191500
-DTEND;TZID=Europe/Madrid:20261209T204100
-UID:dc30e7b039d3336f8d7b3976ecfda865b91b8a8b0b46b1f5764f41b4cd0c9f98
-CATEGORIES:cinema
-DESCRIPTION:Dentro del Festival Eñe y en colaboración con el Instituto P
- olaco de Cultura de Madrid y el Festival Márgenes\, preestrenamos en Madr
- id (el estreno oficial será el 4 de diciembre) la última película de Pa
- weł Pawlikowski (Óscar en 2014\, dos veces Mejor Director en el Festival
-  de Cannes) quien nos acompañará en un coloquio tras la proyección. “
- En el verano de 1949\, en plena Guerra Fría\, el Premio Nobel Thomas Mann
-  y su hija Erika\, actriz\, escritora y piloto de rallies\, emprenden un v
- iaje emocional y desafiante en un Buick negro a través de una Alema-nia e
- n ruinas\, desde la Fráncfort dominada por Estados Unidos hasta la Weimar
-  controlada por la Unión Soviética. Tras dieciséis años de exilio en E
- stados Unidos\, Thomas Mann debe enfrentarse no solo a una patria dividida
- \, sino también a una profunda fractura dentro de su propia familia”. |
-  Dirección: Paweł Pawlikowski | Polonia / Italia\, 2026 | Duración 86 m
- inutos | Versión VOSE | Estreno | Precio reducido\n\nRelease year: 2026\n
- \nOriginal language: PL\n\nAudio: VOSE\n\nhttps://www.circulobellasartes.c
- om/ciclos-cine/peliculas/fatherland/
-LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
- \, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El director
-DTSTART;TZID=Europe/Madrid:20261209T192500
-DTEND;TZID=Europe/Madrid:20261209T212000
-UID:7d6fa8b7197375d51cb16ed16fc6efb162b0750ba0f364d835d303d80af1c1ae
-CATEGORIES:cinema
-DESCRIPTION:En 2015\, David Jiménez dejó la corresponsalía en Asia que 
- él mismo había abierto en 1998 para convertirse\, con solo 40 años\, en
-  director de El Mundo. Aguantó algo más de un año en el cargo\, y en 20
- 19 contó lo que vio en 'El director'\, un libro superventas sobre los pac
- tos entre la prensa\, el poder político y las grandes empresas. Dani de l
- a Orden\, que venía del éxito de 'Casa en llamas'\, lo adapta ahora en '
- El director'\, la que él mismo define como su primera película seria.\n
- \nLa historia sigue a un corresponsal que lleva más de dos décadas cubri
- endo guerras y que\, por sorpresa\, es nombrado director de uno de los pri
- ncipales diarios del país. Llega con la idea de hacer un periodismo rigur
- oso y de acelerar la transformación digital de un periódico en crisis\, 
- pero enseguida choca con los intereses ocultos de la empresa\, que protege
-  Cardenal\, el editor.\n\nEntre comidas en restaurantes de lujo\, presione
- s de ministros y banqueros y reuniones en despachos acristalados\, cada ex
- clusiva incómoda se convierte en un pulso. Mientras tanto\, el trabajo em
- pieza a pasar factura a su vida familiar. ¿Hasta dónde puede aguantar un
-  director que se niega a guardar historias en un cajón?\n\nDavid Verdague
- r\, ganador de dos Goya por 'Verano 1993' y 'Saben aquell'\, da vida a Jim
- énez\, y Alberto San Juan es Cardenal\, el directivo que le ofrece el pue
- sto. Les acompañan Fernando Colomo como un viejo maestro del oficio\, Nac
- ho Fresneda\, Anna Alarcón y Pau Durà\, con colaboraciones especiales de
-  Carmen Machi\, Emma Vilarasau\, Willy Toledo y Fernando Cayo. El guion es
-  de Alejandro Hernández y Michel Gaztambide\, y el rodaje se hizo en Cata
- luña\, con el propio Jiménez como asesor en el set.\n\n'El director' tuv
- o su estreno mundial en la sección oficial del Festival de Sevilla\, dond
- e Hernández y Gaztambide ganaron el premio al mejor guion\, y llega a los
-  cines el 20 de noviembre de 2026. Las primeras críticas han sido dispare
- s: destacan las interpretaciones de Verdaguer y San Juan y su retrato de l
- os entresijos del poder\, aunque a algunos les ha parecido fría y demasia
- do cargada de datos.\n\nRelease year: 2026\n\nOriginal language: ES\n\nAud
- io: Doblada ES\n\nhttps://www.ecartelera.com/peliculas/el-director/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Solo quería bailar
-DTSTART;TZID=Europe/Madrid:20261209T193000
-UID:0d499ec88ba781a1b70aa88f092c04a8f388b373354b618a4d3a78eaa86963b0
-CATEGORIES:theater
-DESCRIPTION:Disponible\n\nhttps://teatrodelbarrio.com/solo-queria-bailar/
-LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La bola negra
-DTSTART;TZID=Europe/Madrid:20261209T193500
-DTEND;TZID=Europe/Madrid:20261209T221400
-UID:a07fb1936684bb89182cade337918ee6e86c7d8a340026bf718543bdd2eda3ae
-CATEGORIES:cinema
-DESCRIPTION:Las vidas interconectadas de tres hombres en tres épocas dist
- intas. Tres existencias íntimamente ligadas por la sexualidad y el deseo
- \, el dolor y la herencia\; y una de las últimas obras\, inacabada\, de F
- ederico García Lorca.\n\nRelease year: 2026\n\nOriginal language: ES\n\nh
- ttps://cinesembajadores.es/pelicula/la-bola-negra/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T194000
-DTEND;TZID=Europe/Madrid:20261209T210200
-UID:bff650beaf204d3ffb91a9ec58127501bd2b8cd6dce400476980fbeaabd40d64
-CATEGORIES:cinema
-DESCRIPTION:En el verano de 1949\, Thomas Mann vuelve por primera vez a Al
- emania después de dieciséis años de exilio. El Nobel viaja con su hija 
- Erika\, actriz\, escritora y piloto de rallies\, y la pareja cruza un paí
- s en ruinas que ya empieza a partirse en dos. Con 'Fatherland'\, Pawel Paw
- likowski regresa ocho años después de 'Cold War' y cierra\, otra vez en 
- blanco y negro\, la trilogía sobre la Europa de posguerra que había abie
- rto con 'Ida'.\n\nTodo empieza con una llamada. Desde un apartamento en Ca
- nnes\, Klaus Mann le cuenta a su hermana lo harto que está de su escritur
- a y del arte de su tiempo\, y ella le propone sumarse al viaje. El primer 
- destino es Fráncfort\, en la zona estadounidense\, donde a Thomas le espe
- ra el Premio Goethe. Allí Erika hace de traductora y de jefa de gira\, e 
- intercepta las cartas anónimas que le llaman traidor a la patria.\n\nLa s
- orpresa llega en una rueda de prensa: habrá un segundo Premio Goethe\, en
-  la Weimar de la zona soviética\, y los periodistas le advierten de que e
- so puede costarle caro a su regreso a Estados Unidos. Él responde que Goe
- the y la literatura alemana son anteriores a la división del país. Entre
-  recepciones y discursos\, Erika se cruza con su exmarido\, el actor Gusta
- f Gründgens\, que hizo carrera bajo el nazismo\, y en el Este les espera 
- un programa de banquetes y homenajes preparado al detalle.\n\nSandra Hüll
- er es Erika y Hanns Zischler es Thomas Mann\, con August Diehl como Klaus
- \, Devid Striesow y un breve número musical de Joanna Kulig. El guion\, e
- scrito con Hendrik Handloegten\, se toma una licencia: el Mann real hizo a
- quel viaje con su mujer\, Katia\, y no con Erika. La fotografía es otra v
- ez de Lukasz Zal y el rodaje se hizo sobre todo en Polonia (Legnica\, Biel
- sko-Biała\, Wałbrzych)\, con algunas escenas en la propia Weimar. Edward
-  Berger figura entre los productores.\n\n'Fatherland' se estrenó en la co
- mpetición de Cannes en mayo de 2026 y dio a Pawlikowski su segundo premio
-  a la mejor dirección en el festival\, compartido con Javier Ambrossi y J
- avier Calvo por 'La bola negra'. La crítica la recibió con entusiasmo y 
- Polonia la ha elegido para competir por el Óscar internacional. Se estren
- ó en México en octubre y llega a los cines españoles el 4 de diciembre.
- \n\nRelease year: 2026\n\nOriginal language: PL\n\nAudio: VOSE\n\nhttps://
- www.ecartelera.com/peliculas/fatherland/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ALBA SANTOS  & A NOSSA BOSSA
 DTSTART;TZID=Europe/Madrid:20261209T200000
 DTEND;TZID=Europe/Madrid:20261210T200000
@@ -5442,664 +4410,6 @@ DESCRIPTION:Información y entradas (aquí). Socios\, código descuento en
  Un encuentro íntimo y lleno de vida\, donde cada canción adquiere una nu
  eva luz.\n\nhttps://ateneodemadrid.com/evento/alba-santos-a-nossa-bossa/
 LOCATION:Ateneo de Madrid - C. del Prado\, 21\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T200000
-DTEND;TZID=Europe/Madrid:20261209T212200
-UID:a4c9dd8d67078bfce109ecb515ba4dfdedde90199df223c2e456ff7cc0d2fa30
-CATEGORIES:cinema
-DESCRIPTION:La relación entre el escritor ganador del Premio Nobel Thomas
-  Mann y su hija Erika\, actriz\, escritora y piloto de carreras. En el apo
- geo de la Guerra Fría\, y tras regresar a casa tras dieciséis años de e
- xilio en Estados Unidos\, Mann y su hija emprenden un desafiante y emotivo
-  viaje por carretera atravesando una patria tan dividida como su propia fa
- milia.\n\nRelease year: 2026\n\nOriginal language: PL\n\nAudio: VOSE\n\nht
- tps://cinesembajadores.es/pelicula/fatherland-vose/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hermanas
-DTSTART;TZID=Europe/Madrid:20261209T200000
-UID:4addae507cb062596f1715b14bf47a487e8579bbfe2f1e7e81fc526746c343da
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 100 minutos | No reco
- mendada para menores de 16 años y distintivo especialmente recomendada pa
- ra el fomento de la igualdad de género\n\nAudio: VOSE\n\nhttps://www.pill
- alas.com/pase/madrid/renoir-plaza-espana/hermanas/1099372/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Invitación
-DTSTART;TZID=Europe/Madrid:20261209T200000
-UID:5351a8bc78299c229f0ec0fbe24a6169361e4f4560c98448c606e485de28260f
-CATEGORIES:cinema
-DESCRIPTION:Versión Original subtitulada a Castellano | Duración 106 min
- utos | No recomendada para menores de 16 años\n\nOriginal title: The Invi
- te\n\nRelease year: 2026\n\nOriginal language: EN\n\nAudio: VOSE\n\nhttps:
- //www.pillalas.com/pase/madrid/renoir-plaza-espana/la-invitacion/1099576/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T201000
-UID:e314b0d012671f828cb5d176ab9300f83950028def04e6f56b2a160a856b4e57
-CATEGORIES:cinema
-DESCRIPTION:Versión Original subtitulada a Castellano | Duración 82 minu
- tos | No recomendada para menores de 12 años\n\nRelease year: 2026\n\nOri
- ginal language: PL\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/
- renoir-plaza-espana/fatherland/1099373/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ruega Por Nosotras
-DTSTART;TZID=Europe/Madrid:20261209T201000
-UID:5e58c1158f4768461cdd7efe632a7972e27d2cbdb9d30a6d3cbad5fed675c402
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 136 minutos | No reco
- mendada para menores de 16 años y distintivo especialmente recomendada pa
- ra el fomento de la igualdad de género\n\nRelease year: 2026\n\nOriginal 
- language: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir
- -plaza-espana/ruega-por-nosotras/1099374/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Parte Dos
-DTSTART;TZID=Europe/Madrid:20261209T201500
-DTEND;TZID=Europe/Madrid:20261209T230100
-UID:f4683c833fb76cf311fb67bef2db76b8877e641a1f6d84adbecc2c5ebaac4e12
-CATEGORIES:cinema
-DESCRIPTION:Denis Villeneuve dirigirá 'Dune: Parte Dos' la segunda parte 
- de la renovación de la mítica saga 'Dune'. La historia se centrará en e
- l siguiente capítulo de la popular novela de Frank Herbert 'Dune'\, con u
- n reparto estelar e internacional que cuenta con nuevas incorporaciones.\n
- \nLa película\, de Warner Bros. Pictures y Legendary Pictures\, es la con
- tinuación de la ganadora de seis premios Oscar en 2021. Sigue basándose 
- en la adaptación del bestseller de Frank Herbert 'Dune' con estrellas nue
- vas y otras que regresan como el actor nominado al Oscar Timothée Chalame
- t\, acompañado de Zendaya\, Rebecca Ferguson\, Josh Brolin\, Austin Butle
- r\, Florence Pugh y Dave Bautista\, entre otros.\n\n¿De qué trata?\n\n'D
- une: Parte Dos' se adentrará en el viaje mítico de Paul Atreides cuando 
- se une a Chani y a los Fremen en una guerra de venganza contra los conspir
- adores que destruyeron a su familia. Tendrá que elegir entre el amor de s
- u vida y el destino del universo conocido mientras lucha por evitar un hor
- rible futuro que solo él puede prever.\n\nLa película está producida po
- r Mary Parent\, Cale Boyter\, Villeneuve\, Tanya Lapointe y Patrick McCorm
- ick. Los productores ejecutivos son Josh Grode\, Herbert W. Gains\, Jon Sp
- aihts\, Thomas Tull\, Brian Herbert\, Byron Merritt\, Kim Herbert\, con Ke
- vin J. Anderson como consultor creativo. Villeneuve vuelve a colaborar con
-  los creativos con los que hizo en 'Dune'.\n\nHans Zimmer\, el compositor 
- ganador del Oscar\, vuelve para componer la música de la película\, que 
- se rodó en localizaciones de Budapest\, Abu Dabi\, Jordania e Italia.\n\n
- Original title: Dune: Part Two\n\nRelease year: 2024\n\nOriginal language:
-  EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/dune-parte-2/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wild Horse Nine
-DTSTART;TZID=Europe/Madrid:20261209T201500
-DTEND;TZID=Europe/Madrid:20261209T221300
-UID:6c61c7d1f4e341e1061edab96f02e21d9a2aa55c8733fcb272e69e8c74e3596b
-CATEGORIES:cinema
-DESCRIPTION:Poco antes del golpe de Estado chileno de 1973\, los agentes d
- e la CIA Chris (John Malkovich) y Lee (Sam Rockwell) son enviados desde Sa
- ntiago a la Isla de Pascua por su jefe de oficina\, MJ (Steve Buscemi). En
- tre las emblemáticas estatuas de la isla\, y mientras los veteranos compa
- ñeros se enfrentan a sus oscuros pasados y a las conspiraciones del prese
- nte\, el nuevo vínculo de Chris con dos estudiantes rebeldes (Mariana di 
- Girolamo y Ailín Salas) amenaza con dar un giro inesperado al viaje de to
- dos a este remoto paraíso.\n\nRelease year: 2026\n\nOriginal language: EN
- \n\nAudio: VOSE\n\nhttps://cinesembajadores.es/pelicula/wild-horse-nine-vo
- se/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El Mal Padre
-DTSTART;TZID=Europe/Madrid:20261209T202000
-UID:04d459b28bf2cbdc4dbc80246443da86b0928c56f74866db67a2b93ba65a645e
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 120 minutos | No reco
- mendada para menores de 16 años\n\nRelease year: 2026\n\nOriginal languag
- e: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir-plaza-
- espana/el-mal-padre/1099446/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Los Juegos del Hambre: Amanecer en la cosecha
-DTSTART;TZID=Europe/Madrid:20261209T202500
-DTEND;TZID=Europe/Madrid:20261209T230300
-UID:76762137a1ed2ba46988ce1ab26d14eef667e9c5a888f35daef68f824fe3a48a
-CATEGORIES:cinema
-DESCRIPTION:En la mañana de los 50º Juegos del Hambre\, el Capitolio dec
- ide doblar el número de tributos en honor al Segundo Vasallaje de los Vei
- nticinco en Panem. El protagonista de esta historia será un joven Haymitc
- h de 16 años del Distrito 12\, quien\, una vez se consolide como el ganad
- or de sus primeros juegos\, se convertirá en el mentor de Katniss y Peeta
- .\n\nLa historia se desarrolla 24 años antes de los acontecimientos de 'L
- os juegos del hambre'. Francis Lawrence vuelve a tomar los mandos para dir
- igir 'Los juegos del hambre: amanecer en la cosecha' después de haber dir
- igido todas las películas de la saga (menos la primera)\, escrito por Bil
- ly Ray basándose en la trilogía de Los Juegos del Hambre de la escritora
-  Suzanne Collins.\n\nEl elenco de 'Los Juegos del Hambre: Amanecer en la c
- osecha' lo encabezan Joseph Zada como Haymitch y Whitney Peak como Lenore 
- Dove Baird. Ambos estarán acompañados de un reparto estelar formado\, en
- tre otros\, por Elle Fanning (Effie)\, Ralph Fiennes (Presidente Snow) o K
- ieran Culkin (Caesar Flickerman). La fecha de estreno fijada para la pelí
- cula es el 20 de noviembre de 2026.\n\nOriginal title: The Hunger Games: S
- unrise on the Reaping\n\nRelease year: 2026\n\nOriginal language: EN\n\nAu
- dio: VOSE\n\nhttps://www.ecartelera.com/peliculas/los-juegos-del-hambre-am
- anecer-en-la-cosecha/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Por un puñado de dólares
-DTSTART;TZID=Europe/Madrid:20261209T203000
-UID:8540ad91bad4bd72a6fe928547756cc442a7ff3bd76e1408475bd309192bc396
-CATEGORIES:cinema
-DESCRIPTION:Fecha y Hora: Miércoles 9 de diciembre a las 20:30h (Sala 1. 
- TRILOGÍA DEL DÓLAR) *Aunque las entradas aparezcan como agotadas en web
- \, pueden adquirirse en taquilla entradas para las sesiones del día (de 1
- 7h a 20h)\n\nOriginal title: Per un pugno di dollari\n\nRelease year: 1964
- \n\nOriginal language: IT\n\nhttps://entradasfilmoteca.sacatuentrada.es/es
- /productos/descripcion/por-un-puñado-de-dolares-09-dic
-LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
- id
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Homenaje A Miguel Morales
-DTSTART;TZID=Europe/Madrid:20261209T203000
-UID:3f3fb7785b37ebfb4bacb8afc6ce2268fbbf6aa9557a7b2975cdf7d2bfa00428
-CATEGORIES:music
-DESCRIPTION:Concierto / Pop / Rock. «HOMENAJE A MIGUEL MORALES» COLABORA
- DORES : FUNDACION SGAE En este homenaje y agradecimiento nos reunirá la m
- úsica si\, pero también el recuerdo\, la emoción y el cariño hacia un 
- amigo y hacia un artista que forma parte de la historia de nuestra música
- : Miguel Morales. Su nombre está ligado a una época irrepetible\, a grup
- os que marcaron a varias generaciones y a canciones que\, con el paso del 
- tiempo\, siguen ocupando un lugar muy especial en cada uno de nosotros. Lo
- s Brincos\, Juan y Junior\, Barrabás… nombres que evocan una época dor
- ada\, una manera de entender la música y una historia llena de talento\, 
- creatividad y pasión. Cada nota que suene será una forma de acercarnos a
-  él. Cada canción será un recuerdo compartido. Y cada aplauso\, nuestro
-  agradecimiento por tantos buenos momentos de música que nos ha regalado.
-  Miguel\, esta noche el escenario vuelve a ser tuyo. Miguel Morales estar
- á “acompañado” por: Homenaje a Brincos (la banda que le ha acompaña
- do en los últimos años) Lys Pardo Fernando Calderon Jeff Espinoza Ramon 
- Arroyo Pau Alvarez Irene Miller Ezequiel Navas Metropop Ecléctica Juan Ze
- lada\n\nhttps://salavillanos.es/evento/homenaje-a-miguel-morales/
-LOCATION:Sala Villanos - Calle de Bernardino Obregon\, 18\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ahora los suegros son ellos
-DTSTART;TZID=Europe/Madrid:20261209T203000
-DTEND;TZID=Europe/Madrid:20261209T221500
-UID:8003eff5fa146a5ad52e9f2a4488d4dee5f994f74d0f294fc2ab001942ed36f7
-CATEGORIES:cinema
-DESCRIPTION:Veintiséis años después de que Jack Byrnes sentara a su fut
- uro yerno en un polígrafo en 'Los padres de ella'\, le toca pasar el exam
- en a la siguiente generación. 'Ahora los suegros son ellos' es la cuarta 
- entrega de la saga y llega dieciséis años después de 'Ahora los padres 
- son ellos'\, con casi toda la familia de vuelta.\n\nHenry\, el hijo de Gre
- g y Pam\, ya es un adulto y quiere pedirle matrimonio a su novia\, Olivia 
- Jones\, una coach de vida que antes fue negociadora de rehenes del FBI. Gr
- eg\, que en el doblaje español sigue apellidándose Follen\, está conven
- cido de que no pegan ni con cola. Y ahora le toca a él estar en el lado d
- e los suegros.\n\nPor supuesto\, Jack no piensa quedarse al margen. El exa
- gente de la CIA vuelve a sacar el detector de mentiras\, esta vez para Oli
- via\, y la familia entera se pone a prueba para decidir si la chica entra 
- o no en el famoso círculo de confianza.\n\nRobert De Niro y Ben Stiller v
- uelven como Jack y Greg\, junto a Teri Polo\, Blythe Danner y Owen Wilson
- \, de nuevo como Kevin\, el ex de Pam. Ariana Grande es Olivia\, y Skyler 
- Gisondo y Beanie Feldstein interpretan a los mellizos Henry y Samantha\, q
- ue en la tercera película eran niños y tenían otros actores. Completa e
- l reparto Eduardo Franco. Dirige John Hamburg\, que coescribió las tres a
- nteriores\, a partir de una historia suya con Ilana Glazer y Austen Earl.
- \n\nSe rodó en Nueva York entre agosto y noviembre de 2025 y tuvo su prem
- iere en el Beacon Theatre de la ciudad el 11 de noviembre de 2026. Univers
- al la estrena en Estados Unidos por Acción de Gracias y Paramount la dist
- ribuye en el resto del mundo\; a los cines españoles llega el 27 de novie
- mbre de 2026.\n\nOriginal title: Focker In-Law\n\nRelease year: 2026\n\nOr
- iginal language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas
- /focker-in-law/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La bola negra
-DTSTART;TZID=Europe/Madrid:20261209T204500
-DTEND;TZID=Europe/Madrid:20261209T232000
-UID:33851208226dae6db1e5e2b8eb472f4011354176b3af15a18d3b3b8551496b01
-CATEGORIES:cinema
-DESCRIPTION:'La bola negra' es un drama español dirigido por Javier Ambro
- ssi y Javier Calvo. Está ligeramente basado en una obra homónima inacaba
- da del poeta Federico García Lorca y cuenta con guion de Los Javis y Albe
- rto Conejero. La película se estrena el 25 de septiembre de 2026 en Espa
- ña tras un exitoso recorrido por festivales internacionales\, que lleva a
-  los Javis a conseguir el premio a la mejor dirección en el Festival de C
- annes.\n\nLa película narra de manera entrelazada tres historias protagon
- izadas por tres hombres gays en tres épocas históricas distintas: 1932\,
-  1937 y 2017. En 1932\, el joven Carlos no consigue ingresar en el casino 
- que frecuenta su padre por su supuesta homosexualidad. En 1937\, en plena 
- Guerra Civil española\, Sebastián es el encargado de vigilar a un prisio
- nero de guerra\, Rafael Rodríguez Rapún. Y en 2017\, Alberto recibe la n
- otica de la muerte de su abuelo\, con quien no mantenía relación\, que l
- e deja una inesperada herencia.\n\nAunque la película incluye a personaje
- s reales como Rafael Rodríguez Rapún y al propio García Lorca\, se trat
- a de una historia\, en su mayor parte\, ficcionada\, y no guarda similitud
- es completas con la realidad.\n\n'La bola negra' está protagonizada por G
- uitarricadelafuente en su debut actoral\, Miguel Bernardeau\, Carlos Gonz
- ález y Milo Quifes en los papeles principales. Completan el elenco Lola D
- ueñas\, Penélope Cruz y Glenn Close\, que realiza buena parte de su pape
- l en español. Guitarricadelafuente también compone e interpreta "La Niev
- e"\, tema original de la película. El filme se rueda en diversas localiza
- ciones de Burgos\, Cantabria y Granada\, además de en Grecia.\n\nRelease 
- year: 2026\n\nOriginal language: ES\n\nAudio: Doblada ES\n\nhttps://www.ec
- artelera.com/peliculas/bola-negra/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=Europe/Madrid:20261209T211500
-DTEND;TZID=Europe/Madrid:20261209T232100
-UID:4bdef114b5be6c5dd4f0f9d4e1b29085b2911814fc6aa329429cb2a580566371
-CATEGORIES:cinema
-DESCRIPTION:Peter (Jordan Firstman)\, un promotor de fiestas underground d
- e Nueva York acostumbrado a vivir entre excesos\, música electrónica y n
- oches interminables\, ve cómo su mundo da un vuelco cuando una desconocid
- a aparece en su puerta con Arlo (Reggie Absolom)\, un niño de 10 años qu
- e asegura que es su hijo. Lo que comienza como una situación imposible pr
- onto da paso a una loca\, divertida y tierna conexión\, tan inesperada co
- mo transformadora. | Dirección: Jordan Firstman | Estados Unidos\, 2026 |
-  Duración 126 minutos | Versión VOSE | Estreno | Precio reducido\n\nRele
- ase year: 2026\n\nOriginal language: EN\n\nAudio: VOSE\n\nhttps://www.circ
- ulobellasartes.com/ciclos-cine/peliculas/club-kid/
-LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
- \, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Encerrona de Pepe Viyuela
-DTSTART;TZID=Europe/Madrid:20261209T213000
-UID:5cfae688c420de18f74269c6f2c4e315b8464a064210c2fdcdc81f9f240721e4
-CATEGORIES:theater
-DESCRIPTION:¡Ya solo quedan 1 plazas!\n\nhttps://teatrodelbarrio.com/pepe
- -viyuela-encerrona/
-LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Desposados
-DTSTART;TZID=Europe/Madrid:20261209T213000
-UID:c1f42c75eaa39db57537495361b70f381b155b67468fe2affd6c8f69d91a2eed
-CATEGORIES:cinema
-DESCRIPTION:Tras 'Toc Toc' y 'Sevillanas de Brooklyn'\, Vicente Villanueva
-  vuelve a la comedia coral con 'Desposados'\, versión española de 'Per t
- utta la vita'. La original\, de 2021\, la dirigió Paolo Costella y la coe
- scribió Paolo Genovese\, autor de 'Perfetti sconosciuti'\, la comedia que
-  en España rehízo Álex de la Iglesia como 'Perfectos desconocidos'.\n\n
- Tres parejas se casaron hace años en la misma parroquia. Un día la Igles
- ia descubre que el cura que ofició sus bodas era un impostor\, así que t
- odos esos enlaces quedan anulados. Para arreglarlo\, les propone una cerem
- onia conjunta en la que volver a darse el sí quiero. La pregunta es si qu
- ieren casarse otra vez con la misma persona.\n\nVíctor y Sara están en p
- leno divorcio: él atraviesa la crisis de los 50 y sale con una chica much
- o más joven\, y ella sigue enamorada de él. Otro de los maridos se ha ac
- omodado tanto a la rutina que no ve que es justo eso lo que está rompiend
- o su pareja. Y la tercera mujer\, que al principio se toma la noticia a br
- oma\, acaba aprovechando su soltería repentina para irse a Ibiza con sus 
- amigas.\n\nPablo Chiapella\, el Amador de 'La que se avecina'\, y Patricia
-  Conde\, que ya coincidieron en 'Machos alfa'\, dan vida a Víctor y Sara.
-  Las otras dos parejas las forman Silvia Alonso\, Adrián Lastra\, Cristin
- a Castaño y Salva Reina\, que ganó el Goya al mejor actor de reparto por
-  'El 47'. La produce AF Films\, de Frank Ariza\, junto a Emedia Canary\, y
-  el rodaje arrancó en Canarias en marzo de 2026.\n\nSony la estrena en ci
- nes el 4 de diciembre de 2026 y después llegará a Prime Video\, que part
- icipa en la producción junto a RTVE. La primera crítica\, publicada día
- s antes del estreno\, fue muy dura con la química de las parejas y con el
-  humor.\n\nRelease year: 2026\n\nOriginal language: ES\n\nAudio: Doblada E
- S\n\nhttps://www.ecartelera.com/peliculas/desposados/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Valparaíso
-DTSTART;TZID=Europe/Madrid:20261209T214500
-UID:4919f5c24b43d97113aa835c246b86206c15865c64f3d9760bdf5a025aa03763
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nRelease year: 2012\n\nOriginal
-  language: FR\n\nhttps://www.cinetecamadrid.com/programacion/valparaiso
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sesión de 13 Cortometrajes
-DTSTART;TZID=Europe/Madrid:20261209T214500
-UID:40f51212d8fe0274b4c0317cc36ed75eb0da7dfedc159ed743c4dd53ad889e2e
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
- /programacion/sesion-de-13-cortometrajes
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T214500
-DTEND;TZID=Europe/Madrid:20261209T230700
-UID:7b82ee529d0fef81b2e10c7f61e59b0815c76a32da0a04923e0218762ca46f7a
-CATEGORIES:cinema
-DESCRIPTION:La relación entre el escritor ganador del Premio Nobel Thomas
-  Mann y su hija Erika\, actriz\, escritora y piloto de carreras. En el apo
- geo de la Guerra Fría\, y tras regresar a casa tras dieciséis años de e
- xilio en Estados Unidos\, Mann y su hija emprenden un desafiante y emotivo
-  viaje por carretera atravesando una patria tan dividida como su propia fa
- milia.\n\nAudio: VOSE\n\nhttps://cinesembajadores.es/pelicula/fatherland-v
- ose/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Los Juegos del Hambre: Amanecer en la cosecha
-DTSTART;TZID=Europe/Madrid:20261209T214500
-DTEND;TZID=Europe/Madrid:20261210T002300
-UID:a53af3dd7c72be312af7b9e53ce7c8f530eeb447ce7422e94318bb719bc1e3f2
-CATEGORIES:cinema
-DESCRIPTION:En la mañana de los 50º Juegos del Hambre\, el Capitolio dec
- ide doblar el número de tributos en honor al Segundo Vasallaje de los Vei
- nticinco en Panem. El protagonista de esta historia será un joven Haymitc
- h de 16 años del Distrito 12\, quien\, una vez se consolide como el ganad
- or de sus primeros juegos\, se convertirá en el mentor de Katniss y Peeta
- .\n\nLa historia se desarrolla 24 años antes de los acontecimientos de 'L
- os juegos del hambre'. Francis Lawrence vuelve a tomar los mandos para dir
- igir 'Los juegos del hambre: amanecer en la cosecha' después de haber dir
- igido todas las películas de la saga (menos la primera)\, escrito por Bil
- ly Ray basándose en la trilogía de Los Juegos del Hambre de la escritora
-  Suzanne Collins.\n\nEl elenco de 'Los Juegos del Hambre: Amanecer en la c
- osecha' lo encabezan Joseph Zada como Haymitch y Whitney Peak como Lenore 
- Dove Baird. Ambos estarán acompañados de un reparto estelar formado\, en
- tre otros\, por Elle Fanning (Effie)\, Ralph Fiennes (Presidente Snow) o K
- ieran Culkin (Caesar Flickerman). La fecha de estreno fijada para la pelí
- cula es el 20 de noviembre de 2026.\n\nOriginal title: The Hunger Games: S
- unrise on the Reaping\n\nRelease year: 2026\n\nOriginal language: EN\n\nAu
- dio: VOSE\n\nhttps://www.ecartelera.com/peliculas/los-juegos-del-hambre-am
- anecer-en-la-cosecha/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La bola negra
-DTSTART;TZID=Europe/Madrid:20261209T214500
-DTEND;TZID=Europe/Madrid:20261210T002400
-UID:259d8f7bb3c513d5998262a783956c910edafea670a5d17055e727cf13382590
-CATEGORIES:cinema
-DESCRIPTION:Las vidas interconectadas de tres hombres en tres épocas dist
- intas. Tres existencias íntimamente ligadas por la sexualidad y el deseo
- \, el dolor y la herencia\; y una de las últimas obras\, inacabada\, de F
- ederico García Lorca.\n\nRelease year: 2026\n\nOriginal language: ES\n\nh
- ttps://cinesembajadores.es/pelicula/la-bola-negra/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ruega Por Nosotras
-DTSTART;TZID=Europe/Madrid:20261209T215000
-UID:e4df104e785d032cf9782a8ef098874d701572c2f6ae30e1eddc2780223f2a43
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 136 minutos | No reco
- mendada para menores de 16 años y distintivo especialmente recomendada pa
- ra el fomento de la igualdad de género\n\nRelease year: 2026\n\nOriginal 
- language: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir
- -plaza-espana/ruega-por-nosotras/1099319/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El Mal Padre
-DTSTART;TZID=Europe/Madrid:20261209T220000
-UID:7f30e84a8427f9c239b4c275b82044f439889f9752fb92f090cc8e30aeaad0d0
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 120 minutos | No reco
- mendada para menores de 16 años\n\nRelease year: 2026\n\nOriginal languag
- e: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir-plaza-
- espana/el-mal-padre/1099447/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Navidades Infernales
-DTSTART;TZID=Europe/Madrid:20261209T220000
-UID:4d24fa51b683ff0b60da211da6a0867aff3edf257759a56fe2cdd4ba45dcc469
-CATEGORIES:cinema
-DESCRIPTION:Año 1980 | V.O.S.E. | Sala 2 | Entradas: https://www.giglon.c
- om/todos?idEvent=navidades-infernales-1980-vos\n\nOriginal title: Christma
- s Evil\n\nRelease year: 1980\n\nOriginal language: EN\n\nAudio: VOSE\n\nht
- tps://artisticmetropol.es/sesion/sala-2-navidades-infernales-1980-v-o-s-e/
-LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Scrooge y los fantasmas de la Navidad
-DTSTART;TZID=Europe/Madrid:20261209T220000
-DTEND;TZID=Europe/Madrid:20261209T235600
-UID:36240dd86b3a15a8f1942b896a3fe3a18035fbc0010c4d2aca5b02d5d1b77d1d
-CATEGORIES:cinema
-DESCRIPTION:Charles Dickens publicó 'Cuento de Navidad' en 1843 y desde e
- ntonces el relato ha pasado por el cine en casi todas las formas imaginabl
- es\, del musical a los teleñecos. Ti West\, el director de 'X' y 'MaXXXin
- e'\, lo lleva ahora al terreno del gótico y la comedia negra con Johnny D
- epp metido a Ebenezer Scrooge. El reclamo de Paramount no disimula las int
- enciones: el nombre que conoces\, la historia que no.\n\nScrooge es un hom
- bre de negocios del Londres victoriano al que le sobran el dinero y las ga
- nas de discutir. No soporta la Navidad\, paga lo justo a su empleado Bob C
- ratchit y ha ido apartando a todo el que se le acercaba\, incluido su sobr
- ino Fred\, el único que sigue intentándolo. La víspera de Navidad recib
- e una visita que no esperaba: el fantasma de Jacob Marley\, su antiguo soc
- io\, cargado de cadenas y con una advertencia.\n\nLo que viene después lo
-  sabe medio mundo: tres espíritus\, tres recorridos por el pasado\, el pr
- esente y lo que está por venir. La diferencia está en el tono. 'Scrooge 
- y los fantasmas de la Navidad' se mueve en el terreno de la fantasía oscu
- ra\, con imágenes que vienen del cine de terror y un humor bastante negro
- \, y ensancha el cuento original por donde Dickens pasó de largo. El Scro
- oge joven que interpreta Arthur Conti y la Belle de Ellie Bamber tienen ba
- stante que ver en eso.\n\nEl rodaje arrancó en enero de 2026 en Londres y
-  se trasladó también al astillero histórico de Chatham\, en Kent\, oche
- nta acres de calles y muelles que llevan décadas haciendo de época en ci
- ne y televisión. Firma la fotografía Checco Varese y produce Emma Watts.
-  Ian McKellen\, que es Marley\, contó que su trabajo en la película le o
- cupó seis días.\n\nCompletan el reparto Rupert Grint como Cratchit\, And
- rea Riseborough como el espíritu de las navidades pasadas\, Tramell Tillm
- an\, el jefe de 'Separación'\, como el de las presentes\, Sam Claflin y D
- aisy Ridley. La película se presentó en Nueva York el 1 de noviembre y l
- lega a los cines españoles el 13 de noviembre\, un día después que a lo
- s mexicanos. Antes\, Depp ya se había dejado ver disfrazado de Scrooge po
- r el Comic-Con de San Diego.\n\nOriginal title: Ebenezer\n\nRelease year: 
- 2026\n\nOriginal language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com
- /peliculas/scrooge-y-los-fantasmas-de-la-navidad/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El Ser Querido
-DTSTART;TZID=Europe/Madrid:20261209T220000
-DTEND;TZID=Europe/Madrid:20261210T001500
-UID:79b15cccbe373eebf1341cca1e92a7a0fde4989df75ecd00f9949152f1a41cea
-CATEGORIES:cinema
-DESCRIPTION:El aclamado director de cine Esteban Martínez es una leyenda 
- tanto por sus películas como por su pasado de violencia y excesos. Para s
- u nuevo proyecto le ofrece un papel a su hija Emilia con el pretexto de ay
- udarla en su estancada carrera de actriz. La convivencia del rodaje dará 
- lugar a una intimidad que no tenían desde hace años\, pero también reav
- ivará viejos dolores que nunca se curaron. | Dirección: Rodrigo Sorogoye
- n | Duración 135 minutos | Drama\, Cine español | Año 2026 | Sala 1 | E
- ntradas: https://www.giglon.com/todos?idEvent=el-ser-querido-2026\n\nRelea
- se year: 2026\n\nOriginal language: ES\n\nhttps://artisticmetropol.es/sesi
- on/sala-1-el-ser-querido-2026-19/
-LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Invitación
-DTSTART;TZID=Europe/Madrid:20261209T221000
-UID:2f4cff409c6464ca0ce2f8db1d5467a2be0d2f75a63fdefd24b1a53395781af5
-CATEGORIES:cinema
-DESCRIPTION:Versión Original subtitulada a Castellano | Duración 106 min
- utos | No recomendada para menores de 16 años\n\nOriginal title: The Invi
- te\n\nRelease year: 2026\n\nOriginal language: EN\n\nAudio: VOSE\n\nhttps:
- //www.pillalas.com/pase/madrid/renoir-plaza-espana/la-invitacion/1099577/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=Europe/Madrid:20261209T221500
-DTEND;TZID=Europe/Madrid:20261210T001700
-UID:06304c9baff820f7875757b16fbfeee7f842bab79565221f28927780da822ba5
-CATEGORIES:cinema
-DESCRIPTION:Una noche de 2016 en un club de Brooklyn y\, diez años despu
- és\, la misma vida de fiesta. Así arranca 'Club Kid'\, el primer largome
- traje como director de Jordan Firstman\, el cómico que se hizo popular co
- n sus imitaciones virales en Instagram durante la pandemia. Firstman escri
- be el guion\, dirige y se reserva el papel protagonista en una comedia dra
- mática sobre la paternidad metida de lleno en la noche gay de Nueva York.
- \n\nPeter organiza fiestas junto a su socia Sophie (Cara Delevingne) y viv
- e como si las mañanas no existieran. Todo cambia el día que Edison (Kirb
- y Howell-Baptiste) aparece desde Londres con Arlo\, un niño de diez años
-  que resulta ser su hijo. La madre del pequeño ha muerto y Peter\, que ni
-  siquiera sabía que existía\, tiene que hacerse cargo de él.\n\nDesde e
- se momento\, Peter tiene que repartirse entre las fiestas\, las drogas y l
- os amigos de siempre y una rutina nueva de horarios infantiles y visitas d
- e Oscar\, el trabajador social al que da vida el mexicano Diego Calva ('Ba
- bylon'). El peso de la historia lo lleva la relación entre padre e hijo\,
-  con el debutante Reggie Absolom como Arlo.\n\nLa película se estrenó en
-  la sección Un Certain Regard del Festival de Cannes en mayo de 2026 y de
- sató una puja que ganó A24\, con unos 17 millones de dólares por los de
- rechos mundiales. Después se llevó el Gran Premio y el Premio del Públi
- co en Deauville. La crítica la ha recibido muy bien y destaca sobre todo 
- la química entre Firstman y Absolom\, aunque a algunos medios el tramo fi
- nal les pareció previsible.\n\nRodada en 35 mm por Adam Newport-Berra\, t
- iene música de Cristobal Tapia de Veer\, el compositor de 'The White Lotu
- s'\, y a Colleen Camp en el reparto. Llega a los cines españoles el 4 de 
- diciembre de la mano de BTeam Pictures.\n\nRelease year: 2026\n\nOriginal 
- language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/club-k
- id/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wild Horse Nine
-DTSTART;TZID=Europe/Madrid:20261209T223000
-DTEND;TZID=Europe/Madrid:20261210T002800
-UID:5ee671fb2617515fc9022fe750c63a19a20d202bb65784d8695502a8a711572f
-CATEGORIES:cinema
-DESCRIPTION:Poco antes del golpe de Estado chileno de 1973\, los agentes d
- e la CIA Chris (John Malkovich) y Lee (Sam Rockwell) son enviados desde Sa
- ntiago a la Isla de Pascua por su jefe de oficina\, MJ (Steve Buscemi). En
- tre las emblemáticas estatuas de la isla\, y mientras los veteranos compa
- ñeros se enfrentan a sus oscuros pasados y a las conspiraciones del prese
- nte\, el nuevo vínculo de Chris con dos estudiantes rebeldes (Mariana di 
- Girolamo y Ailín Salas) amenaza con dar un giro inesperado al viaje de to
- dos a este remoto paraíso.\n\nRelease year: 2026\n\nOriginal language: EN
- \n\nAudio: VOSE\n\nhttps://cinesembajadores.es/pelicula/wild-horse-nine-vo
- se/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T223000
-DTEND;TZID=Europe/Madrid:20261209T235200
-UID:5aa829e9761bc44cfcc3da8cbaa4f3e744ce63199499234d5fa4e3ffa1724077
-CATEGORIES:cinema
-DESCRIPTION:En el verano de 1949\, Thomas Mann vuelve por primera vez a Al
- emania después de dieciséis años de exilio. El Nobel viaja con su hija 
- Erika\, actriz\, escritora y piloto de rallies\, y la pareja cruza un paí
- s en ruinas que ya empieza a partirse en dos. Con 'Fatherland'\, Pawel Paw
- likowski regresa ocho años después de 'Cold War' y cierra\, otra vez en 
- blanco y negro\, la trilogía sobre la Europa de posguerra que había abie
- rto con 'Ida'.\n\nTodo empieza con una llamada. Desde un apartamento en Ca
- nnes\, Klaus Mann le cuenta a su hermana lo harto que está de su escritur
- a y del arte de su tiempo\, y ella le propone sumarse al viaje. El primer 
- destino es Fráncfort\, en la zona estadounidense\, donde a Thomas le espe
- ra el Premio Goethe. Allí Erika hace de traductora y de jefa de gira\, e 
- intercepta las cartas anónimas que le llaman traidor a la patria.\n\nLa s
- orpresa llega en una rueda de prensa: habrá un segundo Premio Goethe\, en
-  la Weimar de la zona soviética\, y los periodistas le advierten de que e
- so puede costarle caro a su regreso a Estados Unidos. Él responde que Goe
- the y la literatura alemana son anteriores a la división del país. Entre
-  recepciones y discursos\, Erika se cruza con su exmarido\, el actor Gusta
- f Gründgens\, que hizo carrera bajo el nazismo\, y en el Este les espera 
- un programa de banquetes y homenajes preparado al detalle.\n\nSandra Hüll
- er es Erika y Hanns Zischler es Thomas Mann\, con August Diehl como Klaus
- \, Devid Striesow y un breve número musical de Joanna Kulig. El guion\, e
- scrito con Hendrik Handloegten\, se toma una licencia: el Mann real hizo a
- quel viaje con su mujer\, Katia\, y no con Erika. La fotografía es otra v
- ez de Lukasz Zal y el rodaje se hizo sobre todo en Polonia (Legnica\, Biel
- sko-Biała\, Wałbrzych)\, con algunas escenas en la propia Weimar. Edward
-  Berger figura entre los productores.\n\n'Fatherland' se estrenó en la co
- mpetición de Cannes en mayo de 2026 y dio a Pawlikowski su segundo premio
-  a la mejor dirección en el festival\, compartido con Javier Ambrossi y J
- avier Calvo por 'La bola negra'. La crítica la recibió con entusiasmo y 
- Polonia la ha elegido para competir por el Óscar internacional. Se estren
- ó en México en octubre y llega a los cines españoles el 4 de diciembre.
- \n\nRelease year: 2026\n\nOriginal language: PL\n\nAudio: VOSE\n\nhttps://
- www.ecartelera.com/peliculas/fatherland/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Adolescencia\, sexo y muerte en Campamento Miasma
-DTSTART;TZID=Europe/Madrid:20261209T223500
-DTEND;TZID=Europe/Madrid:20261210T002700
-UID:7ed6e75add033eb1725310dad7932618b48e23aea479d39bebc4af9d3e32530e
-CATEGORIES:cinema
-DESCRIPTION:Tras años de secuelas cutres y un fandom en declive\, la fran
- quicia slasher 'Camp Miasma' es puesta en manos de una joven y entusiasta 
- directora para que la resucite. Pero cuando visita a la estrella de la pel
- ícula original\, una actriz que ahora vive recluida y envuelta en misteri
- o\, las dos caen en una espiral de sangre\, deseo\, miedo y delirio\n\nOri
- ginal title: Teenage Sex and Death at Camp Miasma\n\nRelease year: 2026\n
- \nOriginal language: EN\n\nAudio: VOSE\n\nhttps://cinesembajadores.es/peli
- cula/adolescencia-sexo-y-muerte-en-campamento-miasma-vose/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261209T223500
-UID:5033204a024237a001258dda4b97957d56547438844529152a0fa8c3d3369299
-CATEGORIES:cinema
-DESCRIPTION:Versión Original subtitulada a Castellano | Duración 82 minu
- tos | No recomendada para menores de 12 años\n\nRelease year: 2026\n\nOri
- ginal language: PL\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/
- renoir-plaza-espana/fatherland/1099448/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hermanas
-DTSTART;TZID=Europe/Madrid:20261209T224500
-UID:c85e5ba37385344b87cb82ba0819d0971abfa3a109e4c213c97b1504c40f9783
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 100 minutos | No reco
- mendada para menores de 16 años y distintivo especialmente recomendada pa
- ra el fomento de la igualdad de género\n\nAudio: VOSE\n\nhttps://www.pill
- alas.com/pase/madrid/renoir-plaza-espana/hermanas/1099375/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ahora los suegros son ellos
-DTSTART;TZID=Europe/Madrid:20261209T224500
-DTEND;TZID=Europe/Madrid:20261210T003000
-UID:fd6292fabfbc16588076d3dc3160f3b3e7b3c29abb868995c2f0ba099a11de96
-CATEGORIES:cinema
-DESCRIPTION:Veintiséis años después de que Jack Byrnes sentara a su fut
- uro yerno en un polígrafo en 'Los padres de ella'\, le toca pasar el exam
- en a la siguiente generación. 'Ahora los suegros son ellos' es la cuarta 
- entrega de la saga y llega dieciséis años después de 'Ahora los padres 
- son ellos'\, con casi toda la familia de vuelta.\n\nHenry\, el hijo de Gre
- g y Pam\, ya es un adulto y quiere pedirle matrimonio a su novia\, Olivia 
- Jones\, una coach de vida que antes fue negociadora de rehenes del FBI. Gr
- eg\, que en el doblaje español sigue apellidándose Follen\, está conven
- cido de que no pegan ni con cola. Y ahora le toca a él estar en el lado d
- e los suegros.\n\nPor supuesto\, Jack no piensa quedarse al margen. El exa
- gente de la CIA vuelve a sacar el detector de mentiras\, esta vez para Oli
- via\, y la familia entera se pone a prueba para decidir si la chica entra 
- o no en el famoso círculo de confianza.\n\nRobert De Niro y Ben Stiller v
- uelven como Jack y Greg\, junto a Teri Polo\, Blythe Danner y Owen Wilson
- \, de nuevo como Kevin\, el ex de Pam. Ariana Grande es Olivia\, y Skyler 
- Gisondo y Beanie Feldstein interpretan a los mellizos Henry y Samantha\, q
- ue en la tercera película eran niños y tenían otros actores. Completa e
- l reparto Eduardo Franco. Dirige John Hamburg\, que coescribió las tres a
- nteriores\, a partir de una historia suya con Ilana Glazer y Austen Earl.
- \n\nSe rodó en Nueva York entre agosto y noviembre de 2025 y tuvo su prem
- iere en el Beacon Theatre de la ciudad el 11 de noviembre de 2026. Univers
- al la estrena en Estados Unidos por Acción de Gracias y Paramount la dist
- ribuye en el resto del mundo\; a los cines españoles llega el 27 de novie
- mbre de 2026.\n\nOriginal title: Focker In-Law\n\nRelease year: 2026\n\nOr
- iginal language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas
- /focker-in-law/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Érase una vez el papel: lectura\, historia y arte con Disney
@@ -6170,60 +4480,14 @@ DESCRIPTION:Sala 2 | Entradas: https://www.giglon.com/todos?idEvent=estudi
 LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:El Mal Padre
+SUMMARY:EL MAL PADRE (2026) Sesión Teta
 DTSTART;TZID=Europe/Madrid:20261210T120000
-DTEND;TZID=Europe/Madrid:20261210T140000
-UID:2299c946ac9bb747ffd28890988e2f554157def89e04be6b113037a39f24a48e
+UID:6f168afa4bf50560f44c5df75daccfa7dd7261ac563bc87ed4189819884de704
 CATEGORIES:cinema
-DESCRIPTION:Santiago Balmes\, célebre escritor y académico\, reúne a su
- s tres hijos antes de Navidad para hacerles una petición: pasar unos día
- s juntos en la casa costera donde veraneaban en su niñez. Para los herman
- os\, distanciados de su padre desde que años atrás abandonase a su famil
- ia por otra mujer\, la invitación se convierte en una oportunidad para co
- nfrontar viejas heridas y tratar de entender quién es su padre. Especialm
- ente para Alberto\, el hijo menor\, a punto de convertirse en padre por pr
- imera vez. | Dirección: Roberto Bueso | Duración 120 minutos | Drama\, C
- ine español | Año 2026 | Sala 1 | Entradas: https://www.giglon.com/todos
- ?idEvent=el-mal-padre-2026\n\nRelease year: 2026\n\nOriginal language: ES
- \n\nhttps://artisticmetropol.es/sesion/sala-1-el-mal-padre-2026-5/
+DESCRIPTION:Sala 1 | Entradas: https://www.giglon.com/todos?idEvent=el-mal
+ -padre-2026\n\nhttps://artisticmetropol.es/sesion/sala-1-el-mal-padre-2026
+ -5/
 LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hechizo: Bienvenidos a Hexe
-DTSTART;TZID=Europe/Madrid:20261210T154500
-DTEND;TZID=Europe/Madrid:20261210T172800
-UID:f4794f7641cad943d8c855d717f8f1f9d3d7853ecdce434d344781b319c55e43
-CATEGORIES:cinema
-DESCRIPTION:Hadas madrinas\, magos como Merlín y una larga lista de bruja
- s malvadas: en más de sesenta películas\, Walt Disney Animation casi nun
- ca había puesto a una bruja en el papel de heroína. 'Hechizo: Bienvenido
- s a Hexe'\, el largometraje número 65 del estudio\, cambia eso con una ad
- olescente que descubre que la magia le corre por las venas.\n\nBillie Doe 
- tiene 16 años\, mucho carácter y la mala costumbre de meterse en líos\,
-  hasta el punto de que acaban expulsándola del instituto. Su madre\, Alic
- e\, lleva toda la vida intentando que su hija sea una chica normal y la pr
- otege con una pulsera que mantiene dormidos unos poderes que Billie ni siq
- uiera sabe que tiene. Hasta que la pulsera se rompe.\n\nLo que sigue es un
-  viaje desde las afueras hasta Hexe\, el mundo de las brujas\, gobernado p
- or la reina Celeste. Allí Billie conoce a criaturas como Beef Roger Crumm
- chuk\, un gato de tres ojos que vive en una caravana\, o Nigel\, un nictib
- io asustadizo que lo sabe todo\, y empieza a sentir que quizá ese es su s
- itio. Alice tendrá que acompañarla\, y con ella salen a la luz secretos 
- de familia.\n\nDirigen Fawn Veerasunthorn\, que codirigió 'Wish: El poder
-  de los deseos'\, y Jason Hand\, uno de los directores de 'Vaiana 2'\, con
-  Josie Trinidad como codirectora. El guion es de Jared Bush y Dana Ledoux 
- Miller. En la versión original\, Hailee Steinfeld pone voz a Billie y Ras
- hida Jones a Alice\, con Jodie Foster\, Walton Goggins\, Henry Winkler\, D
- an Stevens\, Tracey Ullman y Stephen Fry. Aunque está hecha por ordenador
- \, el prólogo se animó a mano\, y el estilo apuesta por un aire más car
- icaturesco de lo habitual en el estudio.\n\nLa música es de Kris Bowers\,
-  y Steinfeld grabó para la banda sonora una versión de 'Magic'\, de The 
- Cars. Tuvo su premiere mundial en el teatro El Capitan de Los Ángeles el 
- 12 de noviembre de 2026 y llega a los cines españoles el 27 de noviembre.
- \n\nOriginal title: Hexed\n\nRelease year: 2026\n\nOriginal language: EN\n
- \nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/hechizo-bienvenidos-
- a-hexe/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El Mal Padre
@@ -6260,65 +4524,6 @@ DESCRIPTION:Versión Original subtitulada a Castellano | Duración 82 minu
 LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fatherland
-DTSTART;TZID=Europe/Madrid:20261210T155500
-DTEND;TZID=Europe/Madrid:20261210T171700
-UID:3f13f5484565cd930f119c4c419a6ff7a28c522c1b50e78f5f7c6d7873b80671
-CATEGORIES:cinema
-DESCRIPTION:En el verano de 1949\, Thomas Mann vuelve por primera vez a Al
- emania después de dieciséis años de exilio. El Nobel viaja con su hija 
- Erika\, actriz\, escritora y piloto de rallies\, y la pareja cruza un paí
- s en ruinas que ya empieza a partirse en dos. Con 'Fatherland'\, Pawel Paw
- likowski regresa ocho años después de 'Cold War' y cierra\, otra vez en 
- blanco y negro\, la trilogía sobre la Europa de posguerra que había abie
- rto con 'Ida'.\n\nTodo empieza con una llamada. Desde un apartamento en Ca
- nnes\, Klaus Mann le cuenta a su hermana lo harto que está de su escritur
- a y del arte de su tiempo\, y ella le propone sumarse al viaje. El primer 
- destino es Fráncfort\, en la zona estadounidense\, donde a Thomas le espe
- ra el Premio Goethe. Allí Erika hace de traductora y de jefa de gira\, e 
- intercepta las cartas anónimas que le llaman traidor a la patria.\n\nLa s
- orpresa llega en una rueda de prensa: habrá un segundo Premio Goethe\, en
-  la Weimar de la zona soviética\, y los periodistas le advierten de que e
- so puede costarle caro a su regreso a Estados Unidos. Él responde que Goe
- the y la literatura alemana son anteriores a la división del país. Entre
-  recepciones y discursos\, Erika se cruza con su exmarido\, el actor Gusta
- f Gründgens\, que hizo carrera bajo el nazismo\, y en el Este les espera 
- un programa de banquetes y homenajes preparado al detalle.\n\nSandra Hüll
- er es Erika y Hanns Zischler es Thomas Mann\, con August Diehl como Klaus
- \, Devid Striesow y un breve número musical de Joanna Kulig. El guion\, e
- scrito con Hendrik Handloegten\, se toma una licencia: el Mann real hizo a
- quel viaje con su mujer\, Katia\, y no con Erika. La fotografía es otra v
- ez de Lukasz Zal y el rodaje se hizo sobre todo en Polonia (Legnica\, Biel
- sko-Biała\, Wałbrzych)\, con algunas escenas en la propia Weimar. Edward
-  Berger figura entre los productores.\n\n'Fatherland' se estrenó en la co
- mpetición de Cannes en mayo de 2026 y dio a Pawlikowski su segundo premio
-  a la mejor dirección en el festival\, compartido con Javier Ambrossi y J
- avier Calvo por 'La bola negra'. La crítica la recibió con entusiasmo y 
- Polonia la ha elegido para competir por el Óscar internacional. Se estren
- ó en México en octubre y llega a los cines españoles el 4 de diciembre.
- \n\nRelease year: 2026\n\nOriginal language: PL\n\nAudio: VOSE\n\nhttps://
- www.ecartelera.com/peliculas/fatherland/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wild Horse Nine
-DTSTART;TZID=Europe/Madrid:20261210T160000
-DTEND;TZID=Europe/Madrid:20261210T175800
-UID:4219a89d68c021b32f1424a4e888be9bbd7bbd09da963f8235644c68ba095ba3
-CATEGORIES:cinema
-DESCRIPTION:Poco antes del golpe de Estado chileno de 1973\, los agentes d
- e la CIA Chris (John Malkovich) y Lee (Sam Rockwell) son enviados desde Sa
- ntiago a la Isla de Pascua por su jefe de oficina\, MJ (Steve Buscemi). En
- tre las emblemáticas estatuas de la isla\, y mientras los veteranos compa
- ñeros se enfrentan a sus oscuros pasados y a las conspiraciones del prese
- nte\, el nuevo vínculo de Chris con dos estudiantes rebeldes (Mariana di 
- Girolamo y Ailín Salas) amenaza con dar un giro inesperado al viaje de to
- dos a este remoto paraíso.\n\nRelease year: 2026\n\nOriginal language: EN
- \n\nAudio: VOSE\n\nhttps://cinesembajadores.es/pelicula/wild-horse-nine-vo
- se/?ciudad=madrid
-LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hermanas
 DTSTART;TZID=Europe/Madrid:20261210T160000
 UID:ae3d0e8f7331e5b0604eb8ac44cfa9793a9b5d110d8b6791b973e9dbd8601aa7
@@ -6328,40 +4533,6 @@ DESCRIPTION:Versión Original Castellano | Duración 100 minutos | No reco
  ra el fomento de la igualdad de género\n\nAudio: VOSE\n\nhttps://www.pill
  alas.com/pase/madrid/renoir-plaza-espana/hermanas/1099377/
 LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ahora los suegros son ellos
-DTSTART;TZID=Europe/Madrid:20261210T160000
-DTEND;TZID=Europe/Madrid:20261210T174500
-UID:c259d991c93f7f027000fc27eb48122c3fb708500251029b4eb5bef0b6922f6c
-CATEGORIES:cinema
-DESCRIPTION:Veintiséis años después de que Jack Byrnes sentara a su fut
- uro yerno en un polígrafo en 'Los padres de ella'\, le toca pasar el exam
- en a la siguiente generación. 'Ahora los suegros son ellos' es la cuarta 
- entrega de la saga y llega dieciséis años después de 'Ahora los padres 
- son ellos'\, con casi toda la familia de vuelta.\n\nHenry\, el hijo de Gre
- g y Pam\, ya es un adulto y quiere pedirle matrimonio a su novia\, Olivia 
- Jones\, una coach de vida que antes fue negociadora de rehenes del FBI. Gr
- eg\, que en el doblaje español sigue apellidándose Follen\, está conven
- cido de que no pegan ni con cola. Y ahora le toca a él estar en el lado d
- e los suegros.\n\nPor supuesto\, Jack no piensa quedarse al margen. El exa
- gente de la CIA vuelve a sacar el detector de mentiras\, esta vez para Oli
- via\, y la familia entera se pone a prueba para decidir si la chica entra 
- o no en el famoso círculo de confianza.\n\nRobert De Niro y Ben Stiller v
- uelven como Jack y Greg\, junto a Teri Polo\, Blythe Danner y Owen Wilson
- \, de nuevo como Kevin\, el ex de Pam. Ariana Grande es Olivia\, y Skyler 
- Gisondo y Beanie Feldstein interpretan a los mellizos Henry y Samantha\, q
- ue en la tercera película eran niños y tenían otros actores. Completa e
- l reparto Eduardo Franco. Dirige John Hamburg\, que coescribió las tres a
- nteriores\, a partir de una historia suya con Ilana Glazer y Austen Earl.
- \n\nSe rodó en Nueva York entre agosto y noviembre de 2025 y tuvo su prem
- iere en el Beacon Theatre de la ciudad el 11 de noviembre de 2026. Univers
- al la estrena en Estados Unidos por Acción de Gracias y Paramount la dist
- ribuye en el resto del mundo\; a los cines españoles llega el 27 de novie
- mbre de 2026.\n\nOriginal title: Focker In-Law\n\nRelease year: 2026\n\nOr
- iginal language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas
- /focker-in-law/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El Mal Padre
@@ -6397,48 +4568,6 @@ DESCRIPTION:Dirección: Annemarie Jacir. | Duración 119 minutos | Drama |
 LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wild Horse Nine
-DTSTART;TZID=Europe/Madrid:20261210T160500
-UID:8e58badbe46784895bf77234e1a78f55a060ebbc15b8cb218b4d8dd2200fa868
-CATEGORIES:cinema
-DESCRIPTION:Chile\, 1973\, pocas semanas antes del golpe de Estado. De ese
-  cruce entre una isla en mitad del Pacífico y una operación de la CIA sa
- le 'Wild Horse Nine'\, la quinta película de Martin McDonagh. La idea le 
- rondaba desde los tiempos de 'Escondidos en Brujas' y de un viaje a Rapa N
- ui hace trece años\, aunque\, según contó en Santiago\, no encajó hast
- a que entró la política: siempre fueron dos hombres\, primero un padre y
-  un hijo\, y solo funcionó cuando se convirtieron en dos agentes.\n\nEsos
-  dos agentes son Chris (John Malkovich)\, un veterano de decenas de operac
- iones encubiertas al que ahora le quedan un cáncer terminal y una memoria
-  cada vez más frágil\, y Lee (Sam Rockwell)\, más joven y algo así com
- o su enemigo íntimo. Su jefe en Santiago\, MJ (Steve Buscemi)\, los manda
-  a la Isla de Pascua mientras en el continente se prepara el derrocamiento
-  de Salvador Allende.\n\nChris quiere ver la isla antes de morir y escribi
- r sus memorias\, algo que en la agencia preferirían evitar. Entre los mo
- áis y los caballos salvajes que dan título a la película\, los dos se c
- ruzan más de una vez con dos estudiantes partidarias de Allende (Mariana 
- Di Girolamo y Ailín Salas)\, y ese encuentro le da un giro al viaje. Lo d
- emás es lo de siempre en McDonagh: diálogo afilado\, humor muy negro y u
- na trastienda de culpa\, confesión y cuentas pendientes.\n\nEl rodaje arr
- ancó en Rapa Nui entre febrero y marzo de 2025\, coordinado con la comuni
- dad Ma'u Henua\, que administra el parque nacional: por la sensibilidad ar
- queológica del terreno\, cada jornada se supervisó con arqueólogos. En 
- abril se trasladó al continente\, con escenas en el Teatro Municipal de S
- antiago\, junto a la Plaza de Armas\, en el aeropuerto y en un club de ray
- uela de Conchalí\, y la producción corrió a cargo de Searchlight junto 
- a la chilena Fábula.\n\nCompletan el reparto Tom Waits\, Parker Posey y l
- a chilena Paola Giannini\, con Ben Davis en la fotografía y música de Ca
- rter Burwell\; a Di Girolamo la fichó McDonagh tras verla en 'Ema'\, de P
- ablo Larraín. Se presentó a competición en Venecia\, donde Malkovich se
-  llevó la Copa Volpi al mejor actor\, y luego pasó por Telluride\, Toron
- to y San Sebastián. La crítica la ha recibido con entusiasmo\, con algun
- a voz que reprocha su mirada al Chile de la Unidad Popular. Llega a los ci
- nes de España el 13 de noviembre y a los de Argentina el 12.\n\nRelease y
- ear: 2026\n\nOriginal language: EN\n\nAudio: VOSE\n\nhttps://www.ecarteler
- a.com/peliculas/wild-horse-nine/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hechizo: Bienvenidos a Hexe
 DTSTART;TZID=Europe/Madrid:20261210T161500
 DTEND;TZID=Europe/Madrid:20261210T174500
@@ -6464,41 +4593,6 @@ DESCRIPTION:Versión Original subtitulada a Castellano | Duración 77 minu
  ginal language: EN\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/
  renoir-plaza-espana/naza/1099450/
 LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=Europe/Madrid:20261210T163000
-DTEND;TZID=Europe/Madrid:20261210T183200
-UID:5ff0044045ea98c68f7ef9518f37bbc0e9aaeeb82db2293b6ceed006217e853f
-CATEGORIES:cinema
-DESCRIPTION:Una noche de 2016 en un club de Brooklyn y\, diez años despu
- és\, la misma vida de fiesta. Así arranca 'Club Kid'\, el primer largome
- traje como director de Jordan Firstman\, el cómico que se hizo popular co
- n sus imitaciones virales en Instagram durante la pandemia. Firstman escri
- be el guion\, dirige y se reserva el papel protagonista en una comedia dra
- mática sobre la paternidad metida de lleno en la noche gay de Nueva York.
- \n\nPeter organiza fiestas junto a su socia Sophie (Cara Delevingne) y viv
- e como si las mañanas no existieran. Todo cambia el día que Edison (Kirb
- y Howell-Baptiste) aparece desde Londres con Arlo\, un niño de diez años
-  que resulta ser su hijo. La madre del pequeño ha muerto y Peter\, que ni
-  siquiera sabía que existía\, tiene que hacerse cargo de él.\n\nDesde e
- se momento\, Peter tiene que repartirse entre las fiestas\, las drogas y l
- os amigos de siempre y una rutina nueva de horarios infantiles y visitas d
- e Oscar\, el trabajador social al que da vida el mexicano Diego Calva ('Ba
- bylon'). El peso de la historia lo lleva la relación entre padre e hijo\,
-  con el debutante Reggie Absolom como Arlo.\n\nLa película se estrenó en
-  la sección Un Certain Regard del Festival de Cannes en mayo de 2026 y de
- sató una puja que ganó A24\, con unos 17 millones de dólares por los de
- rechos mundiales. Después se llevó el Gran Premio y el Premio del Públi
- co en Deauville. La crítica la ha recibido muy bien y destaca sobre todo 
- la química entre Firstman y Absolom\, aunque a algunos medios el tramo fi
- nal les pareció previsible.\n\nRodada en 35 mm por Adam Newport-Berra\, t
- iene música de Cristobal Tapia de Veer\, el compositor de 'The White Lotu
- s'\, y a Colleen Camp en el reparto. Llega a los cines españoles el 4 de 
- diciembre de la mano de BTeam Pictures.\n\nRelease year: 2026\n\nOriginal 
- language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/club-k
- id/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ruega por nosotras
@@ -6634,20 +4728,6 @@ DESCRIPTION:En la mañana de los 50º Juegos del Hambre\, el Capitolio dec
 LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La lengua de las mariposas
-DTSTART;TZID=Europe/Madrid:20261210T173000
-UID:d27727a1d652ea2a52c861f7650f64992a6be8d7cbefa12ce8e7e1b55fc56997
-CATEGORIES:cinema
-DESCRIPTION:Fecha y Hora: Jueves 10 de diciembre a las 17:30h (Sala 1. GUE
- RRA CIVIL. 90 AÑOS) *Aunque las entradas aparezcan como agotadas en web\,
-  pueden adquirirse en taquilla entradas para las sesiones del día (de 17h
-  a 20h)\n\nRelease year: 1999\n\nOriginal language: ES\n\nhttps://entradas
- filmoteca.sacatuentrada.es/es/productos/descripcion/la-lengua-de-las-marip
- osas-10-dic
-LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
- id
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ruega por nosotras
 DTSTART;TZID=Europe/Madrid:20261210T173000
 DTEND;TZID=Europe/Madrid:20261210T194600
@@ -6681,6 +4761,20 @@ DESCRIPTION:Las vidas interconectadas de tres hombres en tres épocas dist
 LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:La lengua de las mariposas
+DTSTART;TZID=Europe/Madrid:20261210T173000
+UID:d27727a1d652ea2a52c861f7650f64992a6be8d7cbefa12ce8e7e1b55fc56997
+CATEGORIES:cinema
+DESCRIPTION:Fecha y Hora: Jueves 10 de diciembre a las 17:30h (Sala 1. GUE
+ RRA CIVIL. 90 AÑOS) *Aunque las entradas aparezcan como agotadas en web\,
+  pueden adquirirse en taquilla entradas para las sesiones del día (de 17h
+  a 20h)\n\nRelease year: 1999\n\nOriginal language: ES\n\nhttps://entradas
+ filmoteca.sacatuentrada.es/es/productos/descripcion/la-lengua-de-las-marip
+ osas-10-dic
+LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ruega Por Nosotras
 DTSTART;TZID=Europe/Madrid:20261210T173500
 UID:e169f3672fe0c7fcfa68a359a1842ccc6fb36824cfcdc890dba44ce82412d5d4
@@ -6691,39 +4785,6 @@ DESCRIPTION:Versión Original Castellano | Duración 136 minutos | No reco
  language: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir
  -plaza-espana/ruega-por-nosotras/1099378/
 LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Desposados
-DTSTART;TZID=Europe/Madrid:20261210T174500
-UID:ef9be112cb10cb3fde08cc8ce9f97a96f35b9f792485cb2e3e1b5888b9c6751a
-CATEGORIES:cinema
-DESCRIPTION:Tras 'Toc Toc' y 'Sevillanas de Brooklyn'\, Vicente Villanueva
-  vuelve a la comedia coral con 'Desposados'\, versión española de 'Per t
- utta la vita'. La original\, de 2021\, la dirigió Paolo Costella y la coe
- scribió Paolo Genovese\, autor de 'Perfetti sconosciuti'\, la comedia que
-  en España rehízo Álex de la Iglesia como 'Perfectos desconocidos'.\n\n
- Tres parejas se casaron hace años en la misma parroquia. Un día la Igles
- ia descubre que el cura que ofició sus bodas era un impostor\, así que t
- odos esos enlaces quedan anulados. Para arreglarlo\, les propone una cerem
- onia conjunta en la que volver a darse el sí quiero. La pregunta es si qu
- ieren casarse otra vez con la misma persona.\n\nVíctor y Sara están en p
- leno divorcio: él atraviesa la crisis de los 50 y sale con una chica much
- o más joven\, y ella sigue enamorada de él. Otro de los maridos se ha ac
- omodado tanto a la rutina que no ve que es justo eso lo que está rompiend
- o su pareja. Y la tercera mujer\, que al principio se toma la noticia a br
- oma\, acaba aprovechando su soltería repentina para irse a Ibiza con sus 
- amigas.\n\nPablo Chiapella\, el Amador de 'La que se avecina'\, y Patricia
-  Conde\, que ya coincidieron en 'Machos alfa'\, dan vida a Víctor y Sara.
-  Las otras dos parejas las forman Silvia Alonso\, Adrián Lastra\, Cristin
- a Castaño y Salva Reina\, que ganó el Goya al mejor actor de reparto por
-  'El 47'. La produce AF Films\, de Frank Ariza\, junto a Emedia Canary\, y
-  el rodaje arrancó en Canarias en marzo de 2026.\n\nSony la estrena en ci
- nes el 4 de diciembre de 2026 y después llegará a Prime Video\, que part
- icipa en la producción junto a RTVE. La primera crítica\, publicada día
- s antes del estreno\, fue muy dura con la química de las parejas y con el
-  humor.\n\nRelease year: 2026\n\nOriginal language: ES\n\nAudio: Doblada E
- S\n\nhttps://www.ecartelera.com/peliculas/desposados/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Invitación
@@ -6778,17 +4839,6 @@ DESCRIPTION:Versión Original Castellano | Duración 100 minutos | No reco
 LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:El Mal Padre
-DTSTART;TZID=Europe/Madrid:20261210T180500
-UID:1fa24cda9138aa1803c83ec2b001e669c244282a52ef8434bfb00c09f1e2c9e6
-CATEGORIES:cinema
-DESCRIPTION:Versión Original Castellano | Duración 120 minutos | No reco
- mendada para menores de 16 años\n\nRelease year: 2026\n\nOriginal languag
- e: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir-plaza-
- espana/el-mal-padre/1099451/
-LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hechizo: Bienvenidos a Hexe
 DTSTART;TZID=Europe/Madrid:20261210T180500
 DTEND;TZID=Europe/Madrid:20261210T194800
@@ -6824,6 +4874,17 @@ DESCRIPTION:Hadas madrinas\, magos como Merlín y una larga lista de bruja
  \nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/hechizo-bienvenidos-
  a-hexe/
 LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:El Mal Padre
+DTSTART;TZID=Europe/Madrid:20261210T180500
+UID:1fa24cda9138aa1803c83ec2b001e669c244282a52ef8434bfb00c09f1e2c9e6
+CATEGORIES:cinema
+DESCRIPTION:Versión Original Castellano | Duración 120 minutos | No reco
+ mendada para menores de 16 años\n\nRelease year: 2026\n\nOriginal languag
+ e: ES\n\nAudio: VOSE\n\nhttps://www.pillalas.com/pase/madrid/renoir-plaza-
+ espana/el-mal-padre/1099451/
+LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Primavera
@@ -6919,6 +4980,33 @@ DESCRIPTION:Versión Original subtitulada a Castellano | Duración 82 minu
 LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Los Juegos del Hambre: Amanecer en la cosecha
+DTSTART;TZID=Europe/Madrid:20261210T183000
+DTEND;TZID=Europe/Madrid:20261210T210800
+UID:be302e99442a7da85280274a323005ba6a66de51bc3beab0c074551801304657
+CATEGORIES:cinema
+DESCRIPTION:En la mañana de los 50º Juegos del Hambre\, el Capitolio dec
+ ide doblar el número de tributos en honor al Segundo Vasallaje de los Vei
+ nticinco en Panem. El protagonista de esta historia será un joven Haymitc
+ h de 16 años del Distrito 12\, quien\, una vez se consolide como el ganad
+ or de sus primeros juegos\, se convertirá en el mentor de Katniss y Peeta
+ .\n\nLa historia se desarrolla 24 años antes de los acontecimientos de 'L
+ os juegos del hambre'. Francis Lawrence vuelve a tomar los mandos para dir
+ igir 'Los juegos del hambre: amanecer en la cosecha' después de haber dir
+ igido todas las películas de la saga (menos la primera)\, escrito por Bil
+ ly Ray basándose en la trilogía de Los Juegos del Hambre de la escritora
+  Suzanne Collins.\n\nEl elenco de 'Los Juegos del Hambre: Amanecer en la c
+ osecha' lo encabezan Joseph Zada como Haymitch y Whitney Peak como Lenore 
+ Dove Baird. Ambos estarán acompañados de un reparto estelar formado\, en
+ tre otros\, por Elle Fanning (Effie)\, Ralph Fiennes (Presidente Snow) o K
+ ieran Culkin (Caesar Flickerman). La fecha de estreno fijada para la pelí
+ cula es el 20 de noviembre de 2026.\n\nOriginal title: The Hunger Games: S
+ unrise on the Reaping\n\nRelease year: 2026\n\nOriginal language: EN\n\nAu
+ dio: VOSE\n\nhttps://www.ecartelera.com/peliculas/los-juegos-del-hambre-am
+ anecer-en-la-cosecha/
+LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Se abre el telón: En boca de artista 4
 DTSTART;TZID=Europe/Madrid:20261210T183000
 UID:96b6b0f05d0e09491b178d3d594ccb29be6ec86de7496c21a4d1a5b9a0ca2417
@@ -6956,33 +5044,6 @@ DESCRIPTION:En esta segunda sesión en la que participan los residentes de
  los sostienen.\n\nhttps://www.mataderomadrid.org/programacion/se-abre-el-t
  elon-en-boca-de-artista-4
 LOCATION:Matadero Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Los Juegos del Hambre: Amanecer en la cosecha
-DTSTART;TZID=Europe/Madrid:20261210T183000
-DTEND;TZID=Europe/Madrid:20261210T210800
-UID:be302e99442a7da85280274a323005ba6a66de51bc3beab0c074551801304657
-CATEGORIES:cinema
-DESCRIPTION:En la mañana de los 50º Juegos del Hambre\, el Capitolio dec
- ide doblar el número de tributos en honor al Segundo Vasallaje de los Vei
- nticinco en Panem. El protagonista de esta historia será un joven Haymitc
- h de 16 años del Distrito 12\, quien\, una vez se consolide como el ganad
- or de sus primeros juegos\, se convertirá en el mentor de Katniss y Peeta
- .\n\nLa historia se desarrolla 24 años antes de los acontecimientos de 'L
- os juegos del hambre'. Francis Lawrence vuelve a tomar los mandos para dir
- igir 'Los juegos del hambre: amanecer en la cosecha' después de haber dir
- igido todas las películas de la saga (menos la primera)\, escrito por Bil
- ly Ray basándose en la trilogía de Los Juegos del Hambre de la escritora
-  Suzanne Collins.\n\nEl elenco de 'Los Juegos del Hambre: Amanecer en la c
- osecha' lo encabezan Joseph Zada como Haymitch y Whitney Peak como Lenore 
- Dove Baird. Ambos estarán acompañados de un reparto estelar formado\, en
- tre otros\, por Elle Fanning (Effie)\, Ralph Fiennes (Presidente Snow) o K
- ieran Culkin (Caesar Flickerman). La fecha de estreno fijada para la pelí
- cula es el 20 de noviembre de 2026.\n\nOriginal title: The Hunger Games: S
- unrise on the Reaping\n\nRelease year: 2026\n\nOriginal language: EN\n\nAu
- dio: VOSE\n\nhttps://www.ecartelera.com/peliculas/los-juegos-del-hambre-am
- anecer-en-la-cosecha/
-LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El faro
@@ -10069,8 +8130,8 @@ SUMMARY:Arte Compacto. El vermut
 DTSTART;TZID=Europe/Madrid:20261212T130000
 UID:4a6b147a12d7444428f9f383a9c83537ef08cfb0de8654dd2ffe5e0f8da05d69
 CATEGORIES:theater
-DESCRIPTION:¡Ya solo quedan 1 plazas!\n\nhttps://teatrodelbarrio.com/arte
- -compacto/
+DESCRIPTION:Localidades agotadas\n\nhttps://teatrodelbarrio.com/arte-compa
+ cto/
 LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
 END:VEVENT
 BEGIN:VEVENT
@@ -10664,6 +8725,25 @@ DESCRIPTION:Versión Original Castellano | Duración 100 minutos | No reco
 LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Repair Café Madrid · Medialab Matadero (Sala Terrario)
+DTSTART;TZID=Europe/Madrid:20261212T180000
+DTEND;TZID=Europe/Madrid:20261212T200000
+UID:d0884d1c854e6e4c143c1545eb31161007a56959184cf52af3d8fa9732e7f5e5
+CATEGORIES:other
+DESCRIPTION:Repair Café Madrid es un encuentro vecinal y colaborativo par
+ a reparar pequeños objetos cotidianos (aparatos eléctricos y electrónic
+ os\, juguetes\, ropa) con la ayuda de personas voluntarias. No hace falta 
+ inscripción: basta con acudir con algo que arreglar. Sesión en Medialab 
+ Matadero (Sala Terrario). Próximo Repair Café. Por motivo de las vacacio
+ nes de Medialab\, volveremos al Matadero el 9 de enero de 2027. Más infor
+ mación: https://www.medialab-matadero.es/actividades/repair-cafe-madrid A
+ nuncio: https://madridrepair.blogspot.com/2026/12/agenda-12-14-17-y-21-dic
+ iembre.html Consulta el cartel por si cambia el horario habitual.\n\nhttps
+ ://madridrepair.blogspot.com/search/label/Agenda
+LOCATION:Medialab Matadero (Sala Terrario) - Plaza de Legazpi\, 8\, 28045 
+ Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Hechizo: Bienvenidos a Hexe
 DTSTART;TZID=Europe/Madrid:20261212T180500
 DTEND;TZID=Europe/Madrid:20261212T194800
@@ -10927,6 +9007,42 @@ DESCRIPTION:Amor\, deseo\, soledad y pulsiones irracionales atraviesan cin
  nisable.\n\nAudio: VOSE\n\nhttps://www.cinetecamadrid.com/programacion/con
  temporaneos-cuerpos-instintos-y-otros-monstruos
 LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Familia – Amalia Fernández
+DTSTART;TZID=Europe/Madrid:20261212T193000
+DTEND;TZID=Europe/Madrid:20261212T202000
+UID:1d087b84bd93da39d12aa52630b3589da4c2af0f975a387cbdeb1e986b7be865
+CATEGORIES:other
+DESCRIPTION:Espacio: Auditorio Daniel y Nina\n\nAcerca de esta pieza\, Ama
+ lia Fernández dice: "Partiendo de un elemento común\, como puede ser la 
+ fotografía familiar\, surge un relato. De hecho\, pienso que esa es la ú
+ nica razón para tomar y guardar fotografías: poder contar historias a pa
+ rtir de ellas\, y quizá también traer por un instante a nuestro ahora\, 
+ un tiempo y unas gentes que ya pasaron".\n\n«Familia» es un ejercicio de
+  memoria\, un homenaje\, un deseo de retener un poco más\, aquello que ti
+ ende a perderse\, y que surge en ese momento tan preciso y trascendente en
+  el que los padres finalmente desaparecen. Es también una de las tres pie
+ zas escénicas que conforman la obra «Solalá»\, que se caracteriza por 
+ ser quizá el trabajo más íntimo y biográfico de la artista.\n\nEn este
+  solo\, Amalia despliega un relato familiar que inevitablemente está hech
+ o de trozos de la memoria de todos. Quizás por eso lo hemos elegido para 
+ cerrar este ciclo de artes escénicas. Al compartirla\, invocamos todas la
+ s historias de las que estamos hechos y que constituyen\, a su vez\, nuest
+ ra propia experiencia colectiva.\n\nAmalia Fernández es una de las creado
+ ras más singulares y destacadas de la escena contemporánea. Trabaja crea
+ ndo piezas para la escena\, con elementos coreográficos\, teatrales\, mus
+ icales y performativos\, en colectivo o en solitario. A pesar de haber apr
+ endido de mucha gente\, considera su maestra a Mónica Valenciano. Ha cola
+ borado con artistas como Juan Domínguez\, Cuqui Jerez\, Nilo Gallego o So
+ nia Gómez. Su estética y formato son aparentemente simples\, artesanales
+  y analógicos\, con una especial preocupación por la composición. Sus o
+ bras más destacadas son «Kratimosha»\, «En Construcción»\, «El resi
+ stente y delicado hilo musical»\, «Expografía» o «Neti Neti».\n\nDur
+ ación:\n\n50 min.\n\nhttps://www.infinitodelicias.com/es/agenda/familia-a
+ malia-fernandez
+LOCATION:Infinito Delicias - C. de Juana Dona\, 5\, Arganzuela\, 28045 Mad
+ rid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fatherland
@@ -12883,6 +10999,22 @@ DESCRIPTION:Versión Original Castellano | Duración 100 minutos | No reco
  ra el fomento de la igualdad de género\n\nAudio: VOSE\n\nhttps://www.pill
  alas.com/pase/madrid/renoir-plaza-espana/hermanas/1101073/
 LOCATION:Renoir Plaza de Espana - Martin de los Heros\, 12\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mirando al futuro
+DTSTART;TZID=Europe/Madrid:20261213T180000
+UID:e3ebe5141e548714cac71276a76ba85ca13a4b6624f55976387b8569759e4129
+CATEGORIES:cinema
+DESCRIPTION:Esta selección reúne las mejores obras de estudiantes de ani
+ mación de EKA (Academia de Artes de Estonia)\, donde confluye el talento 
+ internacional que dialoga con la tradición animada estonia y autoras loca
+ les\, desde miradas personales\, libres y experimentales. / This selection
+  brings together the finest works by animation students from EKA (Estonian
+  Academy of Arts)\, where international talent engages in a dialogue with 
+ the Estonian animation tradition alongside local filmmakers\, through pers
+ onal\, free-spirited and experimental perspectives.\n\nAudio: VOSE\n\nhttp
+ s://www.cinetecamadrid.com/programacion/mirando-al-futuro
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ahora los suegros son ellos
@@ -16140,8 +14272,8 @@ SUMMARY:DESDE 1976\, CONTIGO\, SÁHARA
 DTSTART;TZID=Europe/Madrid:20261215T190000
 UID:f140b129ec409f21e4d615324d57a8c6ea6d872feda26a6355febfd6f75581ff
 CATEGORIES:theater
-DESCRIPTION:¡Ya solo quedan 5 plazas!\n\nhttps://teatrodelbarrio.com/desd
- e-1976-contigo-sahara/
+DESCRIPTION:Localidades agotadas\n\nhttps://teatrodelbarrio.com/desde-1976
+ -contigo-sahara/
 LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
 END:VEVENT
 BEGIN:VEVENT
@@ -16171,6 +14303,18 @@ DESCRIPTION:La relación entre el escritor ganador del Premio Nobel Thomas
  \n\nhttps://cinesembajadores.es/pelicula/fatherland-doblada-al-espanol/?ci
  udad=madrid
 LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Caña del Ateneo. "A veces nadie"
+DTSTART;TZID=Europe/Madrid:20261215T190000
+DTEND;TZID=Europe/Madrid:20261215T190000
+UID:f4c76f5d7dbbf4b7a08895be3f7c1d9c8bc233ee6c0b13958bdf3b94d8bf9852
+CATEGORIES:music
+DESCRIPTION:Presentación de libro y una lectura musical.\n\n\n\n\nSecció
+ n de Literatura. Intervienen: Casilda Sánchez Varela – autora\, Marta F
+ ernández\, Igor Gayarre – guitarra. Cacharrería. 19:00h.\n\nhttps://at
+ eneodemadrid.com/evento/la-cana-del-ateneo-a-veces-nadie/
+LOCATION:Ateneo de Madrid - C. del Prado\, 21\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El director
@@ -16497,6 +14641,23 @@ DESCRIPTION:Veintiséis años después de que Jack Byrnes sentara a su fut
  iginal language: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas
  /focker-in-law/
 LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:El mal padre
+DTSTART;TZID=Europe/Madrid:20261215T203500
+DTEND;TZID=Europe/Madrid:20261215T223500
+UID:f578074386f359c85eb46ddd929642d8755e87cc166d1f19e8c4e8a677d6f1ba
+CATEGORIES:cinema
+DESCRIPTION:Santiago Balmes\, célebre escritor y académico\, reúne a su
+ s tres hijos antes de Navidad para hacerles una petición: pasar unos día
+ s juntos en la casa costera donde veraneaban en su niñez. Para los herman
+ os\, distanciados de su padre desde que años atrás abandonase a su famil
+ ia por otra mujer\, la invitación se convierte en una oportunidad para co
+ nfrontar viejas heridas y tratar de entender quién es su padre. Especialm
+ ente para Alberto\, el hijo menor\, a punto de convertirse en padre por pr
+ imera vez.\n\nRelease year: 2026\n\nOriginal language: ES\n\nhttps://cines
+ embajadores.es/pelicula/el-mal-padre/?ciudad=madrid
+LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Los Juegos del Hambre: Amanecer en la cosecha
@@ -18168,6 +16329,26 @@ DESCRIPTION:Año 2026 | Sala 2 | Entradas: https://www.giglon.com/todos?id
 LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:El día que ella volvió
+DTSTART;TZID=Europe/Madrid:20261216T220000
+DTEND;TZID=Europe/Madrid:20261216T232400
+UID:3268c0b1ddcfa9b998044e9ac01f3c9294a91cdb8d95b869b357f700d118d07f
+CATEGORIES:cinema
+DESCRIPTION:Tras doce años alejada de las pantallas\, una célebre actriz
+  coreana regresa al cine animada por su hija. Con motivo del estreno de su
+  próxima película\, dirigida por un cineasta independiente\, tres period
+ istas se reúnen con ella para hablar de su carrera y de su vida personal.
+  Por la tarde\, en su clase de interpretación\, su profesora le pide que 
+ recree aquellas entrevistas. Sin embargo\, es incapaz de recordarlas. | Di
+ rección: Hong Sangsoo | Corea del Sur\, 2026 | Duración 84 minutos | Ver
+ sión VOSE | Estreno | Precio Reducido\n\nOriginal title: 그녀가 돌아
+ 온 날\n\nRelease year: 2026\n\nOriginal language: KO\n\nAudio: VOSE\n\nh
+ ttps://www.circulobellasartes.com/ciclos-cine/peliculas/el-dia-que-ella-vo
+ lvio/
+LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
+ \, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Club Kid
 DTSTART;TZID=Europe/Madrid:20261216T221500
 DTEND;TZID=Europe/Madrid:20261217T001700
@@ -18852,9 +17033,9 @@ DESCRIPTION:Repair Café Madrid es un encuentro vecinal y colaborativo par
  inscripción: basta con acudir con algo que arreglar. Sesión en Ateneo La
   Maliciosa. Más información: https://ateneomaliciosa.net/event/taller-de
  -reparaciones-colaborativas-repair-cafe-17dic/ Anuncio: https://madridrepa
- ir.blogspot.com/2026/12/agenda-4-5-12-14-y-17-diciembre.html Consulta el c
- artel por si cambia el horario habitual.\n\nhttps://madridrepair.blogspot.
- com/search/label/Agenda
+ ir.blogspot.com/2026/12/agenda-12-14-17-y-21-diciembre.html Consulta el ca
+ rtel por si cambia el horario habitual.\n\nhttps://madridrepair.blogspot.c
+ om/search/label/Agenda
 LOCATION:Ateneo La Maliciosa - Calle de las Peñuelas\, 12\, 28005 Madrid
 END:VEVENT
 BEGIN:VEVENT
@@ -19157,6 +17338,35 @@ DESCRIPTION:¿Por qué la vivienda se encarece con el tiempo\, cuando casi
  a desaparecido del horizonte de quienes dicen querer cambiarlo todo.\n\nht
  tps://ateneomaliciosa.net/event/presentacion-del-libro-capitalismo-residen
  cial-con-javier-moreno-zacares/
+LOCATION:Ateneo La Maliciosa - Calle de las Peñuelas\, 12\, 28005 Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Otro Mundo es posible: a 25 años de la contracumbre de Génova
+DTSTART;TZID=Europe/Madrid:20261217T190000
+DTEND;TZID=Europe/Madrid:20261217T210000
+UID:b444b3baacd9e9b25010be57b6d55142473a7b28b1b28f972f11e84527f5401e
+CATEGORIES:other
+DESCRIPTION:Contaremos con la visita del cineasta y activista Carlo Bachsc
+ hmidt* \, acompañado de Mina Zapatero** \, como traductora y presentadora
+ . ¿Qué queda de la experiencia del movimiento anti-globalización 25 añ
+ os más tarde? ¿Dónde están las personas y grupos activistas que protag
+ onizaron esa lucha histórica? ¿Qué aprendimos? ¿Porqué recordar lo qu
+ e pasó en Génova 25 años más tarde? Y\, sobre todo\, ¿cómo podemos a
+ provechar esa experiencia para las protestas en las que participamos hoy? 
+ * Durante la cumbre del G8 en 2001\, Carlo Bachschmidt fue el responsable 
+ de la secretaría organizativa del Genoa Social Forum\, una coalición de 
+ organizaciones sin ánimo de lucro que expresó su disconformidad con la c
+ umbre. En 2002\, fue designado consultor técnico de la defensa (CTP) por 
+ los abogados que intervenían en los procesos judiciales relacionados con 
+ los sucesos del G8\; su labor consistió en analizar la documentación en 
+ vídeo y fotografía de la violencia que tuvo lugar durante aquellos días
+ . Presentó 24 informes técnicos ante los tribunales de Génova\, Turín 
+ y Milán -todos ellos admitidos como prueba-\, una labor que continúa des
+ empeñando en la actualidad. Es autor de los libros «Alimonda\, ¿Quién 
+ mató a Carlo Giuliani?» y «Black block» ** Mina Zapatero fue activista
+  en el G8 de Génova\, detenida en La Díaz y torturada en Bolzaneto.\n\nh
+ ttps://ateneomaliciosa.net/event/otro-mundo-es-posible-a-25-anos-de-la-con
+ tracumbre-de-genova/
 LOCATION:Ateneo La Maliciosa - Calle de las Peñuelas\, 12\, 28005 Madrid
 END:VEVENT
 BEGIN:VEVENT
@@ -19655,12 +17865,37 @@ DESCRIPTION:Duración 70 minutos | Cine español\, CINE DOCUMENTAL | Año
 LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Fatherland
+DTSTART;TZID=Europe/Madrid:20261217T220000
+DTEND;TZID=Europe/Madrid:20261217T232600
+UID:475e6681506c614ec261ab6aa0683c362d0342e8fe76d27df3b17e33a4f210e8
+CATEGORIES:cinema
+DESCRIPTION:Dentro del Festival Eñe y en colaboración con el Instituto P
+ olaco de Cultura de Madrid y el Festival Márgenes\, preestrenamos en Madr
+ id (el estreno oficial será el 4 de diciembre) la última película de Pa
+ weł Pawlikowski (Óscar en 2014\, dos veces Mejor Director en el Festival
+  de Cannes) quien nos acompañará en un coloquio tras la proyección. “
+ En el verano de 1949\, en plena Guerra Fría\, el Premio Nobel Thomas Mann
+  y su hija Erika\, actriz\, escritora y piloto de rallies\, emprenden un v
+ iaje emocional y desafiante en un Buick negro a través de una Alema-nia e
+ n ruinas\, desde la Fráncfort dominada por Estados Unidos hasta la Weimar
+  controlada por la Unión Soviética. Tras dieciséis años de exilio en E
+ stados Unidos\, Thomas Mann debe enfrentarse no solo a una patria dividida
+ \, sino también a una profunda fractura dentro de su propia familia”. |
+  Dirección: Paweł Pawlikowski | Polonia / Italia\, 2026 | Duración 86 m
+ inutos | Versión VOSE | Estreno\n\nRelease year: 2026\n\nOriginal languag
+ e: PL\n\nAudio: VOSE\n\nhttps://www.circulobellasartes.com/ciclos-cine/pel
+ iculas/fatherland/
+LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
+ \, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:PEÑA FLAMENCA DE LAVAPIÉS. Con Naike Ponce\, al cante y Antonia 
  Jiménez\, al toque
 DTSTART;TZID=Europe/Madrid:20261217T221500
 UID:9f2403a34d010a08b310490cd1ea51c5fe096c25afec5ec340c060fd16679f8a
 CATEGORIES:theater
-DESCRIPTION:¡Ya solo quedan 4 plazas!\n\nhttps://teatrodelbarrio.com/pena
+DESCRIPTION:¡Ya solo quedan 2 plazas!\n\nhttps://teatrodelbarrio.com/pena
  -flamenca-de-lavapies-con-naike-ponce-al-cante-y-antonia-jimenez-al-toque/
 LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
 END:VEVENT
@@ -20126,6 +18361,31 @@ LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
  id
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Kotodama\, el camino del espejo
+DTSTART;TZID=Europe/Madrid:20261218T190000
+DTEND;TZID=Europe/Madrid:20261218T201600
+UID:641cb462b8e37d9a70dd0de8e24cd23bf8b05d56232ebdd1f2295afa5bb36e2e
+CATEGORIES:cinema
+DESCRIPTION:La artista lnari Küko emprende un viaje transformador guiada 
+ por el misterioso significado del término japonés Kotodama. En su búsqu
+ eda\, se adentra en el arte del shodo\, la caligrafía tradicional japones
+ a\, mientras recorre dos rutas de peregrinación milenarias: el Camino de 
+ Santiago\, en España\, y el Shikoku Henro\, en Japón. A lo largo de su r
+ ecorrido\, el acto de ca-minar y el gesto del trazo caligráfico se revela
+ n como expresiones de una misma idea: el camino entendido no solo como des
+ tino\, sino como proceso. En esta travesía\, peregrinos\, monjes\, artesa
+ nos y calígrafos se convierten en voces de una historia universal\, tendi
+ endo un puente entre pasado y presente\, Oriente y Occidente. Presentació
+ n y coloquio con Carla Ca-ñellas y Eugenio Tardón (cineastas) | Direcci
+ ón: Carla Cañellas y Eugenio Tardón | España\, 2026 | Duración 76 min
+ utos | Versión VE | Estreno | Presentación y coloquio con Carla Cañella
+ s y Eugenio Tardón (cineastas)\n\nRelease year: 2026\n\nOriginal language
+ : ES\n\nhttps://www.circulobellasartes.com/sin-categoria/kotodama-el-camin
+ o-del-espejo/
+LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
+ \, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Vengadores: Doomsday
 DTSTART;TZID=Europe/Madrid:20261218T193000
 DTEND;TZID=Europe/Madrid:20261218T220000
@@ -20234,6 +18494,25 @@ DESCRIPTION:Concierto / Electronic. ZAHARAVE:lite es la versión club del
  ia de escala\, pero mantiene intacta su energía\n\nhttps://salavillanos.e
  s/evento/zaharavelite/
 LOCATION:Sala Villanos - Calle de Bernardino Obregon\, 18\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Club Kid
+DTSTART;TZID=Europe/Madrid:20261218T211500
+DTEND;TZID=Europe/Madrid:20261218T232100
+UID:630af83936b5d0d053a76ed476ed08bc6943a477db51373f3f2a0b212ebbbd35
+CATEGORIES:cinema
+DESCRIPTION:Peter (Jordan Firstman)\, un promotor de fiestas underground d
+ e Nueva York acostumbrado a vivir entre excesos\, música electrónica y n
+ oches interminables\, ve cómo su mundo da un vuelco cuando una desconocid
+ a aparece en su puerta con Arlo (Reggie Absolom)\, un niño de 10 años qu
+ e asegura que es su hijo. Lo que comienza como una situación imposible pr
+ onto da paso a una loca\, divertida y tierna conexión\, tan inesperada co
+ mo transformadora. | Dirección: Jordan Firstman | Estados Unidos\, 2026 |
+  Duración 126 minutos | Versión VOSE | Estreno\n\nRelease year: 2026\n\n
+ Original language: EN\n\nAudio: VOSE\n\nhttps://www.circulobellasartes.com
+ /ciclos-cine/peliculas/club-kid/
+LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
+ \, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:12 cortometrajes
@@ -20735,6 +19014,29 @@ LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
  id
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Presentación de From Where Do You Start When Drawing a Flower?
+DTSTART;TZID=Europe/Madrid:20261219T190000
+UID:7afdf4049366769d133d54bbe778d45bfcca17720a7c7fdc37363bfc579183da
+CATEGORIES:cinema
+DESCRIPTION:From Where Do You Start When Drawing a Flower?\, publicado por
+  Fireflies Press y Batalha Centro de Cinema ofrece una mirada lúdica e í
+ ntima al universo creativo del cineasta argen-tino Matías Piñeiro. A tra
+ vés de textos\, fotografías\, acuarelas\, bocetos\, notas manuscritas y 
+ fragmentos de archivo\, la publicación explora las conexiones entre el ci
+ ne\, la literatura y la vida cotidiana. Este libro\, que abarca dos décad
+ as de trayectoria cinematográfica\, se des-pliega como un viaje abierto a
+  través del proceso creativo\, las influencias y las colaboraciones de Pi
+ ñeiro. Concebido como una vibrante constelación de imágenes e ideas\, r
+ evela las inesperadas asociaciones\, gestos y descubrimientos que dan form
+ a a su obra\, ofreciendo una visión del pensamiento que subyace a sus pel
+ ículas. Presentación a cargo de Garbiñe Ortega (editora del libro) y Ma
+ tías Piñeiro (cineasta) | Estreno | Entrada libre hasta completar aforo.
+  Presentación\n\nhttps://www.circulobellasartes.com/ciclos-cine/peliculas
+ /presentacion-de-from-where-do-you-start-when-drawing-a-flower/
+LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
+ \, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Vengadores: Doomsday
 DTSTART;TZID=Europe/Madrid:20261219T193000
 DTEND;TZID=Europe/Madrid:20261219T220000
@@ -20777,8 +19079,8 @@ SUMMARY:Saúl y la noche
 DTSTART;TZID=Europe/Madrid:20261219T193000
 UID:e384e2c0176a0e10bbae45e8f583a2ed46af76501359b68e7391ed5addc082ab
 CATEGORIES:theater
-DESCRIPTION:¡Ya solo quedan 12 plazas!\n\nhttps://teatrodelbarrio.com/sau
- l-y-la-noche/
+DESCRIPTION:¡Ya solo quedan 9 plazas!\n\nhttps://teatrodelbarrio.com/saul
+ -y-la-noche/
 LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
 END:VEVENT
 BEGIN:VEVENT
@@ -20809,6 +19111,29 @@ DESCRIPTION:DONDE CRECEN LOS TARAYS\n\nUna pieza de teatro urgente.\n\nNaj
  \nEl relato sucede delante.\n\nEl mar no se detiene.\n\nhttps://lamirador.
  com/funcion?nombre=donde-crecen-los-tarays-2026
 LOCATION:Sala Mirador - Calle Doctor Fourquet\, 31\, 28012 Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Todos mienten
+DTSTART;TZID=Europe/Madrid:20261219T201500
+DTEND;TZID=Europe/Madrid:20261219T213300
+UID:f5558ab7631d0b9de34450bc484557a0d16a70710857aac1b4cad8945f9315db
+CATEGORIES:cinema
+DESCRIPTION:“En una ajada quinta de aires coloniales\, rodeada de vegeta
+ ción crecida por demás\, cuatro chicas hermosas tiran al fuego objetos d
+ e madera\, cuadros abstractos\, recortes de diarios. Antes de esto una de 
+ ellas\, Helena\, la chica centro de esta película\, había relatado a su 
+ pequeño grabador una historia extraña: la suya. Ella es la tataranieta (
+ bastarda) de Domingo Faustino Sarmiento. En esa rama de la familia sólo n
+ acieron hijas mujeres\, luego de cuyo nacimiento se sucedió\, en todos lo
+ s casos\, la muerte del progenitor masculino. (…) En esa quinta entonces
+ \, donde también hay tres chicos hermosos\, en ese lánguido verano fuera
+  de la ciudad\, es muy probable que alguien corra peligro de muerte.” (M
+ ercedes Halfon\, Página 12\, 2009) | Dirección: Matías Piñeiro | Argen
+ tina\, 2009 | Duración 78 minutos | Versión VE | Ciclo\n\nRelease year: 
+ 2009\n\nOriginal language: ES\n\nhttps://www.circulobellasartes.com/ciclos
+ -cine/peliculas/todos-mienten/
+LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
+ \, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Escalofrío en la noche
@@ -20874,6 +19199,25 @@ DESCRIPTION:"Interpretó al héroe más icónico. Que ahora interprete al
  ge: EN\n\nAudio: VOSE\n\nhttps://www.ecartelera.com/peliculas/vengadores-d
  oomsday/
 LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lejos de los árboles
+DTSTART;TZID=Europe/Madrid:20261219T214500
+DTEND;TZID=Europe/Madrid:20261219T234500
+UID:fc81cabe9c224f540e5025008f5f39d52b070c9e66149fa9f591499c80a87a62
+CATEGORIES:cinema
+DESCRIPTION:Adela\, una artista sonora mexicana\, viaja desde la selva has
+ ta los Andes peruanos junto a Lucho\, guía y traductor. Siguiendo el lega
+ do de su abuelo\, republicano catalán exiliado en México\, teje un mapa 
+ sonoro de lenguas en peligro de desaparición. Cuando irrumpe el mie-do a 
+ la muerte\, la realidad se fractura. La travesía de Adela se transforma e
+ n un viaje íntimo hacia la casa de su infancia. | Dirección: Meritxell C
+ olell | España / Perú\, 2026 | Duración 120 minutos | Versión VOSE | E
+ streno | Presentación\n\nRelease year: 1972\n\nOriginal language: ES\n\nA
+ udio: VOSE\n\nhttps://www.circulobellasartes.com/ciclos-cine/peliculas/lej
+ os-de-los-arboles/
+LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
+ \, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vengadores: Doomsday
@@ -21265,6 +19609,31 @@ DESCRIPTION:"Interpretó al héroe más icónico. Que ahora interprete al
 LOCATION:Yelmo Cines Ideal - Calle del Doctor Cortezo\, 6\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Fatherland
+DTSTART;TZID=Europe/Madrid:20261220T190000
+DTEND;TZID=Europe/Madrid:20261220T202600
+UID:4ed2560e1dc47aee47a6dca0c492fe0d2acd81f3aa5fe5d9968688abc0715443
+CATEGORIES:cinema
+DESCRIPTION:Dentro del Festival Eñe y en colaboración con el Instituto P
+ olaco de Cultura de Madrid y el Festival Márgenes\, preestrenamos en Madr
+ id (el estreno oficial será el 4 de diciembre) la última película de Pa
+ weł Pawlikowski (Óscar en 2014\, dos veces Mejor Director en el Festival
+  de Cannes) quien nos acompañará en un coloquio tras la proyección. “
+ En el verano de 1949\, en plena Guerra Fría\, el Premio Nobel Thomas Mann
+  y su hija Erika\, actriz\, escritora y piloto de rallies\, emprenden un v
+ iaje emocional y desafiante en un Buick negro a través de una Alema-nia e
+ n ruinas\, desde la Fráncfort dominada por Estados Unidos hasta la Weimar
+  controlada por la Unión Soviética. Tras dieciséis años de exilio en E
+ stados Unidos\, Thomas Mann debe enfrentarse no solo a una patria dividida
+ \, sino también a una profunda fractura dentro de su propia familia”. |
+  Dirección: Paweł Pawlikowski | Polonia / Italia\, 2026 | Duración 86 m
+ inutos | Versión VOSE | Estreno\n\nRelease year: 2026\n\nOriginal languag
+ e: PL\n\nAudio: VOSE\n\nhttps://www.circulobellasartes.com/ciclos-cine/pel
+ iculas/fatherland/
+LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
+ \, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Vengadores: Doomsday
 DTSTART;TZID=Europe/Madrid:20261220T193000
 DTEND;TZID=Europe/Madrid:20261220T220000
@@ -21352,6 +19721,26 @@ UID:ef1d520c749cf8c98dc26dfb524c70517f30881feb946e00952153d074e545e0
 CATEGORIES:theater
 DESCRIPTION:Disponible\n\nhttps://teatrodelbarrio.com/malas/
 LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:El día que ella volvió
+DTSTART;TZID=Europe/Madrid:20261220T210000
+DTEND;TZID=Europe/Madrid:20261220T222400
+UID:9a65b697ca9f1d8e14c441b20013fbb6a895dd76e02ff940cab0468a277c20f2
+CATEGORIES:cinema
+DESCRIPTION:Tras doce años alejada de las pantallas\, una célebre actriz
+  coreana regresa al cine animada por su hija. Con motivo del estreno de su
+  próxima película\, dirigida por un cineasta independiente\, tres period
+ istas se reúnen con ella para hablar de su carrera y de su vida personal.
+  Por la tarde\, en su clase de interpretación\, su profesora le pide que 
+ recree aquellas entrevistas. Sin embargo\, es incapaz de recordarlas. | Di
+ rección: Hong Sangsoo | Corea del Sur\, 2026 | Duración 84 minutos | Ver
+ sión VOSE | Estreno | Precio reducido\n\nOriginal title: 그녀가 돌아
+ 온 날\n\nRelease year: 2026\n\nOriginal language: KO\n\nAudio: VOSE\n\nh
+ ttps://www.circulobellasartes.com/ciclos-cine/peliculas/el-dia-que-ella-vo
+ lvio/
+LOCATION:Cine Estudio Circulo de Bellas Artes - Marques de Casa Riera\, 4
+ \, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vengadores: Doomsday
@@ -21725,7 +20114,7 @@ SUMMARY:HUÉRFANOS
 DTSTART;TZID=Europe/Madrid:20261222T200000
 UID:ea0f6bcd20f27a771397e1e141a4be8d1ed454d8256e3b4e4d70a8cc23c6a10c
 CATEGORIES:theater
-DESCRIPTION:¡Ya solo quedan 5 plazas!\n\nhttps://teatrodelbarrio.com/huer
+DESCRIPTION:¡Ya solo quedan 1 plazas!\n\nhttps://teatrodelbarrio.com/huer
  fanos/
 LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
 END:VEVENT
@@ -21741,7 +20130,7 @@ DESCRIPTION:A finales de la década de 1960\, en Gran Bretaña\, el magnat
  al y noticioso por completo. Junto al director Larry Lamb\, Murdoch reinve
  nta el periódico como un tabloide atrevido y provocador\, cambiando el pa
  norama del periodismo británico y sentando las bases de un imperio mediá
- tico.\n\nOriginal title: Ink\n\nRelease year: 2026\n\nOriginal language: E
+ tico.\n\nOriginal title: INK\n\nRelease year: 2026\n\nOriginal language: E
  N\n\nAudio: VOSE\n\nhttps://cinesembajadores.es/pelicula/ink-el-escandalo-
  es-noticia-vose/?ciudad=madrid
 LOCATION:Cine Embajadores Río - Calle Ercilla\, 53
@@ -21891,48 +20280,49 @@ DTSTART;TZID=Europe/Madrid:20261223T184500
 DTEND;TZID=Europe/Madrid:20261223T193500
 UID:4319b7d72d56f2b1db8d6deb8bf7e9ad90e4a328937d79dd70afd97d7a0c4904
 CATEGORIES:other
-DESCRIPTION:Espacio: El Patio\n\nLa instalación de PACO GRACO se activar
- á a las 18:45 y las 19:30 de las siguientes fechas de diciembre:\n\njueve
- s 10\n\nviernes 11\n\nmartes 15\n\nmiércoles 16\n\njueves 17\n\nviernes 1
- 8\n\nmartes 22\n\nmiércoles 23\n\nEsta activación tiene una duración es
- timada de 3 minutos por pase.\n\nSobre No lo vas a ver:\n\n«La forma de u
- na ciudad cambia más rápido\, ay\, que el corazón de un mortal».\n\nBa
- udelaire se lamentaba de las transformaciones especulativas y represivas d
- e París en el siglo XIX. Se le olvidó añadir\, vale decir\, que el cora
- zón de una ciudad cambia más lento que su forma. Arganzuela seguramente 
- sea el distrito que más ha cambiado en el Madrid del siglo XXI: pasó de 
- ser un polígono industrial urbano —talleres\, logística\, industrias l
- igeras\, almacenes— a ser el barrio más deseado para cierto perfil de m
- adrileño. Por el camino\, cómo no\, fue una tierra mestiza e híbrida\, 
- entre lo castizo y lo mestizo\, convirtiendo sus naves que fueran de autob
- uses en supermercados y proyectos de arte e innovación social\, como este
-  Infinito Delicias\, que celebra su primer año de vida.\n\nLos recientes 
- cambios estéticos e inmobiliarios del barrio\, tal vez\, lo conducen a su
-  destino\, antes de una nueva transformación que sin duda llegará a este
-  arrabal con tridente barroco. Si tomamos el barrio como fragmento represe
- ntativo del resto de Madrid\, tal vez tomemos un fragmento equivocado. Si 
- queremos que sea un detalle de unas transformaciones mayores\, puede que s
- ea el detalle más deseable. Paco Graco quiere reflexionar sobre todas est
- as cuestiones con su instalación más pequeña y densa hasta la fecha\, e
- specialmente diseñada para las gradas de Infinito\, y que solo podría ve
- rse en un lugar como este.\n\nFragmentos sobrerrepresentados que pretenden
-  ser detalles grotescos de una realidad que supera con creces nuestro ente
- ndimiento. Transformaciones profundas e inevitables\, gobernadas por fuerz
- as invisibles que visibilizan fuerzas históricas tal vez demasiado visibl
- es\, que nos deslumbran con sus nuevos y anodinos rótulos minimalistas\, 
- sus chillones rótulos de IA\, sus nuevos negocios de barrio y sus muchos 
- pisos convertidos en negocios.\n\nNo lo vas a ver\n\nes una propuesta de P
- ACO GRACO para Infinito Delicias con la colaboración de las Ayudas a la C
- reación Contemporánea 2026-2027 del Ayuntamiento de Madrid.\n\nPACO GRAC
- O\n\n(Patrimonio Común de la Gráfica Comercial) es un proyecto de defens
- a y protección del patrimonio gráfico comercial de la ciudad\, gravement
- e amenazado en los últimos tiempos\, entendiendo los antiguos rótulos de
-  los comercios como una parte imprescindible de la memoria de la ciudad: r
- escatando rótulos\, guardan historias de sus comercios\, y memoria colect
- iva de los barrios donde estuvieron. Es un proyecto de Guillermo Borreguer
- o\, Jacobo Cayetano\, Mercedes Moral\, Alberto Nanclares\, Basurama y Zulo
- ark.\n\nhttps://www.infinitodelicias.com/es/agenda/paco-graco-activacion-s
- onora
+DESCRIPTION:Espacio: El Patio\n\nEl sonido de la instalación de PACO GRAC
+ O se activará a las 18:45 y las 19:30 de las siguientes fechas de diciemb
+ re:\n\njueves 10\n\nviernes 11\n\nmartes 15\n\nmiércoles 16\n\njueves 17
+ \n\nviernes 18\n\nmartes 22\n\nmiércoles 23\n\nEsta activación tiene una
+  duración estimada de 3 minutos por pase.\n\nAdemás\, cada 15 minutos\, 
+ durante todo el día\, la instalación se entiende mostrando su juego de l
+ uces.\n\nSobre No lo vas a ver:\n\n«La forma de una ciudad cambia más r
+ ápido\, ay\, que el corazón de un mortal».\n\nBaudelaire se lamentaba d
+ e las transformaciones especulativas y represivas de París en el siglo XI
+ X. Se le olvidó añadir\, vale decir\, que el corazón de una ciudad camb
+ ia más lento que su forma. Arganzuela seguramente sea el distrito que má
+ s ha cambiado en el Madrid del siglo XXI: pasó de ser un polígono indust
+ rial urbano —talleres\, logística\, industrias ligeras\, almacenes— a
+  ser el barrio más deseado para cierto perfil de madrileño. Por el camin
+ o\, cómo no\, fue una tierra mestiza e híbrida\, entre lo castizo y lo m
+ estizo\, convirtiendo sus naves que fueran de autobuses en supermercados y
+  proyectos de arte e innovación social\, como este Infinito Delicias\, qu
+ e celebra su primer año de vida.\n\nLos recientes cambios estéticos e in
+ mobiliarios del barrio\, tal vez\, lo conducen a su destino\, antes de una
+  nueva transformación que sin duda llegará a este arrabal con tridente b
+ arroco. Si tomamos el barrio como fragmento representativo del resto de Ma
+ drid\, tal vez tomemos un fragmento equivocado. Si queremos que sea un det
+ alle de unas transformaciones mayores\, puede que sea el detalle más dese
+ able. Paco Graco quiere reflexionar sobre todas estas cuestiones con su in
+ stalación más pequeña y densa hasta la fecha\, especialmente diseñada 
+ para las gradas de Infinito\, y que solo podría verse en un lugar como es
+ te.\n\nFragmentos sobrerrepresentados que pretenden ser detalles grotescos
+  de una realidad que supera con creces nuestro entendimiento. Transformaci
+ ones profundas e inevitables\, gobernadas por fuerzas invisibles que visib
+ ilizan fuerzas históricas tal vez demasiado visibles\, que nos deslumbran
+  con sus nuevos y anodinos rótulos minimalistas\, sus chillones rótulos 
+ de IA\, sus nuevos negocios de barrio y sus muchos pisos convertidos en ne
+ gocios.\n\nNo lo vas a ver\n\nes una propuesta de PACO GRACO para Infinito
+  Delicias con la colaboración de las Ayudas a la Creación Contemporánea
+  2026-2027 del Ayuntamiento de Madrid.\n\nPACO GRACO\n\n(Patrimonio Común
+  de la Gráfica Comercial) es un proyecto de defensa y protección del pat
+ rimonio gráfico comercial de la ciudad\, gravemente amenazado en los últ
+ imos tiempos\, entendiendo los antiguos rótulos de los comercios como una
+  parte imprescindible de la memoria de la ciudad: rescatando rótulos\, gu
+ ardan historias de sus comercios\, y memoria colectiva de los barrios dond
+ e estuvieron. Es un proyecto de Guillermo Borreguero\, Jacobo Cayetano\, M
+ ercedes Moral\, Alberto Nanclares\, Basurama y Zuloark.\n\nhttps://www.inf
+ initodelicias.com/es/agenda/paco-graco-activacion-sonora
 LOCATION:Infinito Delicias - C. de Juana Dona\, 5\, Arganzuela\, 28045 Mad
  rid
 END:VEVENT
