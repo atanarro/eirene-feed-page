@@ -2,17 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes
-DTSTART;TZID=Europe/Madrid:20261210T110000
-UID:ece677fa576f87a4fbac207dbb62d348988bbce8ddb18de46172bb85e96b36cf
-CATEGORIES:workshop
-DESCRIPTION:Sala 2 | Entradas: https://www.giglon.com/todos?idEvent=estudi
- os-de-cine-diciembre-2026-con-alejandro-mucientes\n\nhttps://artisticmetro
- pol.es/sesion/sala-2-estudios-de-cine-diciembre-2026-con-alejandro-mucient
- es-4/
-LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Recetas en compañía
 DTSTART;TZID=Europe/Madrid:20261211T173000
 DTEND;TZID=Europe/Madrid:20261211T193000
@@ -179,5 +168,20 @@ DESCRIPTION:Sala 2 | Entradas: https://www.giglon.com/todos?idEvent=estudi
  pol.es/sesion/sala-2-estudios-de-cine-diciembre-2026-con-alejandro-mucient
  es-6/
 LOCATION:Artistic Metropol - Cigarreras\, 6\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Taller 'Apex Timing': cuerpo\, movimiento y repertorio
+DTSTART;TZID=Europe/Madrid:20261219T110000
+UID:57083ebfd74daabedc712c5d9a688209b67371673e36f00dff485a4a24794301
+CATEGORIES:workshop
+DESCRIPTION:Una inmersión en el universo de Apex Timing\, de Fonsi López
+ \, a través del cuerpo y el movimiento. El taller propone acercarse al le
+ nguaje coreográfico de la pieza y trabajar fragmentos de su repertorio\, 
+ explorando sus dinámicas\, ritmos y estados corporales. A través de las 
+ diferentes herramientas utilizadas durante el proceso de creación\, inves
+ tigaremos el cuerpo propio de la pieza\, sus impulsos y sus distintas form
+ as de habitar el movimiento.\n\nhttps://www.mataderomadrid.org/programacio
+ n/taller-apex-timing-cuerpo-movimiento-y-repertorio
+LOCATION:Matadero Madrid - Plaza de Legazpi\, 8\, Madrid
 END:VEVENT
 END:VCALENDAR

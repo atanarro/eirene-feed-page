@@ -517,10 +517,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HELNWEIN: mundos invertidos
 DTSTART;TZID=Europe/Madrid:20260325T000000
-DTEND;TZID=Europe/Madrid:20261231T000000
+DTEND;TZID=Europe/Madrid:20261219T000000
 UID:e54198a8b421582fd6cdebbc9137899583eeb0b80939bff1c525908db8a3ec83
 CATEGORIES:exhibition
-DESCRIPTION:SOLO Independencia acoge del 25 de marzo al 31 de diciembre l
+DESCRIPTION:SOLO Independencia acoge del 25 de marzo al 19 de diciembre l
  a primera gran exposición en España del pintor\, fotógrafo y artista d
  e performance austro-irlandés Gottfried Helnwein (Viena\, Austria\, 1948)
  \, maestro del reconocimiento sorpresivo. Reconocido internacionalmente p
@@ -2462,33 +2462,6 @@ DESCRIPTION:Nuevo Teatro Alcalá. Mar-dom. Hasta 31 ene.\n\nhttps://www.m
 LOCATION:Nuevo Teatro Alcalá - Calle de Jorge Juan\, 62\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exposición conmemorativa: Antonio Lamela\, arquitecto 1926-2017
-DTSTART;TZID=Europe/Madrid:20261002T000000
-DTEND;TZID=Europe/Madrid:20261210T000000
-UID:e627d56f15bce891b9596c88a3c0b8bf71d15a3bace6ac36e5a3f54e3057014b
-CATEGORIES:exhibition
-DESCRIPTION:El COAM acoge del 2 de octubre al 10 de diciembre la exposici
- ón Antonio Lamela. Arquitecto 1926–2017\, organizada con motivo del cen
- tenario del nacimiento del arquitecto y en el marco de la XXIII Semana de 
- la Arquitectura. Una muestra que recorre su obra y trayectoria profesional
-  a través de diferentes materiales. La exposición forma parte de las dis
- tintas actividades organizadas para conmemorar el centenario del nacimient
- o de Antonio Lamela (1926–2017) y recordar su figura\, su obra y su tray
- ectoria profesional. A través de una selección de maquetas\, fotografía
- s\, planos y documentación audiovisual\, la muestra propone un recorrido 
- por la carrera del arquitecto y permite acercarse a su producción desde d
- iferentes perspectivas. La presentación de la exposición tendrá lugar e
- l 6 de octubre a las 19:00 horas. Con motivo de esta efeméride también s
- e ha editado un libro de gran formato dedicado a Antonio Lamela\, que reú
- ne una amplia selección de fotografías de sus proyectos. Las iniciativas
-  conmemorativas se completan con el documental Antonio Lamela\, EL VIAJE\,
-  producido por CLARQ FILMS\, cuyo estreno está previsto para diciembre y 
- que aborda la figura del arquitecto desde una perspectiva más cercana y p
- ersonal.\n\nhttps://www.lamela.com/noticia-de-prensa/exposicion-conmemorat
- iva/
-LOCATION:COAM - Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cristina de Suecia. Pasión por la escultura
 DTSTART;TZID=Europe/Madrid:20261006T000000
 DTEND;TZID=Europe/Madrid:20270207T000000
@@ -2709,6 +2682,34 @@ DESCRIPTION:La Sala Mateo Inurria 2 de Fundación Canal acoge del 7 de
  -dante-dore-y-rauschenberg/
 LOCATION:Fundación Canal. Sala Mateo Inurria 2 - Calle de Mateo Inurria\,
   2\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carteles sin palabras (Madrid Gráfica)
+DTSTART;TZID=Europe/Madrid:20261007T000000
+DTEND;TZID=Europe/Madrid:20261213T000000
+UID:638a749a82d2b1dd04507579cc97c43262b10f0b499856078cfac1dd755ffbdb
+CATEGORIES:exhibition
+DESCRIPTION:La Casa del Lector\, en el centro cultural Matadero Madrid\, a
+ coge del 7 de octubre al 13 de diciembre una exposición rganizada por la 
+ asociación Iberoamérica Diseña dentro de la programación de Madrid Gr
+ áfica Abierta 2026. La muestra reúne las obras de sesenta y cuatro dise
+ ñadores\, ilustradores y fotógrafos de distintos países iberoamericanos
+  que han aceptado el reto de comunicar sin recurrir a la tipografía ni al
+  texto escrito. El punto de partida del proyecto consistió en asignar una
+  palabra concreta a cada participante para que la interpretara exclusivame
+ nte a través del lenguaje gráfico. Mediante ilustraciones\, composicione
+ s fotográficas\, iconos y técnicas mixtas\, los carteles prescinden de c
+ ualquier elemento textual\, cediendo todo el protagonismo a la capacidad e
+ vocadora de la imagen y a su fuerza conceptual. La cita\, que coincide con
+  la celebración del 4.º Foro Iberoamericano de Investigación y Diseño
+ \, está coorganizada por el Ayuntamiento de Madrid junto al Foro de Empre
+ sas en el marco de la décima edición de Madrid Gráfica. Con esta inicia
+ tiva\, el certamen vuelve a convertir la ciudad en un punto de encuentro p
+ ara el cartelismo contemporáneo\, explorando las posibilidades de resolve
+ r un cartel prescindiendo del texto y poniendo a prueba los recursos visua
+ les de autores de toda Iberoamérica.\n\nhttps://www.mataderomadrid.org/pr
+ ogramacion/carteles-sin-palabras
+LOCATION:Casa del Lector (Matadero) - Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Arquitectura en fiesta
@@ -5674,35 +5675,6 @@ DESCRIPTION:CaixaForum Madrid acoge del 25 de noviembre al 23 de mayo de
 LOCATION:CaixaForum Madrid - Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Torcido / Aquí y ahora!
-DTSTART;TZID=Europe/Madrid:20261125T000000
-DTEND;TZID=Europe/Madrid:20261210T000000
-UID:5943c0f41aabcb0b4d7864efc83c7100d5223adcb21f778a0f207703aebb6749
-CATEGORIES:exhibition
-DESCRIPTION:El espacio cultural Hilo Rojo\, localizado en Carabanchel\, ac
- oge del 25 de noviembre al 10 de diciembre Torcido y Aquí y ahora!\, dos 
- exposiciones de arte contemporáneo latinoamericano integradas en el Festi
- val +LATINA. Ambas propuestas forman parte del Programa Acelerador para Ar
- tistas Latinoamericanos en Madrid (PAAL)\, impulsado por Boom! Art Communi
- ty para apoyar el trabajo y la difusión de creadores de América Latina e
- n España. La primera muestra\, Torcido\, está firmada por el artista y f
- otoperiodista colombiano Camilo Rozo y comisariada por Íñigo R. Román. 
- El proyecto parte de fotografías intervenidas y transformadas para señal
- ar las consecuencias de la corrupción y el abandono institucional en las 
- obras públicas de Colombia. Por otra parte\, Aquí y ahora! es una exposi
- ción colectiva comisariada por Elena Gómez Menéndez que reúne diez tra
- bajos desarrollados en la edición 2026 de este programa. En ella particip
- an Javier Arango Garfias\, Colectivo Amazonas\, Paula Carmona Araya\, Fabi
- ola Cedillo Crespo\, Lucía Coz\, Héctor Onel Guevara\, Maikel Sotomayor
- \, David Alfonso Suárez\, Armando Tanús y Rocío Valdivieso\, con piezas
-  que tratan cuestiones como la identidad\, el desarraigo y la relación co
- n el territorio. Una oportunidad para acercarse a Carabanchel y conocer el
-  trabajo reciente de once propuestas artísticas latinoamericanas en dos e
- xposiciones simultáneas.\n\nhttps://espaciohilorojo.com/
-LOCATION:Madrid - C. Valentín Llaguno\, 30\, Carabanchel\, 28019 Madrid\,
-  España\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Instante\, tan claro. Ecos del 27 en el arte último
 DTSTART;TZID=Europe/Madrid:20261126T000000
 DTEND;TZID=Europe/Madrid:20270307T000000
@@ -5761,11 +5733,11 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Crafting reality
 DTSTART;TZID=Europe/Madrid:20261126T000000
-DTEND;TZID=Europe/Madrid:20261216T000000
+DTEND;TZID=Europe/Madrid:20261213T000000
 UID:ae3cafb9566630971628a5df963517cbea0e79b69b70e1add3bddca3efff314e
 CATEGORIES:exhibition
 DESCRIPTION:El espacio Central de Diseño localizado en Matadero Madrid ac
- oge del 26 de noviembre al 16 de diciembre la exposición Crafting Reality
+ oge del 26 de noviembre al 13 de diciembre la exposición Crafting Reality
  : en busca de hábitats alternativos\, una muestra dedicada a la creación
   artesanal y al diseño contemporáneo procedente de Polonia. Tras su paso
   por el certamen València Design Fest\, el proyecto llega a la capital ba
@@ -5786,7 +5758,7 @@ DESCRIPTION:El espacio Central de Diseño localizado en Matadero Madrid ac
  agistrales con creadores participantes como Aleksander Oniszh y Monika Dą
  browska-Picewicz.\n\nhttps://www.dimad.org/agenda/crafting-reality-en-busc
  a-de-habitats-alternativos
-LOCATION:Matadero Madrid - Madrid
+LOCATION:Matadero Madrid - Pl. de Legazpi\, 8\,\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Escenas de fuego y llanto. El cine y la Guerra Civil española
@@ -6184,6 +6156,37 @@ DESCRIPTION:El Centro Cultural de China en Madrid alberga del 3 de diciemb
 LOCATION:Centro Cultural de China en Madrid - Madrid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ultramaro Aurum
+DTSTART;TZID=Europe/Madrid:20261203T000000
+DTEND;TZID=Europe/Madrid:20261227T000000
+UID:68198f5bd300df4b68dcca0c9bdcb85a4d174c63829e74026c79824750903173
+CATEGORIES:exhibition
+DESCRIPTION:El Centro Cultural Casa de Vacas\, situado en el Parque de El 
+ Retiro\, acoge del 3 al 27 de diciembre Ultramaro Aurum\, la primera expos
+ ición antológica de Pedro Ramón Jiménez\, que firma sus cuadros bajo e
+ ste nombre artístico. Con más de cincuenta años de trabajo como anticua
+ rio y galerista especializado en arte gótico\, renacentista y manierista
+ \, además de ser cofundador de la galería madrileña Theotokopoulos\, Pe
+ dro Ramón Jiménez reúne por primera vez en una muestra de 98 pinturas r
+ ealizadas a lo largo de su vida. Tras décadas pintando en privado y cinco
+  años desde su salida al circuito de galerías y ferias internacionales\,
+  el autor presenta un trabajo que él mismo define como psicoplasticismo. 
+ Su método de trabajo parte sin bocetos previos y se apoya en ideas tomada
+ s de los sistemas complejos\, la neuroestética y el estudio de la conscie
+ ncia. Al principio deja que el color y el gesto aparezcan de forma espont
+ ánea sobre el lienzo hasta que empiezan a surgir rostros\, cabezas y figu
+ ras humanas dentro de otras formas\, a partir de ahí aplica su conocimien
+ to técnico del dibujo y el color para terminar de dar forma a cada pieza.
+  Además de ver las 98 obras colgadas\, el público participa también act
+ ivamente en la exposición escribiendo en una hoja el título que le sugie
+ re cada cuadro\, aportando así su propia lectura al pintor. Como parte de
+  la exposición\, el artista ha instalado un pequeño estudio en el centro
+  de la sala donde pinta cada día ante los asistentes y charla con quienes
+  se acercan a ver el proceso en directo.\n\nhttps://apintoresyescultores.e
+ s/ultramaro-aurum-psicoplasticismo-en-la-casa-de-vacas/
+LOCATION:Centro Cultural Casa de Vacas - Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Adoración de los Reyes Magos. Anton van Dyck
 DTSTART;TZID=Europe/Madrid:20261204T000000
 DTEND;TZID=Europe/Madrid:20270124T000000
@@ -6344,45 +6347,6 @@ DESCRIPTION:La galería Bowman Hal del espacio SOLO CSV alberga del 10 de
 LOCATION:SOLO CSV - Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Se abre el telón: En boca de artista 4
-DTSTART;TZID=Europe/Madrid:20261210T183000
-UID:96b6b0f05d0e09491b178d3d594ccb29be6ec86de7496c21a4d1a5b9a0ca2417
-CATEGORIES:exhibition
-DESCRIPTION:En esta segunda sesión en la que participan los residentes de
-  medioambiente\, las conversaciones girarán en torno a las aproximaciones
-  diversas a la intervención humana que configura el paisaje o los ecosist
- emas del agua. Sofía Tudela y Miguel Alejos acompañados por Claudia Rodr
- íguez Ponga conversarán sobre la conformación y naturalización de un p
- aisaje: ¿cómo se hace y deshace un paisaje? Ambos artistas trabajan actu
- almente de forma situada a partir de territorios que conocen bien: una zon
- a de olivares en la Sierra de las Villas\, en Jaén y el paraje actualment
- e protegido de la Devesa del Saler\, en la Albufera\, Valencia. En el caso
-  de Sofía Tudela\, esta se pregunta por el origen del olivar\, relacionan
- do la geometría de ese paisaje con su industrialización y zambulléndose
-  en las actuales dinámicas de explotación del paisaje. Por otra parte\, 
- Miguel Alejos investiga una zona marcada por un proyecto franquista que qu
- edó suspendido cuando se logró\, a finales de los setenta\, detener su e
- jecución\, dejando\, no obstante\, una laguna artificial hoy repoblada po
- r los flamencos\, varias torres de apartamentos habitados y un hotel aband
- onado. Ambos paisajes son umbrales entre lo natural y lo cultural: ¿cuál
-  es su nueva naturaleza social o política? Juan Pablo Pacheco y Carlos Mo
- nleón conversarán junto a la artista\, docente e investigadora Bárbara 
- Fluxá. Ambos artistas exploran las relaciones entre los cuerpos de agua y
-  las huellas de su explotación humana\, dando voz a ríos\, embalses y ac
- uíferos para hacer emerger las memorias\, conflictos y transformaciones q
- ue atraviesan sus territorios. A través de instalaciones y narrativas aud
- iovisuales\, los artistas proponen formas de escucha y subjetivación que 
- desbordan la comprensión moderna del agua como recurso para hacer emerger
-  sus dimensiones ecológicas\, políticas\, históricas y fenomenológicas
- . Sus trabajos articulan así una hidropoética que entrelaza contaminaci
- ón\, intervención técnica\, transformación territorial\, especies inva
- soras\, luchas vecinales y resistencia ecosistémica para imaginar otras f
- ormas de relación futura con los mundos acuáticos y los ecosistemas que 
- los sostienen.\n\nhttps://www.mataderomadrid.org/programacion/se-abre-el-t
- elon-en-boca-de-artista-4
-LOCATION:Matadero Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:La ciudad que late bajo las ruinas. Miquel Navarro en el MAN
 DTSTART;TZID=Europe/Madrid:20261211T000000
 DTEND;TZID=Europe/Madrid:20270328T000000
@@ -6438,16 +6402,33 @@ DESCRIPTION:El Museo Nacional de Artes Decorativas acoge del 11 de diciemb
 LOCATION:Museo Nacional de Artes Decorativas - Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:"El Arte de Juntarnos"
-DTSTART;TZID=Europe/Madrid:20261211T190000
-DTEND;TZID=Europe/Madrid:20261211T190000
-UID:118698617ce040c5bf02b0065c445d12904418e7da15b2b9698e5a7001e90a86
+SUMMARY:Carne y arena. Alejandro G. Iñárritu
+DTSTART;TZID=Europe/Madrid:20261212T000000
+DTEND;TZID=Europe/Madrid:20270214T000000
+UID:d5cfdbfbcd9a9d2301549fb8ef5c46e5841bc65373713aa1491c3f12d14b17a6
 CATEGORIES:exhibition
-DESCRIPTION:Exposición. \n\n\n\n\n\n\n\n\n\nUna exposición con manteles 
- hechos un cuadro. Academia Iberoamericana de Gastronomía (AIBG) Sala Anse
- lma.19:00 a 21.00.\n\nhttps://ateneodemadrid.com/evento/el-arte-de-juntarn
- os/
-LOCATION:Ateneo de Madrid - C. del Prado\, 21\, Madrid
+DESCRIPTION:La premiada instalación de realidad virtual creada por el dir
+ ector mexicano Alejandro G. Iñárritu estará disponible en Espacio Funda
+ ción Telefónica desde el 12 de diciembre al 14 de febrero. A través de 
+ una experiencia inmersiva individual\, la obra sitúa a los visitantes en
+  el centro de un fragmento del viaje de personas migrantes y refugiadas ce
+ ntroamericanas y mexicanas\, invitándoles a experimentar una vivencia que
+  trasciende la observación para convertirse en presencia. La instalación
+ \, presentada en el Festival de Cannes y galardonada con un Oscar® especi
+ al en 2017 por su contribución pionera al lenguaje narrativo y a la exper
+ iencia inmersiva\, está basada en testimonios reales y ha sido creada c
+ on tecnología inmersiva de vanguardia. En ella se difuminan los límites 
+ entre espectador y protagonista\, proponiendo una reflexión profunda sobr
+ e la empatía\, la identidad y la condición humana y transformando la ma
+ nera de entender la narración en realidad virtual. Ha sido exhibida en al
+ gunos de los principales espacios culturales del mundo. La experiencia dur
+ a en torno a 20 minutos\, y contará con varias estaciones de realidad vir
+ tual. Alejandro G. Iñárritu es director\, guionista y productor mexicano
+ . Reconocido internacionalmente por películas como Amores Perros\, 21 Gra
+ ms\, Babel\, Biutiful\, Birdman y The Revenant\, ha recibido cinco premios
+  Oscar®.\n\nhttps://espacio.fundaciontelefonica.com/evento/carne-y-arena-
+ alejandro-g-inarritu/
+LOCATION:Espacio Fundación Telefónica - Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:"Persona": Javier Alonso (fotografía) y Juanjo Martínez (escultu
@@ -6913,6 +6894,35 @@ DESCRIPTION:La Sala Canal de Isabel II de la Comunidad de Madrid acoge del
  \nhttps://phe.es/exposicion/manual-de-un-distraido/
 LOCATION:Sala Canal de Isabel II de la Comunidad de Madrid - Calle de Sant
  a Engracia\, 125\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Insólitas maravillas. Curiosidades y rarezas en las Colecciones R
+ eales
+DTSTART;TZID=Europe/Madrid:20261223T000000
+DTEND;TZID=Europe/Madrid:20270328T000000
+UID:6e43b50fce8329c2d322408c03fd33b3573b25954bdf80de0b1f08a5151b64c1
+CATEGORIES:exhibition
+DESCRIPTION:La Galería de las Colecciones Reales presenta del 23 de dicie
+ mbre al 28 de marzo una exposición temporal que repasa la afición de la 
+ monarquía española por reunir objetos raros\, poco habituales o sorprend
+ entes a lo largo de cinco siglos. Inspirada en los antiguos gabinetes de c
+ uriosidades europeos\, la exposición plantea cómo sería esa gran cámar
+ a de maravillas que la corona española nunca llegó a levantar en un úni
+ co espacio físico. Durante siglos\, los distintos monarcas fueron acumula
+ ndo piezas únicas llegadas de territorios y culturas muy diversas que ser
+ vían al mismo tiempo como herramienta de estudio\, muestra de prestigio y
+  símbolo de poder. El recorrido está dividido en cinco bloques temático
+ s que ordenan estos fondos según lo que representan\, la exhibición del 
+ poder\, la atracción por lo desconocido\, el contacto con otros lugares d
+ el mundo\, la observación de la naturaleza y la reflexión en torno a la 
+ muerte. De este modo\, el recorrido permite acercarse a una faceta menos c
+ onocida de los fondos reales\, poniendo el foco en piezas que llamaban la 
+ atención por su origen lejano\, su dificultad técnica o su aspecto fuera
+  de lo común. Una oportunidad para descubrir las piezas más curiosas y p
+ oco habituales de Patrimonio Nacional en la Galería de las Colecciones Re
+ ales.\n\nhttps://www.galeriadelascoleccionesreales.es/exposicion/insolitas
+ -maravillas-curiosidades-y-rarezas-en/6c20b288-731e-0860-03a7-1ca104d9403a
+LOCATION:Galería de las Colecciones Reales - Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bolas de lana navideñas x Paisanaje
