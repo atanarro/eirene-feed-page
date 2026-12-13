@@ -2,47 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:Pelísky
-DTSTART;TZID=Europe/Madrid:20261212T173000
-UID:f2201ccfac5fb47a9c78a9c40772e5fec03233af79b917e9516d0234946a51a5
-CATEGORIES:cinema
-DESCRIPTION:Fecha y Hora: Sábado 12 de diciembre a las 17:30h (Sala 1. FI
- LMOTECA JR.) *Aunque las entradas aparezcan como agotadas en web\, pueden 
- adquirirse en taquilla entradas para las sesiones del día (de 17h a 20h)
- \n\nRelease year: 1999\n\nOriginal language: CS\n\nhttps://entradasfilmote
- ca.sacatuentrada.es/es/productos/descripcion/pelisky-12-dic
-LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
- id
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Romancero marroquí
-DTSTART;TZID=Europe/Madrid:20261212T190000
-UID:a1e6137c99b0f53073cfa7bd5ac43e03045f3da16ad863504e9fbd0273fb4466
-CATEGORIES:cinema
-DESCRIPTION:Fecha y Hora: Sábado 12 de diciembre a las 19:00h (Sala 2. GU
- ERRA CIVIL. 90 AÑOS) *Aunque las entradas aparezcan como agotadas en web
- \, pueden adquirirse en taquilla entradas para las sesiones del día (de 1
- 7h a 20h)\n\nRelease year: 1939\n\nOriginal language: ES\n\nhttps://entrad
- asfilmoteca.sacatuentrada.es/es/productos/descripcion/romancero-marroqui-1
- 2-dic
-LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
- id
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gipsy Queen
-DTSTART;TZID=Europe/Madrid:20261212T203000
-UID:17e01fd1fe7179db6379c66f7ea57a3e55ceebf47849065adc19f651e0c66d0c
-CATEGORIES:cinema
-DESCRIPTION:Fecha y Hora: Sábado 12 de diciembre a las 20:30h (Sala 1. O 
- DIKHIPEN. PLURALIDAD GITANA) *Aunque las entradas aparezcan como agotadas 
- en web\, pueden adquirirse en taquilla entradas para las sesiones del día
-  (de 17h a 20h)\n\nRelease year: 2019\n\nOriginal language: DE\n\nhttps://
- entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/gipsy-queen-12
- -dic
-LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
- id
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Naquerar
 DTSTART;TZID=Europe/Madrid:20261213T173000
 UID:e9b3a80009cf1e3d56cbd3706676c63b1fd60775cdb31ec4825fc40a7332343a
@@ -402,6 +361,34 @@ DESCRIPTION:Fecha y Hora: Sábado 26 de diciembre a las 20:30h (Sala 1. CL
  esiones del día (de 17h a 20h)\n\nOriginal title: The Beguiled\n\nRelease
   year: 1971\n\nOriginal language: EN\n\nhttps://entradasfilmoteca.sacatuen
  trada.es/es/productos/descripcion/el-seductor-26-dic
+LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Libertarias
+DTSTART;TZID=Europe/Madrid:20261227T173000
+UID:759c8cd1b75ef839dae810df39130c8ca16cd222a60e118a8bf78be6692bbddc
+CATEGORIES:cinema
+DESCRIPTION:Fecha y Hora: Domingo 27 de diciembre a las 17:30h (Sala 1. GU
+ ERRA CIVIL. 90 AÑOS) *Aunque las entradas aparezcan como agotadas en web
+ \, pueden adquirirse en taquilla entradas para las sesiones del día (de 1
+ 7h a 20h)\n\nRelease year: 1996\n\nOriginal language: ES\n\nhttps://entrad
+ asfilmoteca.sacatuentrada.es/es/productos/descripcion/libertarias-27-dic
+LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Un botín de 500.000 dólares
+DTSTART;TZID=Europe/Madrid:20261227T203000
+UID:ef1cd3810f474a94d3c5ba68ce9333c4e0aef9a9446acb540ebd343060f3e94d
+CATEGORIES:cinema
+DESCRIPTION:Fecha y Hora: Domingo 27 de diciembre a las 20:30h (Sala 1. CL
+ INT EASTWOOD. ROSTROS Y RASTROS DE AMÉRICA) *Aunque las entradas aparezca
+ n como agotadas en web\, pueden adquirirse en taquilla entradas para las s
+ esiones del día (de 17h a 20h)\n\nOriginal title: Thunderbolt and Lightfo
+ ot\n\nRelease year: 1974\n\nOriginal language: EN\n\nhttps://entradasfilmo
+ teca.sacatuentrada.es/es/productos/descripcion/un-botin-de-500-000-dolares
+ -27-dic
 LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
  id
 END:VEVENT
