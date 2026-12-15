@@ -2,26 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:12 cortometrajes
-DTSTART;TZID=Europe/Madrid:20261214T190000
-UID:7dba8d9f6d73e371d39250074785cba4c790afa51fa936de519090f51bc8765f
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
- /programacion/programa-no-1-12-cortometrajes
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:15 cortometrajes
-DTSTART;TZID=Europe/Madrid:20261214T210000
-UID:563f18df53a9380c58e3b4acecd1862a0fb70be619d9a25279d9a8170104c315
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
- /programacion/programa-no-2-15-cortometrajes
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Relatos de los relatos. Historias y genealogías de las músicas e
  xperimentales y el arte sonoro en España
 DTSTART;TZID=Europe/Madrid:20261215T180000
@@ -327,7 +307,7 @@ DESCRIPTION:Adela\, una artista sonora mexicana\, viaja desde la selva has
  a muerte\, la realidad se fractura. La travesía de Adela se transforma en
   un viaje íntimo hacia la casa de su infancia. Lejos de los árboles es u
  na historia llena de historias sobre la fragilidad de la existencia y la n
- ecesidad de recordar\, escuchar y amar.\n\nRelease year: 1972\n\nOriginal 
+ ecesidad de recordar\, escuchar y amar.\n\nRelease year: 2026\n\nOriginal 
  language: ES\n\nhttps://www.cinetecamadrid.com/programacion/lejos-de-los-a
  rboles-1
 LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
@@ -386,7 +366,7 @@ DESCRIPTION:Adela\, una artista sonora mexicana\, viaja desde la selva has
  a muerte\, la realidad se fractura. La travesía de Adela se transforma en
   un viaje íntimo hacia la casa de su infancia. Lejos de los árboles es u
  na historia llena de historias sobre la fragilidad de la existencia y la n
- ecesidad de recordar\, escuchar y amar.\n\nRelease year: 1972\n\nOriginal 
+ ecesidad de recordar\, escuchar y amar.\n\nRelease year: 2026\n\nOriginal 
  language: ES\n\nhttps://www.cinetecamadrid.com/programacion/lejos-de-los-a
  rboles-1
 LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
@@ -418,7 +398,7 @@ DESCRIPTION:Adela\, una artista sonora mexicana\, viaja desde la selva has
  a muerte\, la realidad se fractura. La travesía de Adela se transforma en
   un viaje íntimo hacia la casa de su infancia. Lejos de los árboles es u
  na historia llena de historias sobre la fragilidad de la existencia y la n
- ecesidad de recordar\, escuchar y amar.\n\nRelease year: 1972\n\nOriginal 
+ ecesidad de recordar\, escuchar y amar.\n\nRelease year: 2026\n\nOriginal 
  language: ES\n\nhttps://www.cinetecamadrid.com/programacion/lejos-de-los-a
  rboles-1
 LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
@@ -560,6 +540,46 @@ CATEGORIES:cinema
 DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
  91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
  /programacion/george-harrison-living-material-world
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Los Teleñecos en Cuento de Navidad
+DTSTART;TZID=Europe/Madrid:20261229T180000
+UID:3e9d48ccf2a76c3cd761dadbfe407e1068d57ea37cd6db1226d8641d5f4f0c65
+CATEGORIES:cinema
+DESCRIPTION:Los personajes de los Teleñecos cuentan su versión del clás
+ ico cuento de Charles Dickens. El avaro Mr. Scrooge\, interpretado por Mic
+ hael Caine\, recibe la visita de unos fantasmas en Nochebuena y es transpo
+ rtado a su pasado\, presente y futuro\, viendo un panorama muy poco alenta
+ dor...\n\nOriginal title: The Muppet Christmas Carol\n\nRelease year: 1992
+ \n\nOriginal language: EN\n\nAudio: Doblada ES\n\nhttps://www.cinetecamadr
+ id.com/programacion/los-telenecos-en-cuento-de-navidad
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:George Harrison: Living in the Material World
+DTSTART;TZID=Europe/Madrid:20261229T190000
+UID:f66771743eeadf7999bf534d8e5345deddbe2a09852bc187db669357672c0ad1
+CATEGORIES:cinema
+DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
+ 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
+ /programacion/george-harrison-living-material-world
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cuento de invierno
+DTSTART;TZID=Europe/Madrid:20261229T200000
+UID:e5e4181a8e78a0d443c9add550f05e8988190e2c5af6dc6b474145718bfd1a1e
+CATEGORIES:cinema
+DESCRIPTION:Durante unas vacaciones estivales\, Felicia y Charles tienen u
+ n apasionado romance\, pero debido a una confusión de direcciones pierden
+  el contacto. Cinco años después\, en Navidad\, Felicia vive en París c
+ on su madre y con su hija nacida nueve meses después de aquel verano. En 
+ su vida sentimental\, Felicia duda entre Maxence\, un peluquero\, y Loïc
+ \, un joven librero intelectual\, pero es incapaz de comprometerse con nin
+ guno de ellos porque no puede olvidar a su antiguo amor.\n\nOriginal title
+ : Winter's Tale\n\nRelease year: 2014\n\nOriginal language: EN\n\nAudio: V
+ OSE\n\nhttps://www.cinetecamadrid.com/programacion/cuento-de-invierno
 LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
 END:VEVENT
 END:VCALENDAR

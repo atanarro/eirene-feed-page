@@ -1,5 +1,5 @@
 Eirene feed debug
-Total events: 34
+Total events: 36
 
 [1] Menú cerrado
   id: 0a9d9a2712c6d0c110320b00636c2e194e776fd8bcd5cd51dc8a020a815d69e7
@@ -65,7 +65,7 @@ Total events: 34
   location: Teatro del Barrio - Calle de Zurita, 20, Madrid
   coordinates: 40.4096081, -3.699174
   url: https://teatrodelbarrio.com/desde-1976-contigo-sahara/
-  description: ¡Ya solo quedan 2 plazas!
+  description: Programación en Teatro del Barrio
 
 [7] Solo quería bailar
   id: d9324a04d5bd7a7abe222a96990ce11ead558fb75b8762af7c7980f40c397a50
@@ -173,7 +173,7 @@ El mar no se detiene.
   location: Teatro del Barrio - Calle de Zurita, 20, Madrid
   coordinates: 40.4096081, -3.699174
   url: https://teatrodelbarrio.com/mongoliashow/
-  description: Disponible
+  description: ¡Ya solo quedan 29 plazas!
 
 [15] La diatriba del perro
   id: bd86df2fd43bd85e768fc4dd4350df9ae19a402b3328490dc8e7b3e39a2fa746
@@ -389,7 +389,7 @@ El mar no se detiene.
   location: Teatro del Barrio - Calle de Zurita, 20, Madrid
   coordinates: 40.4096081, -3.699174
   url: https://teatrodelbarrio.com/cena-de-amigos-en-nochevieja/
-  description: Disponible
+  description: ¡Ya solo quedan 25 plazas!
 
 [31] Los que hablan
   id: 950483c52cbebe89fa5cca410f979d5c58631df161b474b83d10af5e26c138f2
@@ -434,3 +434,25 @@ El mar no se detiene.
   coordinates: 40.3920606, -3.6978319
   url: https://tienda.madrid-destino.com/es/nave-10/copiar/
   description: Desde 11,50 €
+
+[35] Oniro
+  id: 1d05f2c3c5056bef3312187a3f4ecc669f80197dfc0a1cf3bb6e1d6483d9ac8b
+  start: 2026-12-29T18:00:00+01:00
+  end: 2026-12-29T18:00:00+01:00
+  category: theater
+  source: dramatico_inaem
+  location: Teatro Valle-Inclán - Plaza de Lavapies, Madrid
+  coordinates: 40.4080471, -3.7003217
+  url: https://dramatico.inaem.gob.es/evento/oniro/
+  description: Función matinal: 2, 3 y 5 ENE 2027 a las 12:00
+
+[36] Hoy tengo algo que hacer
+  id: 9892bf2614dc3f66e08c713c365ff68f7928cbf224b4e1744c8d4506fdc4804b
+  start: 2026-12-29T19:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/hoy-tengo-algo-que-hacer/
+  description: Disponible
