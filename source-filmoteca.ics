@@ -2,33 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:Función de noche
-DTSTART;TZID=Europe/Madrid:20261215T173000
-UID:1d135ea9312aea2888bc6d7c401d9304b282e4019174e86f0b8a8c5ceae8130e
-CATEGORIES:cinema
-DESCRIPTION:Fecha y Hora: Martes 15 de diciembre a las 17:30h (Sala 1. OTR
- AS SESIONES) *Aunque las entradas aparezcan como agotadas en web\, pueden 
- adquirirse en taquilla entradas para las sesiones del día (de 17h a 20h)
- \n\nRelease year: 1981\n\nOriginal language: ES\n\nhttps://entradasfilmote
- ca.sacatuentrada.es/es/productos/descripcion/funcion-de-noche-15-dic
-LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
- id
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El perro que no calla
-DTSTART;TZID=Europe/Madrid:20261215T190000
-UID:26a2c4213bcc766840ce8f441903ec12fa888dca0e16ff711ba37208cbff54aa
-CATEGORIES:cinema
-DESCRIPTION:Fecha y Hora: Martes 15 de diciembre a las 19:00h (Sala 2. EL 
- PRESENTE EN ESCENA. CINE ARGENTINO DEL SIGLO XXI) *Aunque las entradas apa
- rezcan como agotadas en web\, pueden adquirirse en taquilla entradas para 
- las sesiones del día (de 17h a 20h)\n\nRelease year: 2021\n\nOriginal lan
- guage: ES\n\nhttps://entradasfilmoteca.sacatuentrada.es/es/productos/descr
- ipcion/el-perro-que-no-calla-15-dic
-LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
- id
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:La libertad
 DTSTART;TZID=Europe/Madrid:20261216T173000
 UID:206aaa9940c798dcaec0497c9c40dd9b1a85a407d68af3fee137df5c2e2b5e15
@@ -389,6 +362,48 @@ DESCRIPTION:Fecha y Hora: Martes 29 de diciembre a las 20:30h (Sala 1. ARC
   del día (de 17h a 20h)\n\nRelease year: 1963\n\nOriginal language: ES\n
  \nhttps://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/occi
  dente-y-sabotaje-29-dic
+LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bajo los techos de París
+DTSTART;TZID=Europe/Madrid:20261230T173000
+UID:52c23bd48706c71d396e3579809695ec57181d581e218062d28b0e894c816272
+CATEGORIES:cinema
+DESCRIPTION:Fecha y Hora: Miércoles 30 de diciembre a las 17:30h (Sala 1.
+  ¡AL HOLLYWOOD PARISINO! MULTIVERSIONES EN LA II REPÚBLICA) *Aunque las 
+ entradas aparezcan como agotadas en web\, pueden adquirirse en taquilla en
+ tradas para las sesiones del día (de 17h a 20h)\n\nOriginal title: Sous l
+ es toits de Paris\n\nRelease year: 1930\n\nOriginal language: FR\n\nhttps:
+ //entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/bajo-los-tec
+ hos-de-paris-30-dic
+LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Función de noche
+DTSTART;TZID=Europe/Madrid:20261230T190000
+UID:2812e09db80694f56eef9fdd69120cc572322333039f54af6f8256e7d20a03d4
+CATEGORIES:cinema
+DESCRIPTION:Fecha y Hora: Miércoles 30 de diciembre a las 19:00h (Sala 2.
+  OTRAS SESIONES) *Aunque las entradas aparezcan como agotadas en web\, pue
+ den adquirirse en taquilla entradas para las sesiones del día (de 17h a 2
+ 0h)\n\nRelease year: 1981\n\nOriginal language: ES\n\nhttps://entradasfilm
+ oteca.sacatuentrada.es/es/productos/descripcion/funcion-de-noche-30-dic
+LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:El libro de imágenes
+DTSTART;TZID=Europe/Madrid:20261230T203000
+UID:2ac677242d5a2008b833df4d71c88b73273e61308aa8b7bc47a9227fc74e0060
+CATEGORIES:cinema
+DESCRIPTION:Fecha y Hora: Miércoles 30 de diciembre a las 20:30h (Sala 1.
+  UNIVERSO GODARD) *Aunque las entradas aparezcan como agotadas en web\, pu
+ eden adquirirse en taquilla entradas para las sesiones del día (de 17h a 
+ 20h)\n\nOriginal title: Le Livre d'image\n\nRelease year: 2018\n\nOriginal
+  language: FR\n\nhttps://entradasfilmoteca.sacatuentrada.es/es/productos/d
+ escripcion/el-libro-de-imagenes-30-dic
 LOCATION:Filmoteca Espanola - Cine Dore - Calle de Santa Isabel\, 3\, Madr
  id
 END:VEVENT

@@ -2,47 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:La buena vecindad: la librería es un regalo
-DTSTART;TZID=Europe/Madrid:20261215T190000
-DTEND;TZID=Europe/Madrid:20261215T210000
-UID:547607dda28bc7aade06cb6e8e02620a1a08aee55a4c8c4a36043a398d3b9456
-CATEGORIES:talk
-DESCRIPTION:Espacio: El Estudio\n\n«\n\nLa buena vecindad: lecturas de pa
- tio\n\n» es un programa sobre distintas maneras de hacer cosas con libros
-  y otras publicaciones. Vamos a trabajar a partir de los libros que se pue
- den encontrar en la librería de Infinito Delicias. Los leeremos\, les har
- emos ocupar todo el edificio y salir a la calle.\n\nLa mejor manera de que
-  los libros hablen entre sí y con su entorno es invitándoles a formar pa
- rte de una bibliografía. Queremos crear bibliografías caminadas\, contad
- as\, convertidas en instalación\, en merienda\, en ramo de flores o en ch
- arla.\n\nA partir de esos encuentros entre lo escrito\, lo publicado y lo 
- vivido esperamos poder acompañar otras formas de pensar sobre lo que nos 
- importa.\n\nA caballo regalado no le mires el diente. Las bibliografías s
- on un regalo que se lanza hacía el futuro en busca de cuerpos deseantes. 
- Nosotras\, Selina y Javi\, regalaremos un grupo de títulos librescos y la
- s participantes los convertirán en regalos para otres. Vamos a entretener
- nos con papeles para envolver con primor\, vamos a leer juntas\, que es lo
-  que más nos gusta\, cachitos de textos y nos entregaremos a ofrendar a l
- as amigas visibles.\n\nVeniros el martes 15 de diciembre\, de 7 a 9 de la 
- tarde\, habrá regalo sorpresa y experimentaremos con hacer presentes en e
- l instante. Santa Rita\, Rita\, Rita\, lo que se da no se quita.\n\nSelina
-  Blasco\n\nes profesora de Historia del Arte en la Facultad de Bellas Arte
- s de la Universidad Complutense de Madrid. Dar clase en esta facultad\, al
- go que empezó por azar\, ha marcado su forma de estar junto al arte y los
-  artistas. Estudia y escribe\, muchas veces en compañía\, sobre investig
- ación artística\, universidad\, peculiaridades de los museos y materiali
- dades relacionadas con los libros y lo textil.\n\nJavier Pérez Iglesias\n
- \naka\n\n@javibiblio\n\n\, es bibliokupa y médium bibliotecaria. Concibe 
- la biblioteca como una obra de arte colectiva e inacabada. Su contacto y 
- «sobeteo» con las prácticas artísticas ha generado unas maneras de esc
- ribir\, leer\, editar\, publicar y hacer cosas con libros en las que la ex
- posición\, la instalación y la performance se convierten en técnicas bi
- bliotecarias.\n\nhttps://www.infinitodelicias.com/es/agenda/la-buena-vecin
- dad-lecturas-de-patio
-LOCATION:Infinito Delicias - C. de Juana Dona\, 5\, Arganzuela\, 28045 Mad
- rid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:¿Quiénes fueron las Beguinas?
 DTSTART;TZID=Europe/Madrid:20261216T190000
 DTEND;TZID=Europe/Madrid:20261216T190000
@@ -270,7 +229,7 @@ DTEND;TZID=Europe/Madrid:20261217T120000
 UID:80d5d776b7350e24d8d11677109399916e74e1eb368169c674d9abecc04830bf
 CATEGORIES:talk
 DESCRIPTION:Sección de Derechos Civiles. Presenta: Isabel Cadenas Cañón
- . Intervienen: Sophie Baby\, Josefa Mesa\, Javier Almazán yPedro Pastor 
+ . Intervienen: Sophie Baby\, Josefa Mesa\, Javier Almazán y Pedro Pastor 
  – música. Cátedra Mayor. 12:00.\n\nhttps://ateneodemadrid.com/evento/h
  omenaje-al-colectivo-olvidados-de-la-transicion/
 LOCATION:Ateneo de Madrid - C. del Prado\, 21\, Madrid
@@ -384,6 +343,19 @@ LOCATION:Infinito Delicias - C. de Juana Dona\, 5\, Arganzuela\, 28045 Mad
  rid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Entender el mundo a través del mejor periodismo global. La visió
+ n de "Página Internacional"
+DTSTART;TZID=Europe/Madrid:20261217T190000
+DTEND;TZID=Europe/Madrid:20261217T190000
+UID:d8c42be711e703913a1b314dab09f9dc0db3f72552954decb603632381712ef5
+CATEGORIES:talk
+DESCRIPTION:Sección de Comunicación. Intervienen: Lourdes Lancho. Mario 
+ Roehrich. Xavier Orri. Sala Ramón y Cajal. 19:00.\n\nhttps://ateneodemadr
+ id.com/evento/entender-el-mundo-a-traves-del-mejor-periodismo-global-la-vi
+ sion-de-pagina-internacional/
+LOCATION:Ateneo de Madrid - C. del Prado\, 21\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:"Las Cervantas"
 DTSTART;TZID=Europe/Madrid:20261217T193000
 DTEND;TZID=Europe/Madrid:20261217T193000
@@ -402,9 +374,9 @@ UID:d75c4224bdcc0dffeecd8dbb14f3deebf65ddc120f4f05f85389f6174a64afb1
 CATEGORIES:talk
 DESCRIPTION:Charla-coloquio y encuentro navideño. \n \nAgrupación Justic
  ia y Cultura\, Casa de Úbeda y Asociación Justicia y Opinión. Intervien
- en: Antonio Almagro García Mariano y José Herrador Guardia.. Salón Ciud
- ad de Úbeda. 19:30.\n\nhttps://ateneodemadrid.com/evento/la-epifania-en-e
- l-arte/
+ en: Antonio Almagro García y Mariano José Herrador Guardia. Salón Ciuda
+ d de Úbeda. 19:30.\n\nhttps://ateneodemadrid.com/evento/la-epifania-en-el
+ -arte/
 LOCATION:Ateneo de Madrid - C. del Prado\, 21\, Madrid
 END:VEVENT
 BEGIN:VEVENT
