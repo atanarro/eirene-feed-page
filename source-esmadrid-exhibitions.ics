@@ -2493,10 +2493,10 @@ BEGIN:VEVENT
 SUMMARY:“De Madrid al cielo” VI Concurso de fotografía del Museo de H
  istoria de Madrid
 DTSTART;TZID=Europe/Madrid:20261021T000000
-DTEND;TZID=Europe/Madrid:20270221T000000
+DTEND;TZID=Europe/Madrid:20270228T000000
 UID:1d130b4a61634f4d9e2aa7fb9ecd1dbd3a3cfcad19edebe20df525136c34b0cf
 CATEGORIES:exhibition
-DESCRIPTION:El Museo de Historia acoge del 21 de octubre al 21 de febrer
+DESCRIPTION:El Museo de Historia acoge del 21 de octubre al 28 de febrer
  o una muestra que reúne las imágenes seleccionadas dentro de la sexta ed
  ición de su certamen anual de fotografía. La convocatoria se organiza en
   colaboración con el Planetario de Madrid con el propósito de documentar
@@ -4525,33 +4525,6 @@ DESCRIPTION:Del 4 de diciembre al 28 de marzo el Museo de América present
 LOCATION:Museo de América - Madrid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Érase una vez el papel: lectura\, historia y arte con Disney
-DTSTART;TZID=Europe/Madrid:20261210T000000
-DTEND;TZID=Europe/Madrid:20270314T000000
-UID:7ef6e1940ab173e46b43c65cc41c9edf69d582a3723d9180566803b8fae3c95b
-CATEGORIES:exhibition
-DESCRIPTION:La Casa del Lector\, en Matadero Madrid\, acoge del 10 de dici
- embre al 14 de marzo Érase una vez el papel: lectura\, historia y arte co
- n Disney\, una exposición gratuita que aborda la trayectoria de la compa
- ñía desde el coleccionismo\, la edición y sus historias. A través de l
- ibros históricos\, publicaciones descatalogadas\, material gráfico y pie
- zas originales\, la exposición repasa la evolución literaria y visual de
-  Disney. El recorrido pone el foco en cómo estas historias llegaron al p
- úblico mediante el papel y el trabajo de ilustración a lo largo de disti
- ntas décadas. Uno de los núcleos principales de la muestra está dedicad
- o a Carl Barks\, guionista y dibujante de cómics conocido como “el homb
- re pato” y creadores de Duckburg y de personajes como Scrooge McPato (19
- 47)\, Gladstone Gander (1948)\, Los Beagle Boys (1951)\, Gyro Gearloose (1
- 952)\, Flintheart Glomgold (1956)\, John D. Rockerpato (1961) o Mágica De
-  Hechizo (1961). Sus historietas combinaban la aventura con referencias co
- ntinuas a la geografía\, la arqueología y las civilizaciones antiguas\, 
- con especial atención al antiguo Egipto. Una oportunidad para conocer en 
- Matadero Madrid el patrimonio editorial de Disney y revisar la obra en có
- mic del dibujante Carl Barks.\n\nhttps://www.mataderomadrid.org/programaci
- on/erase-una-vez-el-papel-lectura-historia-y-arte-con-disney
-LOCATION:Casa del Lector (Matadero) - Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Juan Barjola. Multitud
 DTSTART;TZID=Europe/Madrid:20261210T000000
 DTEND;TZID=Europe/Madrid:20270213T000000
@@ -4666,6 +4639,40 @@ DESCRIPTION:La premiada instalación de realidad virtual creada por el dir
 LOCATION:Espacio Fundación Telefónica - Madrid
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Rufino Blanco-Fombona. Un espíritu indomable
+DTSTART;TZID=Europe/Madrid:20261212T000000
+DTEND;TZID=Europe/Madrid:20270328T000000
+UID:75bbe9bf51bcbcd7b2ca915fcab811a6ae94504506990b459a8a44adecc29156
+CATEGORIES:exhibition
+DESCRIPTION:El Instituto Cervantes de Madrid acoge del 12 de diciembre de 
+ 2026 al 28 de marzo de 2027 Rufino Blanco-Fombona. Un espíritu indomable
+ \, una exposición dedicada al escritor\, periodista\, editor y diplomáti
+ co venezolano\, una de las figuras destacadas de la literatura española d
+ e la Edad de Plata. Comisariada por Gustavo Guerrero y Carlos Sandoval\, l
+ a muestra reúne más de un centenar de piezas entre libros\, manuscritos 
+ y documentos procedentes del archivo personal del autor\, todo ello cedido
+  por su familia a la Biblioteca Patrimonial del Instituto Cervantes\, y de
+  los fondos digitalizados en Caracas en diciembre de 2025. En total se exp
+ onen 89 documentos y 44 libros\, entre ellos obras de Rafael Cansinos-Asse
+ ns y Manuel Machado\, además de una decena de fotografías de Alfredo Bou
+ lton y cartas de nombres como Nicolás María de Urgoiti\, Manuel Gálvez
+ \, Arturo Uslar Pietri\, Guillermo de Torre y Gonzalo Losada. El recorrido
+  repasa sus treinta años de estancia en Madrid y su labor al frente de la
+  Editorial América\, donde llegó a publicar cerca de 400 títulos clave 
+ para las letras y el pensamiento hispanoamericanos. También aborda su imp
+ licación en la vida política y literaria española previa a la Guerra Ci
+ vil: opositor a la dictadura de Primo de Rivera\, gobernador en Almería y
+  Navarra durante la República y cronista en sus diarios de amistades como
+  Unamuno\, Valle-Inclán o García Lorca\, así como de sus fuertes desenc
+ uentros con Azorín\, Baroja\, Juan Ramón Jiménez o Pedro Salinas. Créd
+ ito de imagen: Entrada a la exposición del Instituto Cervantes en torno a
+  la figura del escritor venezolano Rufino Blanco-Fombona\, que abre sus pu
+ ertas este sábado. Foto: Instituto Cervantes\n\nhttps://cervantes.org/es/
+ sobre-nosotros/sala-prensa/notas-prensa/instituto-cervantes-abre-publico-s
+ abado-exposicion-centenar
+LOCATION:Instituto Cervantes - Madrid
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Carlos Franco. Por el lomo de un paisaje con patas
 DTSTART;TZID=Europe/Madrid:20261217T000000
 DTEND;TZID=Europe/Madrid:20270516T000000
@@ -4692,6 +4699,33 @@ DESCRIPTION:El espacio cultural CentroCentro presenta del 17 de diciembre
  os Franco\, VEGAP\, Madrid\, 2026\n\nhttps://www.centrocentro.org/exposici
  on/carlos-franco
 LOCATION:CentroCentro - Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Érase una vez el papel: lectura\, historia y arte con Disney
+DTSTART;TZID=Europe/Madrid:20261217T000000
+DTEND;TZID=Europe/Madrid:20270314T000000
+UID:f965a18964a90afc2eb8dcc6c53bc99414be550ea16354ab088c69e94ce500bf
+CATEGORIES:exhibition
+DESCRIPTION:La Casa del Lector\, en Matadero Madrid\, acoge del 17 de dici
+ embre al 14 de marzo Érase una vez el papel: lectura\, historia y arte co
+ n Disney\, una exposición gratuita que aborda la trayectoria de la compa
+ ñía desde el coleccionismo\, la edición y sus historias. A través de l
+ ibros históricos\, publicaciones descatalogadas\, material gráfico y pie
+ zas originales\, la exposición repasa la evolución literaria y visual de
+  Disney. El recorrido pone el foco en cómo estas historias llegaron al p
+ úblico mediante el papel y el trabajo de ilustración a lo largo de disti
+ ntas décadas. Uno de los núcleos principales de la muestra está dedicad
+ o a Carl Barks\, guionista y dibujante de cómics conocido como “el homb
+ re pato” y creadores de Duckburg y de personajes como Scrooge McPato (19
+ 47)\, Gladstone Gander (1948)\, Los Beagle Boys (1951)\, Gyro Gearloose (1
+ 952)\, Flintheart Glomgold (1956)\, John D. Rockerpato (1961) o Mágica De
+  Hechizo (1961). Sus historietas combinaban la aventura con referencias co
+ ntinuas a la geografía\, la arqueología y las civilizaciones antiguas\, 
+ con especial atención al antiguo Egipto. Una oportunidad para conocer en 
+ Matadero Madrid el patrimonio editorial de Disney y revisar la obra en có
+ mic del dibujante Carl Barks.\n\nhttps://www.mataderomadrid.org/programaci
+ on/erase-una-vez-el-papel-lectura-historia-y-arte-con-disney
+LOCATION:Casa del Lector (Matadero) - Madrid
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Manual de un distraído. Chema Madoz
