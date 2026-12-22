@@ -2,16 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:George Harrison: Living in the Material World
-DTSTART;TZID=Europe/Madrid:20261221T190000
-UID:f59d4b25b012b1815b955f80e64246fb9bcde44dca4be2d5442ec44d0abe2e4f
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
- /programacion/george-harrison-living-material-world
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cristal oscuro
 DTSTART;TZID=Europe/Madrid:20261222T180000
 UID:e804a8ab4e7de7f6c4cc8e3f3168152af0b07242529164fdd8295ee5695ee78f
@@ -306,6 +296,39 @@ DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas:
  91 318 46 74 cineteca@cinetecamadrid.com\n\nRelease year: 1974\n\nOriginal
   language: EN\n\nhttps://www.cinetecamadrid.com/programacion/italianameric
  an
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:American Boy: A Profile of Steven Prince
+DTSTART;TZID=Europe/Madrid:20270105T200000
+UID:795fa47e7f5766c828439d730d970028d0f48b76c14941baa4b713fe080a7387
+CATEGORIES:cinema
+DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
+ 91 318 46 74 cineteca@cinetecamadrid.com\n\nRelease year: 1978\n\nOriginal
+  language: EN\n\nhttps://www.cinetecamadrid.com/programacion/american-boy-
+ profile-steven-prince
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Italianamerican
+DTSTART;TZID=Europe/Madrid:20270105T200000
+UID:bbc7cd69bec423f09025de91aa05593771c4242993c03ccc06a630fbc18bb222
+CATEGORIES:cinema
+DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
+ 91 318 46 74 cineteca@cinetecamadrid.com\n\nRelease year: 1974\n\nOriginal
+  language: EN\n\nhttps://www.cinetecamadrid.com/programacion/italianameric
+ an
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Perpetuum mobile
+DTSTART;TZID=Europe/Madrid:20270105T200000
+UID:5e6eba5b899c984a77e6bbfe4538e59ea7516e4c96813ba94967d55a63e16cd5
+CATEGORIES:cinema
+DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
+ 91 318 46 74 cineteca@cinetecamadrid.com\n\nRelease year: 1943\n\nOriginal
+  language: DE\n\nhttps://www.cinetecamadrid.com/programacion/perpetuum-mob
+ ile-0
 LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
 END:VEVENT
 END:VCALENDAR
