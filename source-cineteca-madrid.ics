@@ -2,16 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:George Harrison: Living in the Material World
-DTSTART;TZID=Europe/Madrid:20261228T190000
-UID:c9ab027eec0fd54ca0fd655e597aab55b0ab10634381770f88c2023ea2556c8f
-CATEGORIES:cinema
-DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
- 91 318 46 74 cineteca@cinetecamadrid.com\n\nhttps://www.cinetecamadrid.com
- /programacion/george-harrison-living-material-world
-LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Los Teleñecos en Cuento de Navidad
 DTSTART;TZID=Europe/Madrid:20261229T180000
 UID:3e9d48ccf2a76c3cd761dadbfe407e1068d57ea37cd6db1226d8641d5f4f0c65
@@ -469,6 +459,44 @@ DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas:
  91 318 46 74 cineteca@cinetecamadrid.com\n\nRelease year: 2017\n\nOriginal
   language: EN\n\nhttps://www.cinetecamadrid.com/programacion/photographic-
  memory
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Photographic Memory
+DTSTART;TZID=Europe/Madrid:20270112T190000
+UID:dd8cd1741e63eb05135e85f052671e18220d535b679832a2960b84d45f2308f0
+CATEGORIES:cinema
+DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
+ 91 318 46 74 cineteca@cinetecamadrid.com\n\nRelease year: 2017\n\nOriginal
+  language: EN\n\nhttps://www.cinetecamadrid.com/programacion/photographic-
+ memory
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Family Game
+DTSTART;TZID=Europe/Madrid:20270112T200000
+UID:b50c56bd5fbb6d7ec5e0943c682c9f221ec4172ed06d74a85c9e4f971c202186
+CATEGORIES:cinema
+DESCRIPTION:La familia Numata\, formada por Shigeyuki\, un adolescente que
+  se prepara para los exámenes de ingreso al bachillerato\, un hermano may
+ or ya admitido en un prestigioso instituto\, un padre entregado al trabajo
+  y al alcohol\, y una madre reducida a ama de casa\, decide contratar a Yo
+ shimoto\, un tutor privado que ayude al hijo pequeño a acceder a un buen 
+ instituto. Las dinámicas de la familia se ven revolucionadas por Yoshimot
+ o\, interpretado por un magistral Yūsaku Matsuda\, quien\, con su comport
+ amiento inapropiado\, rompe las barreras que existen entre los personajes
+ \, del mismo modo que Morita rompe los límites de la comedia familiar.\n
+ \nhttps://www.cinetecamadrid.com/programacion/family-game
+LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Public Speaking
+DTSTART;TZID=Europe/Madrid:20270112T210000
+UID:aa148e85c3d6983dad3aa91abe034bfa4f8758d8a96753bc8aa49f9555c0bd72
+CATEGORIES:cinema
+DESCRIPTION:Plaza de Legazpi\, 8 28045 Madrid (Matadero Madrid) Oficinas: 
+ 91 318 46 74 cineteca@cinetecamadrid.com\n\nOriginal language: EN\n\nhttps
+ ://www.cinetecamadrid.com/programacion/public-speaking
 LOCATION:Cineteca Madrid - Plaza de Legazpi\, 8\, Madrid
 END:VEVENT
 END:VCALENDAR
