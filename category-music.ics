@@ -2,21 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Eirene Feed//Delicias//ES
 BEGIN:VEVENT
-SUMMARY:Ciclo Manuel de Falla. Guitarra y Mujer (I) Dual
-DTSTART;TZID=Europe/Madrid:20261228T200000
-DTEND;TZID=Europe/Madrid:20261229T200000
-UID:72a14b653250ee2bb303a79eb4a7f06ee9e50092f8912689ee85742c80f65042
-CATEGORIES:music
-DESCRIPTION:Las entradas se pueden adquirir en este enlace\, o en la taqui
- lla del Ateneo el mismo día del concierto desde las 18:30h. El precio es 
- de 21€ (15€ para los socios del Ateneo de Madrid). No son numeradas y 
- no se admite tarjeta de crédito\, solo efectivo. Información (ver).  \n
-  \nMercedes Ruiz\, bailaora Santiago Lara\, guitarra flamenca. Cátedra Ma
- yor. 20:00.\n\nhttps://ateneodemadrid.com/evento/ciclo-manuel-de-falla-gui
- tarra-y-mujer-i-dual/
-LOCATION:Ateneo de Madrid - C. del Prado\, 21\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:JOSÉ LUIS GUTIÉRREZ  TRÍO - IBERJAZZ
 DTSTART;TZID=Europe/Madrid:20261228T200000
 DTEND;TZID=Europe/Madrid:20261230T200000
@@ -515,5 +500,21 @@ DESCRIPTION:Espacio: El Estudio\n\nMano Vuelta continúa en Infinito Delic
  nda/coro-paisanaje-enero
 LOCATION:Infinito Delicias - C. de Juana Dona\, 5\, Arganzuela\, 28045 Mad
  rid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Capítulo XXXVII: Botánica musical (sonidos que florecen)
+DTSTART;TZID=Europe/Madrid:20270113T120000
+UID:d3bac635d29a4213262ddc694e83d14ebd43567f089d51276899bc8d05340f18
+CATEGORIES:music
+DESCRIPTION:En pleno invierno\, esta sesión de Relatos del ruido nos invi
+ ta a recorrer un jardín imaginario a través de las músicas experimental
+ es y el arte sonoro. Margaritas roncas\, semillas sonoras\, ramas de olivo
+  e incluso alguna hortaliza pueblan las piezas reunidas. Los juegos con lo
+ s nombres de las plantas se entrecruzan con la evocación de sus paisajes
+ \, componiendo una peculiar flora que también puede crecer en la oscurida
+ d de una sala de cine. Miguel Álvarez-Fernández\, comisario del ciclo.\n
+ \nhttps://www.mataderomadrid.org/programacion/capitulo-xxxvii-botanica-mus
+ ical-sonidos-que-florecen
+LOCATION:Matadero Madrid - Plaza de Legazpi\, 8\, Madrid
 END:VEVENT
 END:VCALENDAR
