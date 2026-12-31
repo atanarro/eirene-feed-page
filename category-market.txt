@@ -1,18 +1,7 @@
 Eirene feed debug
 Total events: 2
 
-[1] Feria de Artesanía de Recoletos
-  id: 4a0f666ad8a5a0b28ec1b910f8ddffb518eec9caccaa9d60ac968d8604c8929d
-  start: 2026-12-01T11:00:00+01:00
-  end: 2026-12-30T21:00:00+01:00
-  category: market
-  source: feria_artesania_recoletos
-  location: Paseo de Recoletos - Paseo de Recoletos, Madrid
-  coordinates: 40.423809, -3.691525
-  url: https://amoa.es/
-  description: Feria de artesanía organizada por AMOA en el Paseo de Recoletos con puestos de oficios artesanos y diseño.
-
-[2] Mercado de las Ranas
+[1] Mercado de las Ranas
   id: 2e251ceebaa522ecbd902356f91e94e655b1d37fa413e3c09e404c280581db22
   start: 2027-01-02T12:00:00+01:00
   end: 2027-01-02T20:00:00+01:00
@@ -22,3 +11,14 @@ Total events: 2
   coordinates: 40.414413, -3.698524
   url: https://barrioletras.com/mercado-de-las-ranas/
   description: Mercado del Barrio de las Letras con puestos de artesanía, diseño, moda y gastronomía en la calle Huertas.
+
+[2] Mercado Productores Planetario
+  id: 6f29dd3fc352c8131755b87bf706bdf111347f8bce46cb6f678f3064504ff66c
+  start: 2027-01-03T10:00:00+01:00
+  end: 2027-01-03T16:00:00+01:00
+  category: market
+  source: mercado_productores
+  location: Mercado Productores Planetario - Avenida del Planetario esquina Calle Meneses, Madrid
+  coordinates: 40.392053, -3.679427
+  url: https://mercadoproductores.es/mp-planetario/
+  description: Mercado de productores locales y artesanos en Planetario con alimentacion sostenible, productos de cercania y actividades al aire libre.
