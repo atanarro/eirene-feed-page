@@ -114,8 +114,7 @@ DTSTART;TZID=Europe/Madrid:20270103T000000
 DTEND;TZID=Europe/Madrid:20270103T235900
 UID:77bd04c4fc74e7776cc72e5c18a5b7831efec9d49e97c192d8690b2289150c7d
 CATEGORIES:theater
-DESCRIPTION:Desde 22\,50 €\n\nhttps://tienda.madrid-destino.com/es/nave-
- 10/alice-wonder/
+DESCRIPTION:https://tienda.madrid-destino.com/es/nave-10/alice-wonder/
 LOCATION:Nave 10 - Paseo de la Chopera\, 14\, Madrid
 END:VEVENT
 BEGIN:VEVENT
@@ -224,6 +223,32 @@ DTSTART;TZID=Europe/Madrid:20270115T193000
 UID:4829c49cf6b902f7ce346dfdd5cf5902bc0be9a17e4c3bffdf1297104eb96b8c
 CATEGORIES:theater
 DESCRIPTION:Disponible\n\nhttps://teatrodelbarrio.com/paloma-de-parque/
+LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Federico. No hay olvido\, ni sueño: Carne viva
+DTSTART;TZID=Europe/Madrid:20270116T130000
+UID:edb08de6a26ceb30e11aa81fa5202c5db3725af19fcab86ffdb9f6871914db7b
+CATEGORIES:theater
+DESCRIPTION:Disponible\n\nhttps://teatrodelbarrio.com/federico-no-hay-olvi
+ do-ni-sueno-carne-viva/
+LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Paloma de parque
+DTSTART;TZID=Europe/Madrid:20270116T193000
+UID:98219417e208dbf5e6254609aada333cfa9478fff296513888fb4823500b176a
+CATEGORIES:theater
+DESCRIPTION:¡Ya solo quedan 20 plazas!\n\nhttps://teatrodelbarrio.com/pal
+ oma-de-parque/
+LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La rabia es nuestra
+DTSTART;TZID=Europe/Madrid:20270116T221500
+UID:3340aadff03334be5d74df34b9376e6155f403bf36330e2089af04eb17dcb077
+CATEGORIES:theater
+DESCRIPTION:Disponible\n\nhttps://teatrodelbarrio.com/la-rabia-es-nuestra/
 LOCATION:Teatro del Barrio - Calle de Zurita\, 20\, Madrid
 END:VEVENT
 END:VCALENDAR

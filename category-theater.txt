@@ -1,5 +1,5 @@
 Eirene feed debug
-Total events: 16
+Total events: 19
 
 [1] Menú cerrado
   id: 0a9d9a2712c6d0c110320b00636c2e194e776fd8bcd5cd51dc8a020a815d69e7
@@ -43,7 +43,6 @@ Total events: 16
   location: Nave 10 - Paseo de la Chopera, 14, Madrid
   coordinates: 40.3920606, -3.6978319
   url: https://tienda.madrid-destino.com/es/nave-10/alice-wonder/
-  description: Desde 22,50 €
 
 [5] MUY INNUENDO. Una Navidad torcida (Las familias elegidas)
   id: 431361aaecfcffc71583589800874a89c060b63450b1ca185d1d63e53c12cdb9
@@ -175,4 +174,37 @@ Total events: 16
   location: Teatro del Barrio - Calle de Zurita, 20, Madrid
   coordinates: 40.4096081, -3.699174
   url: https://teatrodelbarrio.com/paloma-de-parque/
+  description: Disponible
+
+[17] Federico. No hay olvido, ni sueño: Carne viva
+  id: edb08de6a26ceb30e11aa81fa5202c5db3725af19fcab86ffdb9f6871914db7b
+  start: 2027-01-16T13:00:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/federico-no-hay-olvido-ni-sueno-carne-viva/
+  description: Disponible
+
+[18] Paloma de parque
+  id: 98219417e208dbf5e6254609aada333cfa9478fff296513888fb4823500b176a
+  start: 2027-01-16T19:30:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/paloma-de-parque/
+  description: ¡Ya solo quedan 20 plazas!
+
+[19] La rabia es nuestra
+  id: 3340aadff03334be5d74df34b9376e6155f403bf36330e2089af04eb17dcb077
+  start: 2027-01-16T22:15:00+01:00
+  end: N/A
+  category: theater
+  source: teatro_del_barrio
+  location: Teatro del Barrio - Calle de Zurita, 20, Madrid
+  coordinates: 40.4096081, -3.699174
+  url: https://teatrodelbarrio.com/la-rabia-es-nuestra/
   description: Disponible
